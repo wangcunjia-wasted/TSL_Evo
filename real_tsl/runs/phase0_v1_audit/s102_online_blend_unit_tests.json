@@ -1,0 +1,41 @@
+{
+  "all_passed": true,
+  "tests": {
+    "1_zero_call_stream": {
+      "pass": true,
+      "n_life": 281,
+      "n_calls": 0
+    },
+    "2_identical_preds_and_w0_recovery": {
+      "pass": true,
+      "w_before_settle": 1.0,
+      "w_clamped_zero": 0.0,
+      "w_recovered": 1.0
+    },
+    "3_parity_boundaries_and_reset": {
+      "pass": true,
+      "streams": {
+        "music_dev_01": {
+          "n_calls": 328,
+          "first_call_rel": 541,
+          "max_mse_diff_cached_vs_direct": 5.551115123125783e-17,
+          "max_w_diff_cached_vs_direct": 4.440892098500626e-16
+        },
+        "demand_01_241s": {
+          "n_calls": 2362,
+          "first_call_rel": 49,
+          "max_mse_diff_cached_vs_direct": 2.7755575615628914e-17,
+          "max_w_diff_cached_vs_direct": 1.1102230246251565e-16
+        }
+      },
+      "between_stream_reset_diff": 0.0
+    },
+    "4_causal_future_target_perturbation": {
+      "pass": true,
+      "t_cut": 1200,
+      "w_diff": 0.0,
+      "ch_diff": 0,
+      "mse_diff": 0.0
+    }
+  }
+}

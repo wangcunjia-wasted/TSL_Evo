@@ -1,0 +1,50 @@
+{
+ "identifier": "noaa-pmel-acoustics-bloop",
+ "creator": "NOAA PMEL Acoustics Program",
+ "date": null,
+ "title": "Acoustics Monitoring Program -  Icequakes (Bloop)",
+ "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "description": "Acoustics Monitoring Program -  Icequakes (Bloop).\n\nABOUT\nRecording from the NOAA Pacific Marine Environmental Laboratory (PMEL)\nAcoustics Program sound library. Linked from PMEL's own pages:\nhttps://www.pmel.noaa.gov/acoustics/sounds/bloop.html\n\nSOURCE (original)\nhttps://www.pmel.noaa.gov/acoustics/sounds/bloop.wav\n\nPROVENANCE (this copy)\nMirrored from the live NOAA PMEL Acoustics Program website (https://www.pmel.noaa.gov/acoustics/sounds/bloop.wav, fetched 2026-09-29). Bit-exact copy; no processing applied.\n\nCREDIT\nNOAA PMEL Acoustics Program\n\nRIGHTS\nPublic domain (U.S. Government work, 17 U.S.C. sec. 105). Per the PMEL\nAcoustics Program (policy verified 2026-09-27/29): information presented\non the PMEL Acoustics Program webpage is considered public information\nand may be distributed freely. Please cite NOAA PMEL Acoustics Program\nas the source and include the appropriate URL.\n\nMirrored to archive.org by the Hessel Digital Library (HDL) for\npreservation access.",
+ "subject": [
+  "PMEL",
+  "NOAA",
+  "acoustics",
+  "ocean acoustics",
+  "hydrophone",
+  "ambient ocean sound",
+  "digital preservation",
+  "icequake",
+  "Antarctica",
+  "bloop"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "bloop.flac",
+   "length": "10.34",
+   "size": "56673",
+   "source": "derivative",
+   "md5": "0d963eed9e3c95910b439ad1e70aa55d",
+   "sha1": "652a7a97e96f34b3062a49713c299dce928e6ec6",
+   "format": "Flac"
+  },
+  {
+   "name": "bloop.mp3",
+   "length": "00:10",
+   "size": "50849",
+   "source": "derivative",
+   "md5": "31dc1f94b03dafae485d7656a19d115c",
+   "sha1": "c725b997b9ac7bd0acc316cf2db17e2f591fd832",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "bloop.wav",
+   "length": "10.34",
+   "size": "165520",
+   "source": "original",
+   "md5": "c5226273efefafa435d30cd064a5f58d",
+   "sha1": "5d4aff890195a5caca7aed7c069d47c6a2eb1735",
+   "format": "WAVE"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "identifier": "noaa-pmel-acoustics-nepblue24s10x",
+ "creator": "NOAA PMEL Acoustics Program",
+ "date": null,
+ "title": "NE Pacific blue whale call - PMEL Acoustics Program",
+ "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "description": "NE Pacific blue whale call - PMEL Acoustics Program.\n\nABOUT\nRecording from the NOAA Pacific Marine Environmental Laboratory (PMEL)\nAcoustics Program sound library. Linked from PMEL's own pages:\nhttps://www.pmel.noaa.gov/acoustics/whales/sounds/sounds_nepblue.html\n\nSOURCE (original)\nhttps://www.pmel.noaa.gov/acoustics/whales/sounds/whalewav/nepblue24s10x.wav\n\nPROVENANCE (this copy)\nMirrored from the live NOAA PMEL Acoustics Program website (https://www.pmel.noaa.gov/acoustics/whales/sounds/whalewav/nepblue24s10x.wav, fetched 2026-09-29). Bit-exact copy; no processing applied.\n\nCREDIT\nNOAA PMEL Acoustics Program\n\nRIGHTS\nPublic domain (U.S. Government work, 17 U.S.C. sec. 105). Per the PMEL\nAcoustics Program (policy verified 2026-09-27/29): information presented\non the PMEL Acoustics Program webpage is considered public information\nand may be distributed freely. Please cite NOAA PMEL Acoustics Program\nas the source and include the appropriate URL.\n\nMirrored to archive.org by the Hessel Digital Library (HDL) for\npreservation access.",
+ "subject": [
+  "PMEL",
+  "NOAA",
+  "acoustics",
+  "ocean acoustics",
+  "hydrophone",
+  "ambient ocean sound",
+  "digital preservation"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "nepblue24s10x.flac",
+   "length": "24",
+   "size": "144825",
+   "source": "derivative",
+   "md5": "337a1ab3422994a5785686c6c9b06e99",
+   "sha1": "b1531031a9157fc65ca038613329f33d57c00a5c",
+   "format": "Flac"
+  },
+  {
+   "name": "nepblue24s10x.mp3",
+   "length": "00:24",
+   "size": "103755",
+   "source": "derivative",
+   "md5": "bc6886098ca250ee180a27bc8b7e0ccc",
+   "sha1": "0196f3cbb0f90f88c0c603190fb92e9b86fe0eab",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "nepblue24s10x.wav",
+   "length": "24",
+   "size": "384044",
+   "source": "original",
+   "md5": "9571ad931a34edabe2f9624536bdef6b",
+   "sha1": "7ed9dff129d20cf8badd0d973c63a2cda8e0e114",
+   "format": "WAVE"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "identifier": "noaa-pmel-acoustics-damselfish-clip-american-samoa-hydrophone",
+ "creator": "NOAA PMEL Acoustics Program",
+ "date": null,
+ "title": "Damselfish sounds - American Samoa hydrophone",
+ "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "description": "Damselfish sounds - American Samoa hydrophone.\n\nABOUT\nRecording from the NOAA Pacific Marine Environmental Laboratory (PMEL)\nAcoustics Program sound library. Linked from PMEL's own pages:\nhttps://www.pmel.noaa.gov/acoustics/multimedia.html\n\nSOURCE (original)\nhttps://www.pmel.noaa.gov/acoustics/multimedia/Damselfish%20Clip_American%20Samoa%20Hydrophone.wav\n\nPROVENANCE (this copy)\nMirrored from the live NOAA PMEL Acoustics Program website (https://www.pmel.noaa.gov/acoustics/multimedia/Damselfish%20Clip_American%20Samoa%20Hydrophone.wav, fetched 2026-09-29). Bit-exact copy; no processing applied. Note: Linked from the PMEL Acoustics Multimedia hub; title derived from filename.\n\nCREDIT\nNOAA PMEL Acoustics Program\n\nRIGHTS\nPublic domain (U.S. Government work, 17 U.S.C. sec. 105). Per the PMEL\nAcoustics Program (policy verified 2026-09-27/29): information presented\non the PMEL Acoustics Program webpage is considered public information\nand may be distributed freely. Please cite NOAA PMEL Acoustics Program\nas the source and include the appropriate URL.\n\nMirrored to archive.org by the Hessel Digital Library (HDL) for\npreservation access.",
+ "subject": [
+  "PMEL",
+  "NOAA",
+  "acoustics",
+  "ocean acoustics",
+  "hydrophone",
+  "ambient ocean sound",
+  "digital preservation",
+  "fish sounds",
+  "damselfish"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "Damselfish Clip_American Samoa Hydrophone.flac",
+   "length": "34.53",
+   "size": "232371",
+   "source": "derivative",
+   "md5": "987c1c9b2c2d19cb4bb5db69579dba9e",
+   "sha1": "22980c8e12a0b7fb148e7bf0d27ad8610f732c0e",
+   "format": "Flac"
+  },
+  {
+   "name": "Damselfish Clip_American Samoa Hydrophone.mp3",
+   "length": "00:35",
+   "size": "108903",
+   "source": "derivative",
+   "md5": "77595699435cb81a006c436662ecae32",
+   "sha1": "3f915ff0acdd260d7fddec7e29d38cebe9546139",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "Damselfish Clip_American Samoa Hydrophone.wav",
+   "length": "34.53",
+   "size": "345372",
+   "source": "original",
+   "md5": "ca7dd6c566a7131216ce12820b179d08",
+   "sha1": "794a85b567983fd59637daa636ccba8231339f7f",
+   "format": "WAVE"
+  }
+ ]
+}

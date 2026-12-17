@@ -1,0 +1,186 @@
+{
+  "groups": {
+    "A0": {
+      "frames": 918016000,
+      "updates": 449,
+      "incoming": 0,
+      "migrated": 0,
+      "first_positive": 57,
+      "first_late": 0,
+      "first_champion_positive": 8
+    },
+    "B0": {
+      "frames": 918016000,
+      "updates": 449,
+      "incoming": 0,
+      "migrated": 0,
+      "first_positive": 57,
+      "first_late": 0,
+      "first_champion_positive": 8
+    },
+    "C0": {
+      "frames": 918016000,
+      "updates": 449,
+      "incoming": 0,
+      "migrated": 0,
+      "first_positive": 57,
+      "first_late": 0,
+      "first_champion_positive": 8
+    },
+    "D0": {
+      "frames": 918016000,
+      "updates": 684,
+      "incoming": 0,
+      "migrated": 0,
+      "first_positive": 57,
+      "first_late": 0,
+      "first_champion_positive": 6
+    },
+    "A1": {
+      "frames": 918016000,
+      "updates": 364,
+      "incoming": 256,
+      "migrated": 24,
+      "first_positive": 87,
+      "first_late": 0,
+      "first_champion_positive": 35
+    },
+    "B1": {
+      "frames": 918016000,
+      "updates": 364,
+      "incoming": 256,
+      "migrated": 24,
+      "first_positive": 87,
+      "first_late": 0,
+      "first_champion_positive": 35
+    },
+    "C1": {
+      "frames": 918016000,
+      "updates": 395,
+      "incoming": 256,
+      "migrated": 22,
+      "first_positive": null,
+      "first_late": 0,
+      "first_champion_positive": 35
+    },
+    "D1": {
+      "frames": 918016000,
+      "updates": 270,
+      "incoming": 256,
+      "migrated": 13,
+      "first_positive": null,
+      "first_late": 0,
+      "first_champion_positive": 44
+    },
+    "A2": {
+      "frames": 918016000,
+      "updates": 284,
+      "incoming": 256,
+      "migrated": 54,
+      "first_positive": 84,
+      "first_late": 0,
+      "first_champion_positive": 61
+    },
+    "B2": {
+      "frames": 918016000,
+      "updates": 284,
+      "incoming": 256,
+      "migrated": 54,
+      "first_positive": 84,
+      "first_late": 0,
+      "first_champion_positive": 61
+    },
+    "C2": {
+      "frames": 918016000,
+      "updates": 353,
+      "incoming": 256,
+      "migrated": 52,
+      "first_positive": null,
+      "first_late": 0,
+      "first_champion_positive": 111
+    },
+    "D2": {
+      "frames": 918016000,
+      "updates": 290,
+      "incoming": 256,
+      "migrated": 48,
+      "first_positive": null,
+      "first_late": 0,
+      "first_champion_positive": 128
+    },
+    "A3": {
+      "frames": 918016000,
+      "updates": 242,
+      "incoming": 256,
+      "migrated": 53,
+      "first_positive": 116,
+      "first_late": 0,
+      "first_champion_positive": 107
+    },
+    "B3": {
+      "frames": 918016000,
+      "updates": 277,
+      "incoming": 256,
+      "migrated": 43,
+      "first_positive": null,
+      "first_late": 0,
+      "first_champion_positive": null
+    },
+    "C3": {
+      "frames": 918016000,
+      "updates": 258,
+      "incoming": 256,
+      "migrated": 45,
+      "first_positive": null,
+      "first_late": 0,
+      "first_champion_positive": null
+    },
+    "D3": {
+      "frames": 918016000,
+      "updates": 277,
+      "incoming": 256,
+      "migrated": 56,
+      "first_positive": null,
+      "first_late": 0,
+      "first_champion_positive": null
+    },
+    "A3_stop": {
+      "frames": 57344000,
+      "updates": 6,
+      "incoming": 0,
+      "migrated": 0,
+      "first_positive": 241,
+      "first_late": 242,
+      "first_champion_positive": 241
+    },
+    "B3_stop": {
+      "frames": 57344000,
+      "updates": 9,
+      "incoming": 0,
+      "migrated": 0,
+      "first_positive": null,
+      "first_late": 242,
+      "first_champion_positive": null
+    },
+    "C3_stop": {
+      "frames": 57344000,
+      "updates": 12,
+      "incoming": 0,
+      "migrated": 0,
+      "first_positive": null,
+      "first_late": 242,
+      "first_champion_positive": null
+    },
+    "D3_stop": {
+      "frames": 57344000,
+      "updates": 18,
+      "incoming": 0,
+      "migrated": 0,
+      "first_positive": null,
+      "first_late": null,
+      "first_champion_positive": null
+    }
+  },
+  "frames_per_arm": 3729408000,
+  "snapshots": 257
+}

@@ -1,0 +1,17 @@
+test_hold (test_ocean.Maps) ... ok
+test_merge_split_and_loss (test_ocean.Maps) ... ok
+test_move (test_ocean.Maps) ... ok
+test_torus (test_ocean.Maps) ... ok
+test_cancellation_and_order (test_ocean.Physics) ... ok
+test_conservation_and_decay (test_ocean.Physics) ... ok
+test_fixed_source (test_ocean.Physics) ... ok
+test_identical_input_and_no_future (test_ocean.Physics) ... ok
+test_light_cone (test_ocean.Physics) ... ok
+test_linear_control (test_ocean.Physics) ... ok
+test_silence (test_ocean.Physics) ... ok
+test_spectral_drive (test_ocean.Physics) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.103s
+
+OK

@@ -1,0 +1,937 @@
+{
+  "life": 0,
+  "sha": "fb0fe7d748ed99266f91664bba5b1058df1e75df7dc7e72b153c0257136ff1cf",
+  "traces": [
+    {
+      "round": 0,
+      "exam": "clued",
+      "policy": "reflex",
+      "cue": 0,
+      "outcome": 0,
+      "onset_sample": 23040,
+      "release_sample": 54751,
+      "events": [
+        [
+          54751,
+          "miss",
+          19.0
+        ],
+        [
+          55680,
+          "open",
+          14.5
+        ]
+      ]
+    },
+    {
+      "round": 0,
+      "exam": "clued",
+      "policy": "one_bit",
+      "cue": 0,
+      "outcome": 0,
+      "onset_sample": 23040,
+      "release_sample": 54751,
+      "events": [
+        [
+          48640,
+          "open",
+          14.5
+        ],
+        [
+          54751,
+          "hit",
+          24.5
+        ]
+      ]
+    },
+    {
+      "round": 0,
+      "exam": "clued",
+      "policy": "full",
+      "cue": 0,
+      "outcome": 0,
+      "onset_sample": 23040,
+      "release_sample": 54751,
+      "events": [
+        [
+          48640,
+          "open",
+          14.5
+        ],
+        [
+          54751,
+          "hit",
+          24.5
+        ]
+      ]
+    },
+    {
+      "round": 0,
+      "exam": "swap",
+      "policy": "reflex",
+      "cue": 1,
+      "outcome": 0,
+      "onset_sample": 23040,
+      "release_sample": 54751,
+      "events": [
+        [
+          54751,
+          "miss",
+          19.0
+        ],
+        [
+          55680,
+          "open",
+          14.5
+        ]
+      ]
+    },
+    {
+      "round": 0,
+      "exam": "swap",
+      "policy": "one_bit",
+      "cue": 1,
+      "outcome": 0,
+      "onset_sample": 23040,
+      "release_sample": 54751,
+      "events": [
+        [
+          48640,
+          "open",
+          14.5
+        ],
+        [
+          54751,
+          "hit",
+          24.5
+        ]
+      ]
+    },
+    {
+      "round": 0,
+      "exam": "swap",
+      "policy": "full",
+      "cue": 1,
+      "outcome": 0,
+      "onset_sample": 23040,
+      "release_sample": 54751,
+      "events": [
+        [
+          54751,
+          "miss",
+          19.0
+        ],
+        [
+          80640,
+          "open",
+          14.5
+        ]
+      ]
+    },
+    {
+      "round": 0,
+      "exam": "indep",
+      "policy": "reflex",
+      "cue": 2,
+      "outcome": 0,
+      "onset_sample": 23040,
+      "release_sample": 54751,
+      "events": [
+        [
+          54751,
+          "miss",
+          19.0
+        ],
+        [
+          55680,
+          "open",
+          14.5
+        ]
+      ]
+    },
+    {
+      "round": 0,
+      "exam": "indep",
+      "policy": "one_bit",
+      "cue": 2,
+      "outcome": 0,
+      "onset_sample": 23040,
+      "release_sample": 54751,
+      "events": [
+        [
+          54751,
+          "miss",
+          19.0
+        ]
+      ]
+    },
+    {
+      "round": 0,
+      "exam": "indep",
+      "policy": "full",
+      "cue": 2,
+      "outcome": 0,
+      "onset_sample": 23040,
+      "release_sample": 54751,
+      "events": [
+        [
+          54751,
+          "miss",
+          19.0
+        ]
+      ]
+    },
+    {
+      "round": 1,
+      "exam": "clued",
+      "policy": "reflex",
+      "cue": 2,
+      "outcome": 2,
+      "onset_sample": 26880,
+      "release_sample": null,
+      "events": []
+    },
+    {
+      "round": 1,
+      "exam": "clued",
+      "policy": "one_bit",
+      "cue": 2,
+      "outcome": 2,
+      "onset_sample": 26880,
+      "release_sample": null,
+      "events": []
+    },
+    {
+      "round": 1,
+      "exam": "clued",
+      "policy": "full",
+      "cue": 2,
+      "outcome": 2,
+      "onset_sample": 26880,
+      "release_sample": null,
+      "events": []
+    },
+    {
+      "round": 1,
+      "exam": "swap",
+      "policy": "reflex",
+      "cue": 2,
+      "outcome": 2,
+      "onset_sample": 26880,
+      "release_sample": null,
+      "events": []
+    },
+    {
+      "round": 1,
+      "exam": "swap",
+      "policy": "one_bit",
+      "cue": 2,
+      "outcome": 2,
+      "onset_sample": 26880,
+      "release_sample": null,
+      "events": []
+    },
+    {
+      "round": 1,
+      "exam": "swap",
+      "policy": "full",
+      "cue": 2,
+      "outcome": 2,
+      "onset_sample": 26880,
+      "release_sample": null,
+      "events": []
+    },
+    {
+      "round": 1,
+      "exam": "indep",
+      "policy": "reflex",
+      "cue": 2,
+      "outcome": 2,
+      "onset_sample": 26880,
+      "release_sample": null,
+      "events": []
+    },
+    {
+      "round": 1,
+      "exam": "indep",
+      "policy": "one_bit",
+      "cue": 2,
+      "outcome": 2,
+      "onset_sample": 26880,
+      "release_sample": null,
+      "events": []
+    },
+    {
+      "round": 1,
+      "exam": "indep",
+      "policy": "full",
+      "cue": 2,
+      "outcome": 2,
+      "onset_sample": 26880,
+      "release_sample": null,
+      "events": []
+    },
+    {
+      "round": 2,
+      "exam": "clued",
+      "policy": "reflex",
+      "cue": 0,
+      "outcome": 0,
+      "onset_sample": 28800,
+      "release_sample": 61122,
+      "events": [
+        [
+          61122,
+          "miss",
+          12.5
+        ],
+        [
+          61440,
+          "open",
+          8.0
+        ]
+      ]
+    },
+    {
+      "round": 2,
+      "exam": "clued",
+      "policy": "one_bit",
+      "cue": 0,
+      "outcome": 0,
+      "onset_sample": 28800,
+      "release_sample": 61122,
+      "events": [
+        [
+          54400,
+          "open",
+          18.0
+        ],
+        [
+          61122,
+          "hit",
+          28.0
+        ]
+      ]
+    },
+    {
+      "round": 2,
+      "exam": "clued",
+      "policy": "full",
+      "cue": 0,
+      "outcome": 0,
+      "onset_sample": 28800,
+      "release_sample": 61122,
+      "events": [
+        [
+          54400,
+          "open",
+          18.0
+        ],
+        [
+          61122,
+          "hit",
+          28.0
+        ]
+      ]
+    },
+    {
+      "round": 2,
+      "exam": "swap",
+      "policy": "reflex",
+      "cue": 0,
+      "outcome": 0,
+      "onset_sample": 28800,
+      "release_sample": 61122,
+      "events": [
+        [
+          61122,
+          "miss",
+          12.5
+        ],
+        [
+          61440,
+          "open",
+          8.0
+        ]
+      ]
+    },
+    {
+      "round": 2,
+      "exam": "swap",
+      "policy": "one_bit",
+      "cue": 0,
+      "outcome": 0,
+      "onset_sample": 28800,
+      "release_sample": 61122,
+      "events": [
+        [
+          54400,
+          "open",
+          18.0
+        ],
+        [
+          61122,
+          "hit",
+          28.0
+        ]
+      ]
+    },
+    {
+      "round": 2,
+      "exam": "swap",
+      "policy": "full",
+      "cue": 0,
+      "outcome": 0,
+      "onset_sample": 28800,
+      "release_sample": 61122,
+      "events": [
+        [
+          54400,
+          "open",
+          8.0
+        ],
+        [
+          61122,
+          "hit",
+          18.0
+        ]
+      ]
+    },
+    {
+      "round": 2,
+      "exam": "indep",
+      "policy": "reflex",
+      "cue": 2,
+      "outcome": 0,
+      "onset_sample": 28800,
+      "release_sample": 61122,
+      "events": [
+        [
+          61122,
+          "miss",
+          12.5
+        ],
+        [
+          61440,
+          "open",
+          8.0
+        ]
+      ]
+    },
+    {
+      "round": 2,
+      "exam": "indep",
+      "policy": "one_bit",
+      "cue": 2,
+      "outcome": 0,
+      "onset_sample": 28800,
+      "release_sample": 61122,
+      "events": [
+        [
+          61122,
+          "miss",
+          17.0
+        ]
+      ]
+    },
+    {
+      "round": 2,
+      "exam": "indep",
+      "policy": "full",
+      "cue": 2,
+      "outcome": 0,
+      "onset_sample": 28800,
+      "release_sample": 61122,
+      "events": [
+        [
+          61122,
+          "miss",
+          17.0
+        ]
+      ]
+    },
+    {
+      "round": 3,
+      "exam": "clued",
+      "policy": "reflex",
+      "cue": 1,
+      "outcome": 1,
+      "onset_sample": 28800,
+      "release_sample": 92663,
+      "events": [
+        [
+          92663,
+          "miss",
+          7.0
+        ],
+        [
+          93440,
+          "open",
+          2.5
+        ]
+      ]
+    },
+    {
+      "round": 3,
+      "exam": "clued",
+      "policy": "one_bit",
+      "cue": 1,
+      "outcome": 1,
+      "onset_sample": 28800,
+      "release_sample": 92663,
+      "events": [
+        [
+          54400,
+          "open",
+          22.5
+        ],
+        [
+          86400,
+          "open",
+          18.0
+        ],
+        [
+          92663,
+          "hit",
+          28.0
+        ]
+      ]
+    },
+    {
+      "round": 3,
+      "exam": "clued",
+      "policy": "full",
+      "cue": 1,
+      "outcome": 1,
+      "onset_sample": 28800,
+      "release_sample": 92663,
+      "events": [
+        [
+          86400,
+          "open",
+          22.5
+        ],
+        [
+          92663,
+          "hit",
+          32.5
+        ]
+      ]
+    },
+    {
+      "round": 3,
+      "exam": "swap",
+      "policy": "reflex",
+      "cue": 1,
+      "outcome": 1,
+      "onset_sample": 28800,
+      "release_sample": 92663,
+      "events": [
+        [
+          92663,
+          "miss",
+          7.0
+        ],
+        [
+          93440,
+          "open",
+          2.5
+        ]
+      ]
+    },
+    {
+      "round": 3,
+      "exam": "swap",
+      "policy": "one_bit",
+      "cue": 1,
+      "outcome": 1,
+      "onset_sample": 28800,
+      "release_sample": 92663,
+      "events": [
+        [
+          54400,
+          "open",
+          22.5
+        ],
+        [
+          86400,
+          "open",
+          18.0
+        ],
+        [
+          92663,
+          "hit",
+          28.0
+        ]
+      ]
+    },
+    {
+      "round": 3,
+      "exam": "swap",
+      "policy": "full",
+      "cue": 1,
+      "outcome": 1,
+      "onset_sample": 28800,
+      "release_sample": 92663,
+      "events": [
+        [
+          86400,
+          "open",
+          12.5
+        ],
+        [
+          92663,
+          "hit",
+          22.5
+        ]
+      ]
+    },
+    {
+      "round": 3,
+      "exam": "indep",
+      "policy": "reflex",
+      "cue": 2,
+      "outcome": 1,
+      "onset_sample": 28800,
+      "release_sample": 92663,
+      "events": [
+        [
+          92663,
+          "miss",
+          7.0
+        ],
+        [
+          93440,
+          "open",
+          2.5
+        ]
+      ]
+    },
+    {
+      "round": 3,
+      "exam": "indep",
+      "policy": "one_bit",
+      "cue": 2,
+      "outcome": 1,
+      "onset_sample": 28800,
+      "release_sample": 92663,
+      "events": [
+        [
+          92663,
+          "miss",
+          16.0
+        ]
+      ]
+    },
+    {
+      "round": 3,
+      "exam": "indep",
+      "policy": "full",
+      "cue": 2,
+      "outcome": 1,
+      "onset_sample": 28800,
+      "release_sample": 92663,
+      "events": [
+        [
+          92663,
+          "miss",
+          16.0
+        ]
+      ]
+    },
+    {
+      "round": 4,
+      "exam": "clued",
+      "policy": "reflex",
+      "cue": 2,
+      "outcome": 2,
+      "onset_sample": 24320,
+      "release_sample": null,
+      "events": []
+    },
+    {
+      "round": 4,
+      "exam": "clued",
+      "policy": "one_bit",
+      "cue": 2,
+      "outcome": 2,
+      "onset_sample": 24320,
+      "release_sample": null,
+      "events": []
+    },
+    {
+      "round": 4,
+      "exam": "clued",
+      "policy": "full",
+      "cue": 2,
+      "outcome": 2,
+      "onset_sample": 24320,
+      "release_sample": null,
+      "events": []
+    },
+    {
+      "round": 4,
+      "exam": "swap",
+      "policy": "reflex",
+      "cue": 2,
+      "outcome": 2,
+      "onset_sample": 24320,
+      "release_sample": null,
+      "events": []
+    },
+    {
+      "round": 4,
+      "exam": "swap",
+      "policy": "one_bit",
+      "cue": 2,
+      "outcome": 2,
+      "onset_sample": 24320,
+      "release_sample": null,
+      "events": []
+    },
+    {
+      "round": 4,
+      "exam": "swap",
+      "policy": "full",
+      "cue": 2,
+      "outcome": 2,
+      "onset_sample": 24320,
+      "release_sample": null,
+      "events": []
+    },
+    {
+      "round": 4,
+      "exam": "indep",
+      "policy": "reflex",
+      "cue": 2,
+      "outcome": 2,
+      "onset_sample": 24320,
+      "release_sample": null,
+      "events": []
+    },
+    {
+      "round": 4,
+      "exam": "indep",
+      "policy": "one_bit",
+      "cue": 2,
+      "outcome": 2,
+      "onset_sample": 24320,
+      "release_sample": null,
+      "events": []
+    },
+    {
+      "round": 4,
+      "exam": "indep",
+      "policy": "full",
+      "cue": 2,
+      "outcome": 2,
+      "onset_sample": 24320,
+      "release_sample": null,
+      "events": []
+    },
+    {
+      "round": 5,
+      "exam": "clued",
+      "policy": "reflex",
+      "cue": 1,
+      "outcome": 1,
+      "onset_sample": 23680,
+      "release_sample": 87757,
+      "events": [
+        [
+          87757,
+          "miss",
+          0.5
+        ],
+        [
+          88320,
+          "open",
+          -4.0
+        ]
+      ]
+    },
+    {
+      "round": 5,
+      "exam": "clued",
+      "policy": "one_bit",
+      "cue": 1,
+      "outcome": 1,
+      "onset_sample": 23680,
+      "release_sample": 87757,
+      "events": [
+        [
+          49280,
+          "open",
+          21.5
+        ],
+        [
+          81280,
+          "open",
+          17.0
+        ],
+        [
+          87757,
+          "hit",
+          27.0
+        ]
+      ]
+    },
+    {
+      "round": 5,
+      "exam": "clued",
+      "policy": "full",
+      "cue": 1,
+      "outcome": 1,
+      "onset_sample": 23680,
+      "release_sample": 87757,
+      "events": [
+        [
+          81280,
+          "open",
+          26.0
+        ],
+        [
+          87757,
+          "hit",
+          36.0
+        ]
+      ]
+    },
+    {
+      "round": 5,
+      "exam": "swap",
+      "policy": "reflex",
+      "cue": 1,
+      "outcome": 1,
+      "onset_sample": 23680,
+      "release_sample": 87757,
+      "events": [
+        [
+          87757,
+          "miss",
+          0.5
+        ],
+        [
+          88320,
+          "open",
+          -4.0
+        ]
+      ]
+    },
+    {
+      "round": 5,
+      "exam": "swap",
+      "policy": "one_bit",
+      "cue": 1,
+      "outcome": 1,
+      "onset_sample": 23680,
+      "release_sample": 87757,
+      "events": [
+        [
+          49280,
+          "open",
+          21.5
+        ],
+        [
+          81280,
+          "open",
+          17.0
+        ],
+        [
+          87757,
+          "hit",
+          27.0
+        ]
+      ]
+    },
+    {
+      "round": 5,
+      "exam": "swap",
+      "policy": "full",
+      "cue": 1,
+      "outcome": 1,
+      "onset_sample": 23680,
+      "release_sample": 87757,
+      "events": [
+        [
+          81280,
+          "open",
+          16.0
+        ],
+        [
+          87757,
+          "hit",
+          26.0
+        ]
+      ]
+    },
+    {
+      "round": 5,
+      "exam": "indep",
+      "policy": "reflex",
+      "cue": 0,
+      "outcome": 1,
+      "onset_sample": 23680,
+      "release_sample": 87757,
+      "events": [
+        [
+          87757,
+          "miss",
+          0.5
+        ],
+        [
+          88320,
+          "open",
+          -4.0
+        ]
+      ]
+    },
+    {
+      "round": 5,
+      "exam": "indep",
+      "policy": "one_bit",
+      "cue": 0,
+      "outcome": 1,
+      "onset_sample": 23680,
+      "release_sample": 87757,
+      "events": [
+        [
+          49280,
+          "open",
+          9.5
+        ],
+        [
+          81280,
+          "open",
+          5.0
+        ],
+        [
+          87757,
+          "hit",
+          15.0
+        ]
+      ]
+    },
+    {
+      "round": 5,
+      "exam": "indep",
+      "policy": "full",
+      "cue": 0,
+      "outcome": 1,
+      "onset_sample": 23680,
+      "release_sample": 87757,
+      "events": [
+        [
+          49280,
+          "open",
+          9.5
+        ],
+        [
+          87757,
+          "miss",
+          9.5
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>音乐海洋 · 声源库 01</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#08171f;color:#e9f7f5;font:15px/1.55 "Segoe UI","Microsoft YaHei",sans-serif}main{max-width:1130px;margin:auto;padding:36px 26px}header,nav,.player,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between}h1{font-size:34px;letter-spacing:.06em;margin:3px 0 10px}em{font-style:normal;color:#78ddcf;font-size:12px;letter-spacing:.1em}small,p,summary{color:#a2bfc4}p{margin:0 0 22px}strong{font:500 30px/1.2 Consolas,monospace;color:#fcd597}nav{margin:16px 0}button,input,select{color:inherit;background:#102d36;border:1px solid #26434c;padding:8px 13px;border-radius:8px;font:inherit;cursor:pointer}input{margin-left:auto;min-width:170px;cursor:text}button.active,button:hover{background:#88e5cf;color:#042426}.player button{border-radius:50%;height:42px;width:42px;padding:0;flex-shrink:0}.player{flex-wrap:nowrap}.player>div{flex:1}.bars{display:flex;align-items:center;height:38px;gap:1px}.bars i{flex:1;background:#52b6ad;min-width:1px}.playing .bars i{background:#ffce82}article{display:grid;grid-template-columns:1.15fr 1fr 0.84fr;gap:32px;align-items:center;border-top:1px solid #203c44;padding:17px 0}article[data-kind=event] em{color:#fcd597}article[hidden]{display:none}h3{margin:3px 0;font-weight:550;font-size:17px}a{color:#97e6dd;text-decoration:none;font-size:14px}a:hover{text-decoration:underline}.credits small{display:block;margin-top:4px;font-size:11px;overflow-wrap:anywhere}footer{justify-content:space-between;padding-bottom:14px}#state{color:#eac385}#intro{padding:14px;background:#0f2831;border-radius:9px;margin-bottom:16px}select{max-width:100%}
+@media(max-width:800px){main{padding:18px 15px}h1{font-size:26px}article{grid-template-columns:1fr;gap:10px}input{margin:0;width:100%}.bars{max-width:360px}nav{gap:6px}button{font-size:14px}}
+</style><main><header><div><em>TSL EVO　 /　 OCEAN　01</em><h1>音乐海洋 · 声源库</h1></div>
+<div><strong>@N@</strong> 条　 <strong>@DUR@</strong> 分:秒</div></header>
+<p>开发专用 · 试听从响度峰值附近截取，最长 10 秒，已单独调节音量。完整 WAV 保留原有电平，建议先调低音量。</p>
+<div id="intro">海洋事件包含变速资料和低带宽信号。结构声包含艺术处理。两类都与自然连续录音分开标记。所有试听均内嵌，完整文件需保留本地目录。</div>
+<nav><button data-key="all" class="active">全部</button>@BUTTONS@<input id="search" aria-label="搜索声源" placeholder="搜索声源、录制者、编号"></nav>
+<footer><select id="pack" aria-label="实验预设"><option value="">所有声源</option><option value="wild">自然混合 · wild</option><option value="steel">结构与交通 · steel</option><option value="contrast">跨场景 · contrast</option><option value="events">短事件压力测试 · events</option></select><small id="state"></small><small id="count"></small></footer>
+@ROWS@
+</main><script>
+const packs=@PACKS@, cards=[...document.querySelectorAll('article')],keys=[...document.querySelectorAll('[data-key]')];
+const search=document.querySelector('#search'),pack=document.querySelector('#pack'),audio=new Audio(),state=document.querySelector('#state');
+let group='all',playing=null;
+function stop(){if(playing){playing.textContent='▶';playing.classList.remove('active');playing.closest('article').classList.remove('playing')}audio.pause();playing=null;state.textContent=''}
+function filter(){stop();let n=0;keys.forEach(k=>k.classList.toggle('active',k.dataset.key===group));
+for(const el of cards){el.hidden=!((group==='all'||el.dataset.kind===group)&&(!pack.value||packs[pack.value].includes(el.dataset.id))&&el.textContent.toLowerCase().includes(search.value.trim().toLowerCase()));if(!el.hidden)n++}
+document.querySelector('#count').textContent='已显示 '+n+' 条'}
+keys.forEach(k=>k.onclick=()=>{group=k.dataset.key;pack.value='';filter()});
+pack.onchange=()=>{group='all';search.value='';filter()};search.oninput=filter;
+document.querySelectorAll('[data-clip]').forEach(b=>b.onclick=async()=>{const again=playing===b;stop();if(again)return;playing=b;
+audio.src='data:audio/wav;base64,'+b.dataset.clip;b.textContent='■';b.classList.add('active');b.closest('article').classList.add('playing');
+state.textContent='试听中 · '+b.closest('article').dataset.id;try{await audio.play()}catch(err){if(playing===b){stop();state.textContent='请在本机浏览器中打开页面'}}});
+audio.onended=stop;filter()
+</script></html>

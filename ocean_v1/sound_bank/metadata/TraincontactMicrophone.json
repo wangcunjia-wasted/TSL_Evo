@@ -1,0 +1,55 @@
+{
+ "identifier": "TraincontactMicrophone",
+ "creator": "12 Gates to the City",
+ "date": "2016-09-08",
+ "title": "Train (contact microphone)",
+ "licenseurl": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+ "description": "A mono audio recording from inside a train using a contact microphone, between Porth and Trehafod, Wales, 8 September 2016.<br />",
+ "subject": [
+  "Train",
+  "contact microphone",
+  "Wales",
+  "field recording",
+  "12 Gates to the City",
+  "hebdomadal sound project"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "Train (contact microphone).flac",
+   "length": "280.39",
+   "size": "19085636",
+   "source": "derivative",
+   "md5": "138718d9e4ee8741bc8440d412935cc7",
+   "sha1": "af2118669ea5bdb897e1ddc8b9d9ac4ef012fcd5",
+   "format": "Flac"
+  },
+  {
+   "name": "Train (contact microphone).mp3",
+   "length": "04:40",
+   "size": "3302400",
+   "source": "derivative",
+   "md5": "a3d19f6e54b0b8b5bfc1b5dc9ed65666",
+   "sha1": "289baadf59484dee7fc24937d92a4176630aac2f",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "Train (contact microphone).ogg",
+   "length": "280.39",
+   "size": "2329071",
+   "source": "derivative",
+   "md5": "fac55648382adf995c6a0e1933b52f73",
+   "sha1": "23910dd9a2c373ca1a57acfe6790eeed908ba838",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "Train (contact microphone).wav",
+   "length": "280.39",
+   "size": "74191258",
+   "source": "original",
+   "md5": "e2ea1ea4f28f0cfb6d49211fbd806fac",
+   "sha1": "b6e07cd082adcacc2786213d2cfb55d08dbab501",
+   "format": "WAVE"
+  }
+ ]
+}

@@ -1,0 +1,2291 @@
+{
+  "results": {
+    "elite_B0_on": {
+      "rank": 1,
+      "ancestry": {
+        "id": "elite/on/0/8/37",
+        "parent": "elite/on/0/7/21",
+        "arrival": null,
+        "local_birth": 8
+      },
+      "clued": {
+        "net": -0.6625,
+        "lives": 2,
+        "survival": 2,
+        "positive": 1,
+        "viable": 1,
+        "early": 1.0,
+        "late": 0.5,
+        "false_open": 1.0,
+        "requests": 387.5,
+        "opens": 39.0,
+        "rejected": 697,
+        "live_opens": 78,
+        "live_hits": 3,
+        "hit_rate": 0.038461538461538464,
+        "gain": [
+          -80000,
+          27000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "actions": {
+        "early": {
+          "rounds": 2,
+          "requested": 167,
+          "opened": 19,
+          "rejected": 148,
+          "hit": 2,
+          "no_request": 0,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 18,
+          "inside": 7,
+          "too_late": 7,
+          "response": 135,
+          "hit_rate": 1.0,
+          "no_request_rate": 0.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 2,
+            "requested": 167,
+            "opened": 19,
+            "rejected": 148,
+            "hit": 2,
+            "no_request": 0,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 18,
+            "inside": 7,
+            "too_late": 7,
+            "response": 135,
+            "hit_rate": 1.0,
+            "no_request_rate": 0.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {
+            "-1480": 1,
+            "-840": 1,
+            "-240": 1,
+            "-160": 1,
+            "480": 1,
+            "520": 1,
+            "1080": 1,
+            "1120": 1,
+            "1680": 1,
+            "1800": 1,
+            "2280": 1,
+            "2400": 1,
+            "2880": 1,
+            "3000": 1,
+            "3600": 1,
+            "3640": 1,
+            "4360": 1,
+            "4400": 1,
+            "4960": 1
+          }
+        },
+        "late": {
+          "rounds": 2,
+          "requested": 196,
+          "opened": 19,
+          "rejected": 177,
+          "hit": 1,
+          "no_request": 1,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 89,
+          "inside": 5,
+          "too_late": 5,
+          "response": 97,
+          "hit_rate": 0.5,
+          "no_request_rate": 0.5,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 2,
+            "requested": 196,
+            "opened": 19,
+            "rejected": 177,
+            "hit": 1,
+            "no_request": 1,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 89,
+            "inside": 5,
+            "too_late": 5,
+            "response": 97,
+            "hit_rate": 0.5,
+            "no_request_rate": 0.5,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {
+            "-1240": 1,
+            "-1120": 1,
+            "-640": 1,
+            "-520": 1,
+            "-40": 1,
+            "120": 1,
+            "640": 1,
+            "720": 1,
+            "1320": 1,
+            "1840": 1,
+            "1920": 1,
+            "2440": 1,
+            "2520": 1,
+            "3040": 1,
+            "3320": 1,
+            "3640": 1,
+            "3920": 1,
+            "4240": 1,
+            "4560": 1
+          }
+        },
+        "empty": {
+          "rounds": 4,
+          "requested": 412,
+          "opened": 40,
+          "rejected": 372,
+          "false_open": 4,
+          "fully_observed_live_rounds": {
+            "rounds": 4,
+            "requested": 412,
+            "opened": 40,
+            "rejected": 372,
+            "false_open": 4
+          },
+          "opened_ms_from_onset": {
+            "-1240": 2,
+            "-960": 1,
+            "-640": 1,
+            "-560": 1,
+            "-480": 1,
+            "-360": 1,
+            "-40": 1,
+            "40": 1,
+            "120": 1,
+            "240": 1,
+            "560": 1,
+            "640": 1,
+            "800": 1,
+            "840": 1,
+            "1160": 1,
+            "1240": 1,
+            "1400": 1,
+            "1440": 1,
+            "1760": 1,
+            "1880": 1,
+            "2000": 1,
+            "2080": 1,
+            "2360": 1,
+            "2480": 1,
+            "2720": 1,
+            "2880": 1,
+            "3160": 2,
+            "3320": 1,
+            "3480": 1,
+            "3760": 2,
+            "3920": 1,
+            "4080": 1,
+            "4360": 2,
+            "4520": 1,
+            "4680": 1,
+            "5120": 1
+          }
+        }
+      },
+      "swap": {
+        "net": -0.61875,
+        "lives": 2,
+        "survival": 2,
+        "positive": 1,
+        "viable": 1,
+        "early": 1.0,
+        "late": 0.5,
+        "false_open": 1.0,
+        "requests": 382.0,
+        "opens": 38.5,
+        "rejected": 687,
+        "live_opens": 77,
+        "live_hits": 3,
+        "hit_rate": 0.03896103896103896,
+        "gain": [
+          -76500,
+          27000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "indep": {
+        "net": -1.86875,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.5,
+        "late": 0.5,
+        "false_open": 1.0,
+        "requests": 389.5,
+        "opens": 38.5,
+        "rejected": 702,
+        "live_opens": 77,
+        "live_hits": 2,
+        "hit_rate": 0.025974025974025976,
+        "gain": [
+          -73000,
+          -76500
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "survives": false,
+      "vs_swap": {
+        "mean": -0.04375,
+        "positive": 0,
+        "passes": false
+      },
+      "vs_indep": {
+        "mean": 1.20625,
+        "positive": 1,
+        "passes": false
+      },
+      "needs_controls": false
+    },
+    "rank_B0_on": {
+      "rank": 1,
+      "ancestry": {
+        "id": "rank/on/0/8/41",
+        "parent": "rank/on/0/7/mean",
+        "arrival": null,
+        "local_birth": 8
+      },
+      "clued": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "actions": {
+        "early": {
+          "rounds": 2,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 2,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 2,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 2,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "late": {
+          "rounds": 2,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 2,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 2,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 2,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "empty": {
+          "rounds": 4,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "false_open": 0,
+          "fully_observed_live_rounds": {
+            "rounds": 4,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "false_open": 0
+          },
+          "opened_ms_from_onset": {}
+        }
+      },
+      "swap": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "indep": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "survives": false,
+      "vs_swap": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "vs_indep": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "needs_controls": false
+    },
+    "elite_B1_on": {
+      "rank": 1,
+      "ancestry": {
+        "id": "elite/on/1/8/9",
+        "parent": "elite/on/1/7/33",
+        "arrival": null,
+        "local_birth": 8
+      },
+      "clued": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "actions": {
+        "early": {
+          "rounds": 3,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 3,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 3,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 3,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "late": {
+          "rounds": 4,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 4,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 4,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 4,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "empty": {
+          "rounds": 1,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "false_open": 0,
+          "fully_observed_live_rounds": {
+            "rounds": 1,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "false_open": 0
+          },
+          "opened_ms_from_onset": {}
+        }
+      },
+      "swap": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "indep": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "survives": false,
+      "vs_swap": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "vs_indep": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "needs_controls": false
+    },
+    "rank_B1_on": {
+      "rank": 1,
+      "ancestry": {
+        "id": "rank/on/1/8/9",
+        "parent": "rank/on/1/6/mean",
+        "arrival": null,
+        "local_birth": 8
+      },
+      "clued": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "actions": {
+        "early": {
+          "rounds": 3,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 3,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 3,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 3,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "late": {
+          "rounds": 4,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 4,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 4,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 4,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "empty": {
+          "rounds": 1,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "false_open": 0,
+          "fully_observed_live_rounds": {
+            "rounds": 1,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "false_open": 0
+          },
+          "opened_ms_from_onset": {}
+        }
+      },
+      "swap": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "indep": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "survives": false,
+      "vs_swap": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "vs_indep": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "needs_controls": false
+    },
+    "elite_B2_on": {
+      "rank": 1,
+      "ancestry": {
+        "id": "elite/on/2/7/41",
+        "parent": "elite/on/2/6/30",
+        "arrival": null,
+        "local_birth": 7
+      },
+      "clued": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "actions": {
+        "early": {
+          "rounds": 0,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 0,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": null,
+          "no_request_rate": null,
+          "overwritten_rate": null,
+          "premature_rate": null,
+          "fully_observed_live_rounds": {
+            "rounds": 0,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 0,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": null,
+            "no_request_rate": null,
+            "overwritten_rate": null,
+            "premature_rate": null
+          },
+          "opened_ms_from_onset": {}
+        },
+        "late": {
+          "rounds": 4,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 4,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 4,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 4,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "empty": {
+          "rounds": 4,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "false_open": 0,
+          "fully_observed_live_rounds": {
+            "rounds": 4,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "false_open": 0
+          },
+          "opened_ms_from_onset": {}
+        }
+      },
+      "swap": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "indep": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "survives": false,
+      "vs_swap": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "vs_indep": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "needs_controls": false
+    },
+    "rank_B2_on": {
+      "rank": 1,
+      "ancestry": {
+        "id": "rank/on/2/7/47",
+        "parent": "rank/on/2/6/mean",
+        "arrival": null,
+        "local_birth": 7
+      },
+      "clued": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "actions": {
+        "early": {
+          "rounds": 0,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 0,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": null,
+          "no_request_rate": null,
+          "overwritten_rate": null,
+          "premature_rate": null,
+          "fully_observed_live_rounds": {
+            "rounds": 0,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 0,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": null,
+            "no_request_rate": null,
+            "overwritten_rate": null,
+            "premature_rate": null
+          },
+          "opened_ms_from_onset": {}
+        },
+        "late": {
+          "rounds": 4,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 4,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 4,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 4,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "empty": {
+          "rounds": 4,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "false_open": 0,
+          "fully_observed_live_rounds": {
+            "rounds": 4,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "false_open": 0
+          },
+          "opened_ms_from_onset": {}
+        }
+      },
+      "swap": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "indep": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "survives": false,
+      "vs_swap": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "vs_indep": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "needs_controls": false
+    },
+    "elite_B3_on": {
+      "rank": 1,
+      "ancestry": {
+        "id": "elite/on/3/8/41",
+        "parent": "elite/on/3/7/8",
+        "arrival": null,
+        "local_birth": 8
+      },
+      "clued": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "actions": {
+        "early": {
+          "rounds": 3,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 3,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 3,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 3,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "late": {
+          "rounds": 3,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 3,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 3,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 3,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "empty": {
+          "rounds": 2,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "false_open": 0,
+          "fully_observed_live_rounds": {
+            "rounds": 2,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "false_open": 0
+          },
+          "opened_ms_from_onset": {}
+        }
+      },
+      "swap": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "indep": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "survives": false,
+      "vs_swap": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "vs_indep": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "needs_controls": false
+    },
+    "elite_B3_off": {
+      "rank": 1,
+      "ancestry": {
+        "id": "elite/off/3/8/41",
+        "parent": "elite/off/3/7/42",
+        "arrival": null,
+        "local_birth": 8
+      },
+      "clued": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "actions": {
+        "early": {
+          "rounds": 3,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 3,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 3,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 3,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "late": {
+          "rounds": 3,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 3,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 3,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 3,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "empty": {
+          "rounds": 2,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "false_open": 0,
+          "fully_observed_live_rounds": {
+            "rounds": 2,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "false_open": 0
+          },
+          "opened_ms_from_onset": {}
+        }
+      },
+      "swap": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "indep": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "survives": false,
+      "vs_swap": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "vs_indep": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "needs_controls": false
+    },
+    "elite_B3_stop": {
+      "rank": 1,
+      "ancestry": {
+        "id": "elite/stop/3/8/41",
+        "parent": "elite/stop/3/7/8",
+        "arrival": null,
+        "local_birth": 8
+      },
+      "clued": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "actions": {
+        "early": {
+          "rounds": 3,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 3,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 3,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 3,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "late": {
+          "rounds": 3,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 3,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 3,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 3,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "empty": {
+          "rounds": 2,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "false_open": 0,
+          "fully_observed_live_rounds": {
+            "rounds": 2,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "false_open": 0
+          },
+          "opened_ms_from_onset": {}
+        }
+      },
+      "swap": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "indep": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "survives": false,
+      "vs_swap": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "vs_indep": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "needs_controls": false
+    },
+    "rank_B3_on": {
+      "rank": 1,
+      "ancestry": {
+        "id": "rank/on/3/8/41",
+        "parent": "rank/on/3/6/mean",
+        "arrival": null,
+        "local_birth": 8
+      },
+      "clued": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "actions": {
+        "early": {
+          "rounds": 3,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 3,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 3,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 3,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "late": {
+          "rounds": 3,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 3,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 3,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 3,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "empty": {
+          "rounds": 2,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "false_open": 0,
+          "fully_observed_live_rounds": {
+            "rounds": 2,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "false_open": 0
+          },
+          "opened_ms_from_onset": {}
+        }
+      },
+      "swap": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "indep": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "survives": false,
+      "vs_swap": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "vs_indep": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "needs_controls": false
+    },
+    "rank_B3_off": {
+      "rank": 1,
+      "ancestry": {
+        "id": "rank/off/3/8/41",
+        "parent": "rank/off/3/6/mean",
+        "arrival": null,
+        "local_birth": 8
+      },
+      "clued": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "actions": {
+        "early": {
+          "rounds": 3,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 3,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 3,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 3,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "late": {
+          "rounds": 3,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 3,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 3,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 3,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "empty": {
+          "rounds": 2,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "false_open": 0,
+          "fully_observed_live_rounds": {
+            "rounds": 2,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "false_open": 0
+          },
+          "opened_ms_from_onset": {}
+        }
+      },
+      "swap": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "indep": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "survives": false,
+      "vs_swap": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "vs_indep": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "needs_controls": false
+    },
+    "rank_B3_stop": {
+      "rank": 1,
+      "ancestry": {
+        "id": "rank/stop/3/8/41",
+        "parent": "rank/stop/3/6/mean",
+        "arrival": null,
+        "local_birth": 8
+      },
+      "clued": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "actions": {
+        "early": {
+          "rounds": 3,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 3,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 3,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 3,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "late": {
+          "rounds": 3,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "hit": 0,
+          "no_request": 3,
+          "overwritten": 0,
+          "premature": 0,
+          "before": 0,
+          "inside": 0,
+          "too_late": 0,
+          "response": 0,
+          "hit_rate": 0.0,
+          "no_request_rate": 1.0,
+          "overwritten_rate": 0.0,
+          "premature_rate": 0.0,
+          "fully_observed_live_rounds": {
+            "rounds": 3,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "hit": 0,
+            "no_request": 3,
+            "overwritten": 0,
+            "premature": 0,
+            "before": 0,
+            "inside": 0,
+            "too_late": 0,
+            "response": 0,
+            "hit_rate": 0.0,
+            "no_request_rate": 1.0,
+            "overwritten_rate": 0.0,
+            "premature_rate": 0.0
+          },
+          "opened_ms_from_onset": {}
+        },
+        "empty": {
+          "rounds": 2,
+          "requested": 0,
+          "opened": 0,
+          "rejected": 0,
+          "false_open": 0,
+          "fully_observed_live_rounds": {
+            "rounds": 2,
+            "requested": 0,
+            "opened": 0,
+            "rejected": 0,
+            "false_open": 0
+          },
+          "opened_ms_from_onset": {}
+        }
+      },
+      "swap": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "indep": {
+        "net": -1.0,
+        "lives": 2,
+        "survival": 2,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0,
+        "requests": 0.0,
+        "opens": 0.0,
+        "rejected": 0,
+        "live_opens": 0,
+        "live_hits": 0,
+        "hit_rate": 0.0,
+        "gain": [
+          -40000,
+          -40000
+        ],
+        "death": [
+          -1,
+          -1
+        ]
+      },
+      "survives": false,
+      "vs_swap": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "vs_indep": {
+        "mean": 0.0,
+        "positive": 0,
+        "passes": false
+      },
+      "needs_controls": false
+    }
+  },
+  "seconds": 0.26446720003150403,
+  "frames": 46080
+}

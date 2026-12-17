@@ -1,0 +1,49 @@
+{
+ "identifier": "noaa-pmel-acoustics-hb-ship-amsnp",
+ "creator": "NOAA PMEL Acoustics Program",
+ "date": null,
+ "title": "Broadband ship noise - American Samoa hydrophone (AMSNP)",
+ "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "description": "Broadband ship noise - American Samoa hydrophone (AMSNP).\n\nABOUT\nRecording from the NOAA Pacific Marine Environmental Laboratory (PMEL)\nAcoustics Program sound library. Linked from PMEL's own pages:\nhttps://www.pmel.noaa.gov/acoustics/multimedia.html\n\nSOURCE (original)\nhttps://www.pmel.noaa.gov/acoustics/multimedia/HB-ship-AMSNP.wav\n\nPROVENANCE (this copy)\nMirrored from the live NOAA PMEL Acoustics Program website (https://www.pmel.noaa.gov/acoustics/multimedia/HB-ship-AMSNP.wav, fetched 2026-09-29). Bit-exact copy; no processing applied. Note: Linked from the PMEL Acoustics Multimedia hub; title derived from filename (hydrophone-broadband ship noise, American Samoa).\n\nCREDIT\nNOAA PMEL Acoustics Program\n\nRIGHTS\nPublic domain (U.S. Government work, 17 U.S.C. sec. 105). Per the PMEL\nAcoustics Program (policy verified 2026-09-27/29): information presented\non the PMEL Acoustics Program webpage is considered public information\nand may be distributed freely. Please cite NOAA PMEL Acoustics Program\nas the source and include the appropriate URL.\n\nMirrored to archive.org by the Hessel Digital Library (HDL) for\npreservation access.",
+ "subject": [
+  "PMEL",
+  "NOAA",
+  "acoustics",
+  "ocean acoustics",
+  "hydrophone",
+  "ambient ocean sound",
+  "digital preservation",
+  "shipping noise",
+  "anthropogenic sound"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "HB-ship-AMSNP.flac",
+   "length": "8.52",
+   "size": "70316",
+   "source": "derivative",
+   "md5": "dc2d6381ad39764d7d4f7739c843778d",
+   "sha1": "b3f4136eed2685100a6ded54a190aa4cfafe26b4",
+   "format": "Flac"
+  },
+  {
+   "name": "HB-ship-AMSNP.mp3",
+   "length": "00:08",
+   "size": "26784",
+   "source": "derivative",
+   "md5": "91faca64a8d42ed980ac316ce74e70c7",
+   "sha1": "05cce09a87e0bf56800ba8e8911ed82bf0b3ca57",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "HB-ship-AMSNP.wav",
+   "length": "8.52",
+   "size": "85194",
+   "source": "original",
+   "md5": "3c263d796eb3d2673fddc8067a8ac02f",
+   "sha1": "8509c0efaf270b40bb566e8d3699e597dcd03c5a",
+   "format": "WAVE"
+  }
+ ]
+}

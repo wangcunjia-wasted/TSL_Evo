@@ -1,0 +1,77 @@
+{
+  "deploy_version": "s92_stepB_B_v1",
+  "frozen_before_blind_utc": "2026-12-16T11:57:30Z",
+  "selected_on": "evo_val (3 music + 3 env disjoint 4-tuples, ST+TS 50/50, ZERO blind peeking)",
+  "arm_key": "B",
+  "mode": "static",
+  "gamma": null,
+  "selected_seed": 8201,
+  "selected_cid": 275,
+  "evo_train_obj": 0.2567605413436854,
+  "evo_val_obj": 0.2654137898153792,
+  "feature_names": [
+    "intercept",
+    "is_live_saved",
+    "base_is_prior",
+    "rel_gain_10",
+    "rel_gain_3",
+    "win_frac_10",
+    "rel_pred_div",
+    "n_evid_norm"
+  ],
+  "r": 1.0,
+  "u": [
+    0.043726711183155104,
+    0.010516387602451787,
+    0.6697137397316993,
+    0.45437807558760124,
+    0.5203981057213233,
+    0.14196660551427773,
+    -0.08924943967900684,
+    -0.20992208925738345
+  ],
+  "theta_0": [
+    0.043726711183155104,
+    0.010516387602451787,
+    0.6697137397316993,
+    0.45437807558760124,
+    0.5203981057213233,
+    0.14196660551427773,
+    -0.08924943967900684,
+    -0.20992208925738345
+  ],
+  "rls_config": {
+    "features": [
+      "intercept",
+      "is_live_saved",
+      "base_is_prior",
+      "rel_gain_10",
+      "rel_gain_3",
+      "win_frac_10",
+      "rel_pred_div",
+      "n_evid_norm"
+    ],
+    "l2_reg": 10.0,
+    "scale_floor": 0.001,
+    "scale_win": 10,
+    "feat_clip": 5.0,
+    "target_clip": 5.0,
+    "min_evid": 5,
+    "gamma_main": 0.999,
+    "gamma_control": 1.0,
+    "gamma_A_lowcost_ref": 0.995,
+    "hysteresis": false
+  },
+  "code_sha256_prefix": {
+    "world_v1.py": "45166d881cfc7ac1",
+    "features_v1.py": "22cd3c225b5969f5",
+    "wiring_v1.py": "f431379d01d25dc8",
+    "tsl_stream.py": "34f15f7bac41ebaf",
+    "manifest.py": "b049e162e39df1bb",
+    "s88_longlife_core.py": "880a09760444f399",
+    "s90_forgetting_core.py": "a28d319a62cb4702",
+    "verify_s92_gamma0999_unit.py": "e0e0f833dc1e7982",
+    "audit_s92_stepB_formal.py": "b7709210b0ff85d2",
+    "verify_s92_stepB_clean_e2e.py": "7bf28fc5f37471d8"
+  }
+}

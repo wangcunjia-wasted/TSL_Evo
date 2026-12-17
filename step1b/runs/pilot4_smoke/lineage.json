@@ -1,0 +1,146 @@
+{
+  "4_elite_B3_on": {
+    "founder": "elite/on/3/0/5",
+    "arrivals": [],
+    "chain": [
+      "elite/on/3/0/5",
+      "elite/on/3/1/8",
+      "elite/on/3/2/19",
+      "elite/on/3/4/9"
+    ]
+  },
+  "4_elite_B3_off": {
+    "founder": "elite/off/3/0/5",
+    "arrivals": [],
+    "chain": [
+      "elite/off/3/0/5",
+      "elite/off/3/1/8",
+      "elite/off/3/2/19",
+      "elite/off/3/4/9"
+    ]
+  },
+  "4_rank_B3_on": {
+    "founder": "rank/on/3/0/5",
+    "arrivals": [],
+    "chain": [
+      "rank/on/3/0/5",
+      "rank/on/3/1/mean",
+      "rank/on/3/2/mean",
+      "rank/on/3/3/mean",
+      "rank/on/3/4/9"
+    ]
+  },
+  "4_rank_B3_off": {
+    "founder": "rank/off/3/0/5",
+    "arrivals": [],
+    "chain": [
+      "rank/off/3/0/5",
+      "rank/off/3/1/mean",
+      "rank/off/3/2/mean",
+      "rank/off/3/3/mean",
+      "rank/off/3/4/9"
+    ]
+  },
+  "4_p2_B3_on": {
+    "founder": "p2/on/3/0/5",
+    "arrivals": [],
+    "chain": [
+      "p2/on/3/0/5",
+      "p2/on/3/1/11",
+      "p2/on/3/2/32",
+      "p2/on/3/4/37"
+    ]
+  },
+  "4_p2_B3_off": {
+    "founder": "p2/off/3/0/5",
+    "arrivals": [],
+    "chain": [
+      "p2/off/3/0/5",
+      "p2/off/3/1/11",
+      "p2/off/3/2/32",
+      "p2/off/3/4/37"
+    ]
+  },
+  "8_elite_B3_on": {
+    "founder": "elite/on/3/0/3",
+    "arrivals": [],
+    "chain": [
+      "elite/on/3/0/3",
+      "elite/on/3/1/29",
+      "elite/on/3/2/9",
+      "elite/on/3/4/20",
+      "elite/on/3/6/50",
+      "elite/on/3/7/8",
+      "elite/on/3/8/41"
+    ]
+  },
+  "8_elite_B3_off": {
+    "founder": "elite/off/3/0/3",
+    "arrivals": [],
+    "chain": [
+      "elite/off/3/0/3",
+      "elite/off/3/1/29",
+      "elite/off/3/2/9",
+      "elite/off/3/4/20",
+      "elite/off/3/5/44",
+      "elite/off/3/6/14",
+      "elite/off/3/7/42",
+      "elite/off/3/8/41"
+    ]
+  },
+  "8_elite_B3_stop": {
+    "founder": "elite/on/3/0/3",
+    "arrivals": [],
+    "chain": [
+      "elite/on/3/0/3",
+      "elite/on/3/1/29",
+      "elite/on/3/2/9",
+      "elite/on/3/4/20",
+      "elite/stop/3/6/50",
+      "elite/stop/3/7/8",
+      "elite/stop/3/8/41"
+    ]
+  },
+  "8_rank_B3_on": {
+    "founder": "rank/on/3/0/5",
+    "arrivals": [],
+    "chain": [
+      "rank/on/3/0/5",
+      "rank/on/3/1/mean",
+      "rank/on/3/2/mean",
+      "rank/on/3/3/mean",
+      "rank/on/3/4/mean",
+      "rank/on/3/5/mean",
+      "rank/on/3/6/mean",
+      "rank/on/3/8/41"
+    ]
+  },
+  "8_rank_B3_off": {
+    "founder": "rank/off/3/0/5",
+    "arrivals": [],
+    "chain": [
+      "rank/off/3/0/5",
+      "rank/off/3/1/mean",
+      "rank/off/3/2/mean",
+      "rank/off/3/3/mean",
+      "rank/off/3/4/mean",
+      "rank/off/3/5/mean",
+      "rank/off/3/6/mean",
+      "rank/off/3/8/41"
+    ]
+  },
+  "8_rank_B3_stop": {
+    "founder": "rank/on/3/0/5",
+    "arrivals": [],
+    "chain": [
+      "rank/on/3/0/5",
+      "rank/on/3/1/mean",
+      "rank/on/3/2/mean",
+      "rank/on/3/3/mean",
+      "rank/on/3/4/mean",
+      "rank/stop/3/5/mean",
+      "rank/stop/3/6/mean",
+      "rank/stop/3/8/41"
+    ]
+  }
+}

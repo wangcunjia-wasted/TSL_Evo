@@ -1,0 +1,97 @@
+{
+  "pilot": "7B-2",
+  "rep": 0,
+  "smoke": false,
+  "fork": 240,
+  "finish": 256,
+  "lives": 4,
+  "rounds": 100,
+  "arms": [
+    "Flat-36",
+    "Flat-80",
+    "Bridge-80"
+  ],
+  "costs": [
+    0.2,
+    0.45,
+    0.85,
+    1.35,
+    2.0
+  ],
+  "windows": [
+    [
+      200,
+      680
+    ],
+    [
+      210,
+      630
+    ],
+    [
+      220,
+      590
+    ],
+    [
+      230,
+      560
+    ],
+    [
+      240,
+      540
+    ]
+  ],
+  "flat_late": [
+    1.84,
+    1.84,
+    1.84,
+    1.84,
+    1.84
+  ],
+  "bridge_late": [
+    1.04,
+    1.24,
+    1.44,
+    1.64,
+    1.84
+  ],
+  "resources": {
+    "Flat-36": [
+      64,
+      36,
+      36,
+      36,
+      36
+    ],
+    "Flat-80": [
+      64,
+      80,
+      80,
+      80,
+      80
+    ],
+    "Bridge-80": [
+      64,
+      80,
+      80,
+      80,
+      80
+    ]
+  },
+  "prior_west": [
+    0.06,
+    0.24,
+    0.7
+  ],
+  "w0_note": "W0=0.20 is a shared baseline across all 3 arms; no causal claim on 0.20 vs 0.35.",
+  "frozen": "7c9a7dea90be001cf19a1ebfd0b9fea2649d06fd545592f789e15c50502bbdc1",
+  "device": "cuda:0",
+  "files": {
+    "p7b2_world.py": "09ddf2c46c8f9804edd1552e255c4bf2e535c00b66bf99caa520a97ac78e4c8d",
+    "p7b2_evolve.py": "f27760636c0d1d36933d7abd4bb88847496f5ac973e5856b6452b4b9411eb0e5",
+    "p6b_evolve.py": "fae4025ddde9cea7f21c89829252f8e6f4ba476681d6fd7c46227eff108da79d",
+    "p6_physics.py": "bb3088733da8c542e8dd1f88726b4299aab06d35800c994622c15ad928e2b137",
+    "p4_gru.py": "dee5bee9bd3f01b40be978d598e1dd2808545d0b2e50097caeafa600e9698cd3",
+    "p7b_world.py": "7b1401e1ff6f34ad2717e61eb00fc8800e10fc37ef7ecdc47b5f1e739240970d",
+    "world.py": "b5b5e8275e63c1cc697766569a9edb70d869fad553a3573d2b74c19d16a6b25f"
+  }
+}

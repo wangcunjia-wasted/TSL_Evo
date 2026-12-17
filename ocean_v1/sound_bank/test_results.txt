@@ -1,0 +1,13 @@
+test_integrity (test_bank.Checks) ... ok
+wild M0 4.547473508864641e-13
+steel M0 4.547473508864641e-13
+contrast M0 4.547473508864641e-13
+events M0 6.821210263296962e-13
+test_m0 (test_bank.Checks) ... ok
+test_no_loop_or_implicit_event (test_bank.Checks) ... ok
+test_previews (test_bank.Checks) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 14.386s
+
+OK

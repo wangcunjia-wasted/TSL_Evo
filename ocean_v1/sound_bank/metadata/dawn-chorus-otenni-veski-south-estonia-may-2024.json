@@ -1,0 +1,48 @@
+{
+ "identifier": "dawn-chorus-otenni-veski-south-estonia-may-2024",
+ "creator": "John Grzinich",
+ "date": "2024-05-04",
+ "title": "Dawn Chorus Otenni Veski South Estonia May 4, 2024",
+ "licenseurl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "description": "Stereo field recording of the Dawn Chorus made in south Estonia on May 4th, 2024. The location is in the Ahja river valley in the Kiidjärve nature reserve.",
+ "subject": [
+  "field recording",
+  "dawn chorus",
+  "nature",
+  "environment",
+  "stereo",
+  "estonia",
+  "eesti",
+  "loodus"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "240504-Dawn_Chorus-Otenni_Veski-south_Estonia.flac",
+   "length": "6763.04",
+   "size": "495401476",
+   "source": "derivative",
+   "md5": "ecf341a0f59b9fdcca33e2af5c9ce134",
+   "sha1": "d9d2b76e45320f91bc2226c8dc4b0958fa1e964f",
+   "format": "Flac"
+  },
+  {
+   "name": "240504-Dawn_Chorus-Otenni_Veski-south_Estonia.mp3",
+   "length": "01:52:43",
+   "size": "164890812",
+   "source": "derivative",
+   "md5": "d9afd1add63c4aff93820239fc85aa9b",
+   "sha1": "4d3ddc95984d0000b8165df4410c84f527985e5b",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "240504-Dawn_Chorus-Otenni_Veski-south_Estonia.wav",
+   "length": "6763.04",
+   "size": "1193003068",
+   "source": "original",
+   "md5": "469d6bc095911a49b9524dd20326f7e4",
+   "sha1": "21229d3700d5e5f755455b12e8f4d1422821a2f9",
+   "format": "WAVE"
+  }
+ ]
+}

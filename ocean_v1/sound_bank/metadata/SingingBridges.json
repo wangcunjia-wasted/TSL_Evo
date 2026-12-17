@@ -1,0 +1,291 @@
+{
+ "identifier": "SingingBridges",
+ "creator": "Jodi Rose",
+ "date": null,
+ "title": "SingingBridges",
+ "licenseurl": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+ "description": "Brooklyn Bridge New York, Cables Recorded 23/07/02, Anzac Bridge Sydney Cables Recorded 20/06/1994; Green Bridge Brisbane Composition for Permanent Sound Installation 2006; Global Bridge Symphony composed with Michael Bates 2006; Heureka Silta Bridge Tikkurila Vantaa, Finland 29/03/04",
+ "subject": "bridge; singing; brisbane; new york; brooklyn; michael bates; music; experimental; industrial; ambient; finland; helsinki; australia; urban; sonic; soundscape; field recording; global bridge symphony; jodi rose; international; sound art; michael bates; installation ",
+ "source": null,
+ "files": [
+  {
+   "name": "01_anzac.flac",
+   "length": "215.33",
+   "size": "12098513",
+   "source": "derivative",
+   "md5": "fd4b5fbbfa55c58ab66823a80aeceb75",
+   "sha1": "ef81b1d0fc42edb770bf019e0d151f496ad07da0",
+   "format": "Flac"
+  },
+  {
+   "name": "01_anzac.mp3",
+   "length": "03:35",
+   "size": "4563456",
+   "source": "derivative",
+   "md5": "cdcdedbc3e2a6c613b10d9d65b16dbc8",
+   "sha1": "1d9c1bb5028bcb0f7e17078c34ff0985c46cdb7f",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "01_anzac.ogg",
+   "length": "215.33",
+   "size": "2626391",
+   "source": "derivative",
+   "md5": "7d36e0728fbbf4483660a8f7e0f49272",
+   "sha1": "e0118e27737e917d0b486d6feb0f22307e8f44f7",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "01_anzac.wav",
+   "length": "215.33",
+   "size": "37984844",
+   "source": "original",
+   "md5": "b2129a7fddf614ef2cd691fecd1f18d3",
+   "sha1": "84c576baa7129c2345b0d5d59cee39ee0cbb3481",
+   "format": "WAVE"
+  },
+  {
+   "name": "02Global_symphony_sampler.flac",
+   "length": "462.67",
+   "size": "27390119",
+   "source": "derivative",
+   "md5": "2bd418669a45cb1800e9900acabded78",
+   "sha1": "782107d9675791360c570d479afae6eaa6497d62",
+   "format": "Flac"
+  },
+  {
+   "name": "02Global_symphony_sampler.mp3",
+   "length": "07:42",
+   "size": "10131456",
+   "source": "derivative",
+   "md5": "747c40135cbcd58a6ab1c77d2ccb235f",
+   "sha1": "2a8c2ae65dfc108592f6c1e44df977f01e38bcb5",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "02Global_symphony_sampler.ogg",
+   "length": "462.67",
+   "size": "5890042",
+   "source": "derivative",
+   "md5": "d80003b716017bf3d78898092308b462",
+   "sha1": "3e0716c2f772594f2873aa144efc8734333c2bb9",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "02Global_symphony_sampler.wav",
+   "length": "462.67",
+   "size": "81614444",
+   "source": "original",
+   "md5": "be140adb4b24b341e386327670f4032f",
+   "sha1": "1999ed3be005183942af974858f97421ab8141ba",
+   "format": "WAVE"
+  },
+  {
+   "name": "06_live_club_gloria_helsinki.mp3",
+   "length": "1435.06",
+   "size": "22961032",
+   "source": "original",
+   "md5": "5088f73df7c8683da7161b6d53b4c9cf",
+   "sha1": "388da9a3482c7189fde7ad6233994b8a73c99f01",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "06_live_club_gloria_helsinki.ogg",
+   "length": "1434.93",
+   "size": "14665554",
+   "source": "derivative",
+   "md5": "4f138a1c8eb43ce373fe99f720fe9110",
+   "sha1": "cb4e1c395d728fd6a22af8eaa4a017c34618ad11",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "09_brooklyn.flac",
+   "length": "490.59",
+   "size": "35533699",
+   "source": "derivative",
+   "md5": "a477aa6e64f13d08b7c916d1cc7b1170",
+   "sha1": "94ea922d5cdaba93d45924661a464f7d71b4a11c",
+   "format": "Flac"
+  },
+  {
+   "name": "09_brooklyn.mp3",
+   "length": "08:10",
+   "size": "10529792",
+   "source": "derivative",
+   "md5": "5c25ce84a1cf2a9e0b39b6b381f5b427",
+   "sha1": "fd8786808425055aeb65d1a6dc2bdefc1c5c122f",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "09_brooklyn.ogg",
+   "length": "490.59",
+   "size": "5563902",
+   "source": "derivative",
+   "md5": "18ae817c10dcbc0fdac8cb27e2c7c9d5",
+   "sha1": "941baefc3f93110b5882b06e32f1856af8b496d9",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "09_brooklyn.wav",
+   "length": "490.59",
+   "size": "86539532",
+   "source": "original",
+   "md5": "a65c980f0ebadaf664ac47f8019216de",
+   "sha1": "57e7efffdf2b7b05c7a0b1c237f07b1cb01562b4",
+   "format": "WAVE"
+  },
+  {
+   "name": "10_goldengate.mp3",
+   "length": "598.02",
+   "size": "9568397",
+   "source": "original",
+   "md5": "a1a334369e89b0bd7b65464e44f0eb9d",
+   "sha1": "b4ea7cdd1b528cfb8425c4d7ff3621691b19819f",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "10_goldengate.ogg",
+   "length": "597.89",
+   "size": "6003731",
+   "source": "derivative",
+   "md5": "9b33d5ddca84f5d951097c0094c6a0a3",
+   "sha1": "845fcbe464a62d152a090ae9c16d98adeff81ad3",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "12_heurekasilta.flac",
+   "length": "302.25",
+   "size": "23045121",
+   "source": "derivative",
+   "md5": "a967d66ad6966a940eb19cb3d643205f",
+   "sha1": "072bbd424808851be2ce18a9855ad1fe022e1479",
+   "format": "Flac"
+  },
+  {
+   "name": "12_heurekasilta.mp3",
+   "length": "05:02",
+   "size": "7324672",
+   "source": "derivative",
+   "md5": "1c5920aa5a21218d2c536eb6bd946d51",
+   "sha1": "3c401294ffe2443e2f7263a839149225b348c5dc",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "12_heurekasilta.ogg",
+   "length": "302.25",
+   "size": "4027992",
+   "source": "derivative",
+   "md5": "88ee8ca381f04f7da6cb5fe7215f1dd6",
+   "sha1": "97ca406813fce9fc944bfbd7f3e9736bad381af3",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "12_heurekasilta.wav",
+   "length": "302.25",
+   "size": "53317532",
+   "source": "original",
+   "md5": "a0441d5094b722a9d759e23d7c0807ef",
+   "sha1": "bfe77da792cbf47db69b7b7f084f3c4f308696fc",
+   "format": "WAVE"
+  },
+  {
+   "name": "14_JacobKirkegaard.mp3",
+   "length": "312.48",
+   "size": "4999690",
+   "source": "original",
+   "md5": "08aa3ca77ca292986ae4cd26310653ba",
+   "sha1": "db9de6b660c1193c144435d70549fb9df031fe79",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "14_JacobKirkegaard.ogg",
+   "length": "312.35",
+   "size": "3123548",
+   "source": "derivative",
+   "md5": "bacf6d4efe7237dcb13df309f7a4c05d",
+   "sha1": "115098ab9482bd61ee57356468035137c2dd18d1",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "Liveatelectrofringe.mp3",
+   "length": "1093.1",
+   "size": "17489554",
+   "source": "original",
+   "md5": "d85169dde72a2d5db4273fa93ccb066f",
+   "sha1": "d862e19a1ffdc0e1cfd5fd8a243b568cef96e21f",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "Liveatelectrofringe.ogg",
+   "length": "1092.96",
+   "size": "11177455",
+   "source": "derivative",
+   "md5": "d337b7227c6c2096d292198fd0603586",
+   "sha1": "4b2fe5b054f722f05701cc22a1f3bcd798a1d799",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "bridge_theremin.mp3",
+   "length": "443.9",
+   "size": "8878027",
+   "source": "original",
+   "md5": "f5aae94c91994f3f0208d574d8803c86",
+   "sha1": "a512089357b54e1a8acc7a84db5bbe496e9cf317",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "bridge_theremin.ogg",
+   "length": "443.79",
+   "size": "4149440",
+   "source": "derivative",
+   "md5": "4e1df84077bbb68a3e0e4cfd0736221e",
+   "sha1": "8b4d71ae35a1ffc9fc37ecd6f08ecd31bf71789c",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "greencomp2.flac",
+   "length": "236.75",
+   "size": "17760034",
+   "source": "derivative",
+   "md5": "39279c94801f4bea9303e7c4a0655941",
+   "sha1": "80173b16830ccbfebd92c062e37da48e298c4462",
+   "format": "Flac"
+  },
+  {
+   "name": "greencomp2.mp3",
+   "length": "03:56",
+   "size": "5491200",
+   "source": "derivative",
+   "md5": "97a9af3bbff15e3ae4a55829a5501379",
+   "sha1": "3f8d7ca9e46e26070c6f75621f17fcaaa1d0cbfa",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "greencomp2.ogg",
+   "length": "236.75",
+   "size": "3311848",
+   "source": "derivative",
+   "md5": "77ad510ab5b22499a5447ade69962cf0",
+   "sha1": "f1f20aaae3aa0ae8f208666fa8e66e2a0fdb1838",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "live_perf_mix.mp3",
+   "length": "491.81",
+   "size": "7868934",
+   "source": "original",
+   "md5": "c716300c5424ac11c886b74e1c3efb58",
+   "sha1": "a10f66ec109803c63d5a0020463fff46035a9321",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "live_perf_mix.ogg",
+   "length": "491.68",
+   "size": "5832714",
+   "source": "derivative",
+   "md5": "ebee6976a87607d4652343414be2a817",
+   "sha1": "aeed27ee4d8ae45ef51f5a7a6b1e5f996e95b55a",
+   "format": "Ogg Vorbis"
+  }
+ ]
+}

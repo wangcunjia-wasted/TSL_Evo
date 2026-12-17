@@ -1,0 +1,72 @@
+{
+  "rep": 1,
+  "base": "7c9a7dea90be001cf19a1ebfd0b9fea2649d06fd545592f789e15c50502bbdc1",
+  "founders": [
+    {
+      "id": "elite/stop/3/249/45",
+      "parent": "elite/stop/3/247/32",
+      "arrival": "elite/on/3/236/27",
+      "local_birth": 249
+    },
+    {
+      "id": "elite/stop/3/250/9",
+      "parent": "elite/stop/3/247/32",
+      "arrival": "elite/on/3/236/27",
+      "local_birth": 250
+    },
+    {
+      "id": "elite/stop/3/253/45",
+      "parent": "elite/stop/3/251/27",
+      "arrival": "elite/on/3/236/27",
+      "local_birth": 253
+    },
+    {
+      "id": "elite/stop/3/256/14",
+      "parent": "elite/stop/3/255/8",
+      "arrival": "elite/on/3/236/27",
+      "local_birth": 256
+    },
+    {
+      "id": "elite/stop/3/255/50",
+      "parent": "elite/stop/3/254/32",
+      "arrival": "elite/on/3/236/27",
+      "local_birth": 255
+    },
+    {
+      "id": "elite/stop/3/256/8",
+      "parent": "elite/stop/3/248/33",
+      "arrival": "elite/on/3/236/27",
+      "local_birth": 256
+    },
+    {
+      "id": "elite/stop/3/256/51",
+      "parent": "elite/stop/3/255/44",
+      "arrival": "elite/on/3/236/27",
+      "local_birth": 256
+    },
+    {
+      "id": "elite/stop/3/255/8",
+      "parent": "elite/stop/3/253/45",
+      "arrival": "elite/on/3/236/27",
+      "local_birth": 255
+    }
+  ],
+  "end": 240,
+  "interval": 40,
+  "cap": 36,
+  "rounds": 100,
+  "train_lives": 4,
+  "smoke": false,
+  "founder_digest": "78af679e6cb7e28432221e961b41291f260d26a5ad2a40eaf1be247b66b9a792",
+  "files": {
+    "pilot5.py": "4b9171b3577cdba5bea79b4ff0deae9751b9a770743fbf27ef6d32fd64eece1d",
+    "p5_pond.py": "77a4d6f859a3b9448b1055796f8ed86695b6ccc6668116c92f92b27ddafdb622",
+    "p4_controls.py": "22d44ea4c6d32ab103ebd9b5a51f8a53f78387278b2b328e5415b7221aa60cce",
+    "pilot4.py": "636ce9ee6b86ef47e66a243d3c76335f66488d005e652b5b26143a9ec0047c56",
+    "p4_gru.py": "dee5bee9bd3f01b40be978d598e1dd2808545d0b2e50097caeafa600e9698cd3",
+    "p3_core.py": "3de9eab577985b69e7bf229f121d87bb93ca78550910ab6a9cd3b2233d8617a7",
+    "pilot3.py": "f8b641ed2f4cb3d395db9f134ff6b87e8a5d36b77d8baf9b30ae182daa4add64",
+    "pilot2.py": "89692ee0136bba519c88eb8ace0657ceb0d2fc6f902218233a87e6e99af37a3d",
+    "probe.py": "0fd130194ab71258dcf6723581314685ac2d98a0a25bacaa0bf2ad46fd7114c9"
+  }
+}

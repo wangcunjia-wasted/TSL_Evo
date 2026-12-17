@@ -1,0 +1,42 @@
+{
+ "identifier": "RainforestNight",
+ "creator": "Anon6116",
+ "date": "2016-03-28",
+ "title": "Rainforest by Night",
+ "licenseurl": "http://creativecommons.org/publicdomain/zero/1.0/",
+ "description": "Guatemala, Petén, El Tintal, nature soundscape from the top of a Maya pyramid over the rainforest by night, 03/28/2016, Zoom H4N, build-in microphones, 24 bits, 96 kHz",
+ "subject": [
+  "soundscape",
+  "rainforest"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "160328-001_Rainforest_Night.flac",
+   "length": "381.02",
+   "size": "85195332",
+   "source": "original",
+   "md5": "c5951cc07636b25eaaaeb02de03bf41e",
+   "sha1": "deca138d6b455b0fe6dc4da2546e31179a1f7e4e",
+   "format": "24bit Flac"
+  },
+  {
+   "name": "160328-001_Rainforest_Night.mp3",
+   "length": "06:21",
+   "size": "6337024",
+   "source": "derivative",
+   "md5": "ecf92c3d32685810abbbe5277678a198",
+   "sha1": "a7d13d876b850237720bda4346a6cb93ea6ebd2a",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "160328-001_Rainforest_Night.ogg",
+   "length": "381.02",
+   "size": "4372335",
+   "source": "derivative",
+   "md5": "123b27cd7033cc62b9a1a577683b6a35",
+   "sha1": "c2c5718ff63f0dfaf340c2987064ade1a9f4b65a",
+   "format": "Ogg Vorbis"
+  }
+ ]
+}

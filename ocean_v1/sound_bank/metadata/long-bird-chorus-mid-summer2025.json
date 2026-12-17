@@ -1,0 +1,30 @@
+{
+ "identifier": "long-bird-chorus-mid-summer2025",
+ "creator": "anaturesite",
+ "date": "2025-06-22",
+ "title": "Long Bird Chorus No 3",
+ "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+ "description": "I recorded the dawn chorus one summers night when my house was empty around the middle of summer time",
+ "subject": "dawn chorus",
+ "source": null,
+ "files": [
+  {
+   "name": "Long bird chorus no3.flac",
+   "length": "32591.74",
+   "size": "4874615619",
+   "source": "original",
+   "md5": "2ce64b222a67a6f1571a9e6369b10a3a",
+   "sha1": "8c709da58a6cbd8971de5d17479600ccd18d5baf",
+   "format": "24bit Flac"
+  },
+  {
+   "name": "Long bird chorus no3.mp3",
+   "length": "09:03:12",
+   "size": "551948444",
+   "source": "derivative",
+   "md5": "d853f29fbcfc32545a94000fb12b3c15",
+   "sha1": "758c0892acb430d55038381547790643d65508f8",
+   "format": "VBR MP3"
+  }
+ ]
+}

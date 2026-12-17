@@ -1,0 +1,47 @@
+{
+ "identifier": "noaa-pmel-acoustics-akhumphi1x",
+ "creator": "NOAA PMEL Acoustics Program",
+ "date": null,
+ "title": "Alaska humpback whale call - PMEL Acoustics Program",
+ "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "description": "Alaska humpback whale call - PMEL Acoustics Program.\n\nABOUT\nRecording from the NOAA Pacific Marine Environmental Laboratory (PMEL)\nAcoustics Program sound library. Linked from PMEL's own pages:\nhttps://www.pmel.noaa.gov/acoustics/whales/sounds/sounds_akhump.html\n\nSOURCE (original)\nhttps://www.pmel.noaa.gov/acoustics/whales/sounds/whalewav/akhumphi1x.wav\n\nPROVENANCE (this copy)\nMirrored from the live NOAA PMEL Acoustics Program website (https://www.pmel.noaa.gov/acoustics/whales/sounds/whalewav/akhumphi1x.wav, fetched 2026-09-29). Bit-exact copy; no processing applied.\n\nCREDIT\nNOAA PMEL Acoustics Program\n\nRIGHTS\nPublic domain (U.S. Government work, 17 U.S.C. sec. 105). Per the PMEL\nAcoustics Program (policy verified 2026-09-27/29): information presented\non the PMEL Acoustics Program webpage is considered public information\nand may be distributed freely. Please cite NOAA PMEL Acoustics Program\nas the source and include the appropriate URL.\n\nMirrored to archive.org by the Hessel Digital Library (HDL) for\npreservation access.",
+ "subject": [
+  "PMEL",
+  "NOAA",
+  "acoustics",
+  "ocean acoustics",
+  "hydrophone",
+  "ambient ocean sound",
+  "digital preservation"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "akhumphi1x.flac",
+   "length": "47.13",
+   "size": "212377",
+   "source": "derivative",
+   "md5": "1c1c793a0ca292e11f41a314d08815e8",
+   "sha1": "c6d03d05a88953c06318e0ca4666aa3ea73c4d0c",
+   "format": "Flac"
+  },
+  {
+   "name": "akhumphi1x.mp3",
+   "length": "00:47",
+   "size": "207034",
+   "source": "derivative",
+   "md5": "ec23b66a5d4b917daf08eb3e9e7f0802",
+   "sha1": "4a5d6b7db3b8d2aa501e71c2a6c8f7696f683dc9",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "akhumphi1x.wav",
+   "length": "47.13",
+   "size": "754056",
+   "source": "original",
+   "md5": "52a0be152433f2f81b183cc18bf648e4",
+   "sha1": "f38eeb07a79a3b8d1e847276b1be06d21aa0e31f",
+   "format": "WAVE"
+  }
+ ]
+}

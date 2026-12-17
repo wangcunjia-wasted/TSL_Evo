@@ -1,0 +1,74 @@
+{
+  "protocol_version": "s96_real_continuous_frozen_transfer_v1",
+  "locked_utc": "2026-12-16T13:50:03Z",
+  "zero_retraining": true,
+  "new_genes_added": 0,
+  "primary_window_sec": [
+    30.0,
+    271.0
+  ],
+  "primary_independent_birth": true,
+  "full_length_independent_birth": true,
+  "counts": {
+    "music": 12,
+    "env": 12,
+    "total": 24
+  },
+  "primary_comparison": "B - C(0.999) on primary 241.0s window (10-seed paired -> domain mean -> equal-domain)",
+  "mmes_rel_pct": 0.25,
+  "bootstrap_config": {
+    "replicates": 10000,
+    "seed": 9501,
+    "unit": "12 sessions per domain"
+  },
+  "frozen_artifact_sha256_prefix": {
+    "s92_stepB_protocol_lock.json": "1e25b25321c5df8d",
+    "s92_stepB_frozen_40_finalists.json": "b63c5e363a127ce7",
+    "s92_stepB_deploy_C0999.json": "0525adbb2040d5a3",
+    "s92_stepB_deploy_B_ref.json": "f1f61f9100022622",
+    "s96_real_continuous_manifest.json": "3a85c3687c64e44d"
+  },
+  "code_sha256_prefix": {
+    "world_v1.py": "45166d881cfc7ac1",
+    "features_v1.py": "22cd3c225b5969f5",
+    "wiring_v1.py": "f431379d01d25dc8",
+    "tsl_stream.py": "34f15f7bac41ebaf",
+    "manifest.py": "b049e162e39df1bb",
+    "s88_longlife_core.py": "880a09760444f399",
+    "s90_forgetting_core.py": "a28d319a62cb4702",
+    "s96_continuous_core.py": "a920445e87a1e087",
+    "verify_s96_continuous_units.py": "bc9f4a2726f8de08",
+    "audit_s96_real_continuous_transfer.py": "a1248502d276bc4c",
+    "verify_s96_clean_e2e.py": "fe144a53dbc3c217"
+  },
+  "session_ids": {
+    "music": [
+      "s96_music_01",
+      "s96_music_02",
+      "s96_music_03",
+      "s96_music_04",
+      "s96_music_05",
+      "s96_music_06",
+      "s96_music_07",
+      "s96_music_08",
+      "s96_music_09",
+      "s96_music_10",
+      "s96_music_11",
+      "s96_music_12"
+    ],
+    "env": [
+      "s96_env_01",
+      "s96_env_02",
+      "s96_env_03",
+      "s96_env_04",
+      "s96_env_05",
+      "s96_env_06",
+      "s96_env_07",
+      "s96_env_08",
+      "s96_env_09",
+      "s96_env_10",
+      "s96_env_11",
+      "s96_env_12"
+    ]
+  }
+}

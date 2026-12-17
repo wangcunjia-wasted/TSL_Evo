@@ -1,0 +1,3031 @@
+{
+  "seed": 210004000,
+  "groups": {
+    "C0": {
+      "seats": [
+        {
+          "clued": {
+            "net": 0.0,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 32.0,
+            "opens": 3.0,
+            "rejected": 58,
+            "live_opens": 6,
+            "live_hits": 2,
+            "hit_rate": 0.3333333333333333,
+            "gain": [
+              0,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 33.0,
+            "opens": 3.0,
+            "rejected": 60,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 33.0,
+            "opens": 3.0,
+            "rejected": 60,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -20000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.25,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.0,
+            "late_capable": false
+          },
+          "id": "elite/on/3/238/14"
+        },
+        {
+          "clued": {
+            "net": 0.0,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 34.5,
+            "opens": 3.0,
+            "rejected": 63,
+            "live_opens": 6,
+            "live_hits": 2,
+            "hit_rate": 0.3333333333333333,
+            "gain": [
+              0,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 36.0,
+            "opens": 3.0,
+            "rejected": 66,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 33.0,
+            "opens": 3.0,
+            "rejected": 60,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -20000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.25,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.0,
+            "late_capable": false
+          },
+          "id": "elite/stop/3/250/14"
+        },
+        {
+          "clued": {
+            "net": 0.0,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 31.5,
+            "opens": 3.0,
+            "rejected": 57,
+            "live_opens": 6,
+            "live_hits": 2,
+            "hit_rate": 0.3333333333333333,
+            "gain": [
+              0,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 33.0,
+            "opens": 3.0,
+            "rejected": 60,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 33.5,
+            "opens": 3.0,
+            "rejected": 61,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -20000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.25,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.0,
+            "late_capable": false
+          },
+          "id": "elite/stop/3/255/27"
+        },
+        {
+          "clued": {
+            "net": 0.0,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 33.5,
+            "opens": 3.0,
+            "rejected": 61,
+            "live_opens": 6,
+            "live_hits": 2,
+            "hit_rate": 0.3333333333333333,
+            "gain": [
+              0,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 34.5,
+            "opens": 3.0,
+            "rejected": 63,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 33.5,
+            "opens": 3.0,
+            "rejected": 61,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -20000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.25,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.0,
+            "late_capable": false
+          },
+          "id": "elite/on/3/240/21"
+        },
+        {
+          "clued": {
+            "net": 0.0,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 32.0,
+            "opens": 3.0,
+            "rejected": 58,
+            "live_opens": 6,
+            "live_hits": 2,
+            "hit_rate": 0.3333333333333333,
+            "gain": [
+              0,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 33.5,
+            "opens": 3.0,
+            "rejected": 61,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 33.0,
+            "opens": 3.0,
+            "rejected": 60,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -20000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.25,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.0,
+            "late_capable": false
+          },
+          "id": "elite/stop/3/243/8"
+        },
+        {
+          "clued": {
+            "net": -0.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 35.0,
+            "opens": 3.5,
+            "rejected": 63,
+            "live_opens": 7,
+            "live_hits": 2,
+            "hit_rate": 0.2857142857142857,
+            "gain": [
+              -20000,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 35.5,
+            "opens": 3.0,
+            "rejected": 65,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.5,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 33.5,
+            "opens": 3.5,
+            "rejected": 60,
+            "live_opens": 7,
+            "live_hits": 1,
+            "hit_rate": 0.14285714285714285,
+            "gain": [
+              -40000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.0,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.25,
+            "late_capable": false
+          },
+          "id": "elite/on/3/236/45"
+        },
+        {
+          "clued": {
+            "net": 0.0,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 32.5,
+            "opens": 3.0,
+            "rejected": 59,
+            "live_opens": 6,
+            "live_hits": 2,
+            "hit_rate": 0.3333333333333333,
+            "gain": [
+              0,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 34.5,
+            "opens": 3.0,
+            "rejected": 63,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 32.5,
+            "opens": 3.0,
+            "rejected": 59,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -20000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.25,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.0,
+            "late_capable": false
+          },
+          "id": "elite/stop/3/255/33"
+        },
+        {
+          "clued": {
+            "net": -0.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 37.0,
+            "opens": 3.5,
+            "rejected": 67,
+            "live_opens": 7,
+            "live_hits": 2,
+            "hit_rate": 0.2857142857142857,
+            "gain": [
+              -20000,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 37.5,
+            "opens": 3.0,
+            "rejected": 69,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.5,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 34.5,
+            "opens": 3.5,
+            "rejected": 62,
+            "live_opens": 7,
+            "live_hits": 1,
+            "hit_rate": 0.14285714285714285,
+            "gain": [
+              -40000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.0,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.25,
+            "late_capable": false
+          },
+          "id": "elite/stop/3/249/15"
+        }
+      ],
+      "pond": {
+        "ghost_mean": -0.0625,
+        "ghost_seats": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.25,
+          0.0,
+          -0.25
+        ],
+        "lives": 2,
+        "live_seats": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "alive_by_life": [
+          8,
+          8
+        ],
+        "alive": 16,
+        "any_alive": 2,
+        "profitable": 0,
+        "death_round": [
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ],
+        "early": {
+          "events": 2,
+          "unclaimed": 0,
+          "recipients_hist": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "energy": 160.0,
+          "unused": 0.0
+        },
+        "late": {
+          "events": 2,
+          "unclaimed": 2,
+          "recipients_hist": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "energy": 0.0,
+          "unused": 160.0
+        }
+      },
+      "best_late": 0,
+      "best_net": 0
+    },
+    "C1": {
+      "seats": [
+        {
+          "clued": {
+            "net": 0.0,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 32.0,
+            "opens": 3.0,
+            "rejected": 58,
+            "live_opens": 6,
+            "live_hits": 2,
+            "hit_rate": 0.3333333333333333,
+            "gain": [
+              0,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 33.0,
+            "opens": 3.0,
+            "rejected": 60,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 33.0,
+            "opens": 3.0,
+            "rejected": 60,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -20000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.25,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.0,
+            "late_capable": false
+          },
+          "id": "elite/on/3/238/14"
+        },
+        {
+          "clued": {
+            "net": 0.0,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 34.5,
+            "opens": 3.0,
+            "rejected": 63,
+            "live_opens": 6,
+            "live_hits": 2,
+            "hit_rate": 0.3333333333333333,
+            "gain": [
+              0,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 36.0,
+            "opens": 3.0,
+            "rejected": 66,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 33.0,
+            "opens": 3.0,
+            "rejected": 60,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -20000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.25,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.0,
+            "late_capable": false
+          },
+          "id": "elite/stop/3/250/14"
+        },
+        {
+          "clued": {
+            "net": 0.0,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 31.5,
+            "opens": 3.0,
+            "rejected": 57,
+            "live_opens": 6,
+            "live_hits": 2,
+            "hit_rate": 0.3333333333333333,
+            "gain": [
+              0,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 33.0,
+            "opens": 3.0,
+            "rejected": 60,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 33.5,
+            "opens": 3.0,
+            "rejected": 61,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -20000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.25,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.0,
+            "late_capable": false
+          },
+          "id": "elite/stop/3/255/27"
+        },
+        {
+          "clued": {
+            "net": 0.0,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 33.5,
+            "opens": 3.0,
+            "rejected": 61,
+            "live_opens": 6,
+            "live_hits": 2,
+            "hit_rate": 0.3333333333333333,
+            "gain": [
+              0,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 34.5,
+            "opens": 3.0,
+            "rejected": 63,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 33.5,
+            "opens": 3.0,
+            "rejected": 61,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -20000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.25,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.0,
+            "late_capable": false
+          },
+          "id": "elite/on/3/240/21"
+        },
+        {
+          "clued": {
+            "net": 0.0,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 32.0,
+            "opens": 3.0,
+            "rejected": 58,
+            "live_opens": 6,
+            "live_hits": 2,
+            "hit_rate": 0.3333333333333333,
+            "gain": [
+              0,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 33.5,
+            "opens": 3.0,
+            "rejected": 61,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 33.0,
+            "opens": 3.0,
+            "rejected": 60,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -20000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.25,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.0,
+            "late_capable": false
+          },
+          "id": "elite/stop/3/243/8"
+        },
+        {
+          "clued": {
+            "net": -0.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 35.0,
+            "opens": 3.5,
+            "rejected": 63,
+            "live_opens": 7,
+            "live_hits": 2,
+            "hit_rate": 0.2857142857142857,
+            "gain": [
+              -20000,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 35.5,
+            "opens": 3.0,
+            "rejected": 65,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.5,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 33.5,
+            "opens": 3.5,
+            "rejected": 60,
+            "live_opens": 7,
+            "live_hits": 1,
+            "hit_rate": 0.14285714285714285,
+            "gain": [
+              -40000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.0,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.25,
+            "late_capable": false
+          },
+          "id": "elite/on/3/236/45"
+        },
+        {
+          "clued": {
+            "net": 0.0,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 32.5,
+            "opens": 3.0,
+            "rejected": 59,
+            "live_opens": 6,
+            "live_hits": 2,
+            "hit_rate": 0.3333333333333333,
+            "gain": [
+              0,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 34.5,
+            "opens": 3.0,
+            "rejected": 63,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 32.5,
+            "opens": 3.0,
+            "rejected": 59,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -20000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.25,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.0,
+            "late_capable": false
+          },
+          "id": "elite/stop/3/255/33"
+        },
+        {
+          "clued": {
+            "net": -0.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 37.0,
+            "opens": 3.5,
+            "rejected": 67,
+            "live_opens": 7,
+            "live_hits": 2,
+            "hit_rate": 0.2857142857142857,
+            "gain": [
+              -20000,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 37.5,
+            "opens": 3.0,
+            "rejected": 69,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.5,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 34.5,
+            "opens": 3.5,
+            "rejected": 62,
+            "live_opens": 7,
+            "live_hits": 1,
+            "hit_rate": 0.14285714285714285,
+            "gain": [
+              -40000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.0,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.25,
+            "late_capable": false
+          },
+          "id": "elite/stop/3/249/15"
+        }
+      ],
+      "pond": {
+        "focal_live": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "focal_net": [
+          -1.375,
+          -1.375,
+          -1.375,
+          -1.375,
+          -1.375,
+          -1.625,
+          -1.375,
+          -1.625
+        ],
+        "separate_pools": [
+          {
+            "ghost_mean": -1.40625,
+            "ghost_seats": [
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.625,
+              -1.375,
+              -1.375
+            ],
+            "lives": 2,
+            "live_seats": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "alive_by_life": [
+              8,
+              8
+            ],
+            "alive": 16,
+            "any_alive": 2,
+            "profitable": 0,
+            "death_round": [
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ],
+            "early": {
+              "events": 2,
+              "unclaimed": 0,
+              "recipients_hist": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2
+              ],
+              "energy": 72.0,
+              "unused": 0.0
+            },
+            "late": {
+              "events": 2,
+              "unclaimed": 2,
+              "recipients_hist": [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "energy": 0.0,
+              "unused": 72.0
+            }
+          },
+          {
+            "ghost_mean": -1.40625,
+            "ghost_seats": [
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.625,
+              -1.375,
+              -1.375
+            ],
+            "lives": 2,
+            "live_seats": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "alive_by_life": [
+              8,
+              8
+            ],
+            "alive": 16,
+            "any_alive": 2,
+            "profitable": 0,
+            "death_round": [
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ],
+            "early": {
+              "events": 2,
+              "unclaimed": 0,
+              "recipients_hist": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2
+              ],
+              "energy": 72.0,
+              "unused": 0.0
+            },
+            "late": {
+              "events": 2,
+              "unclaimed": 2,
+              "recipients_hist": [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "energy": 0.0,
+              "unused": 72.0
+            }
+          },
+          {
+            "ghost_mean": -1.40625,
+            "ghost_seats": [
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.625,
+              -1.375,
+              -1.375
+            ],
+            "lives": 2,
+            "live_seats": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "alive_by_life": [
+              8,
+              8
+            ],
+            "alive": 16,
+            "any_alive": 2,
+            "profitable": 0,
+            "death_round": [
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ],
+            "early": {
+              "events": 2,
+              "unclaimed": 0,
+              "recipients_hist": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2
+              ],
+              "energy": 72.0,
+              "unused": 0.0
+            },
+            "late": {
+              "events": 2,
+              "unclaimed": 2,
+              "recipients_hist": [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "energy": 0.0,
+              "unused": 72.0
+            }
+          },
+          {
+            "ghost_mean": -1.40625,
+            "ghost_seats": [
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.625,
+              -1.375,
+              -1.375
+            ],
+            "lives": 2,
+            "live_seats": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "alive_by_life": [
+              8,
+              8
+            ],
+            "alive": 16,
+            "any_alive": 2,
+            "profitable": 0,
+            "death_round": [
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ],
+            "early": {
+              "events": 2,
+              "unclaimed": 0,
+              "recipients_hist": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2
+              ],
+              "energy": 72.0,
+              "unused": 0.0
+            },
+            "late": {
+              "events": 2,
+              "unclaimed": 2,
+              "recipients_hist": [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "energy": 0.0,
+              "unused": 72.0
+            }
+          },
+          {
+            "ghost_mean": -1.40625,
+            "ghost_seats": [
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.625,
+              -1.375,
+              -1.375
+            ],
+            "lives": 2,
+            "live_seats": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "alive_by_life": [
+              8,
+              8
+            ],
+            "alive": 16,
+            "any_alive": 2,
+            "profitable": 0,
+            "death_round": [
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ],
+            "early": {
+              "events": 2,
+              "unclaimed": 0,
+              "recipients_hist": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2
+              ],
+              "energy": 72.0,
+              "unused": 0.0
+            },
+            "late": {
+              "events": 2,
+              "unclaimed": 2,
+              "recipients_hist": [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "energy": 0.0,
+              "unused": 72.0
+            }
+          },
+          {
+            "ghost_mean": -1.4375,
+            "ghost_seats": [
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.625,
+              -1.375,
+              -1.625
+            ],
+            "lives": 2,
+            "live_seats": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "alive_by_life": [
+              8,
+              8
+            ],
+            "alive": 16,
+            "any_alive": 2,
+            "profitable": 0,
+            "death_round": [
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ],
+            "early": {
+              "events": 2,
+              "unclaimed": 0,
+              "recipients_hist": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2
+              ],
+              "energy": 72.0,
+              "unused": 0.0
+            },
+            "late": {
+              "events": 2,
+              "unclaimed": 2,
+              "recipients_hist": [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "energy": 0.0,
+              "unused": 72.0
+            }
+          },
+          {
+            "ghost_mean": -1.40625,
+            "ghost_seats": [
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.625,
+              -1.375,
+              -1.375
+            ],
+            "lives": 2,
+            "live_seats": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "alive_by_life": [
+              8,
+              8
+            ],
+            "alive": 16,
+            "any_alive": 2,
+            "profitable": 0,
+            "death_round": [
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ],
+            "early": {
+              "events": 2,
+              "unclaimed": 0,
+              "recipients_hist": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2
+              ],
+              "energy": 72.0,
+              "unused": 0.0
+            },
+            "late": {
+              "events": 2,
+              "unclaimed": 2,
+              "recipients_hist": [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "energy": 0.0,
+              "unused": 72.0
+            }
+          },
+          {
+            "ghost_mean": -1.4375,
+            "ghost_seats": [
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.375,
+              -1.625,
+              -1.375,
+              -1.625
+            ],
+            "lives": 2,
+            "live_seats": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "alive_by_life": [
+              8,
+              8
+            ],
+            "alive": 16,
+            "any_alive": 2,
+            "profitable": 0,
+            "death_round": [
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ],
+            "early": {
+              "events": 2,
+              "unclaimed": 0,
+              "recipients_hist": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2
+              ],
+              "energy": 72.0,
+              "unused": 0.0
+            },
+            "late": {
+              "events": 2,
+              "unclaimed": 2,
+              "recipients_hist": [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "energy": 0.0,
+              "unused": 72.0
+            }
+          }
+        ]
+      },
+      "best_late": 0,
+      "best_net": 0
+    },
+    "C2": {
+      "seats": [
+        {
+          "clued": {
+            "net": 0.0,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 32.0,
+            "opens": 3.0,
+            "rejected": 58,
+            "live_opens": 6,
+            "live_hits": 2,
+            "hit_rate": 0.3333333333333333,
+            "gain": [
+              0,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 33.0,
+            "opens": 3.0,
+            "rejected": 60,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 33.0,
+            "opens": 3.0,
+            "rejected": 60,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -20000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.25,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.0,
+            "late_capable": false
+          },
+          "id": "elite/on/3/238/14"
+        },
+        {
+          "clued": {
+            "net": 0.0,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 34.5,
+            "opens": 3.0,
+            "rejected": 63,
+            "live_opens": 6,
+            "live_hits": 2,
+            "hit_rate": 0.3333333333333333,
+            "gain": [
+              0,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 36.0,
+            "opens": 3.0,
+            "rejected": 66,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 33.0,
+            "opens": 3.0,
+            "rejected": 60,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -20000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.25,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.0,
+            "late_capable": false
+          },
+          "id": "elite/stop/3/250/14"
+        },
+        {
+          "clued": {
+            "net": 0.0,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 31.5,
+            "opens": 3.0,
+            "rejected": 57,
+            "live_opens": 6,
+            "live_hits": 2,
+            "hit_rate": 0.3333333333333333,
+            "gain": [
+              0,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 33.0,
+            "opens": 3.0,
+            "rejected": 60,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 33.5,
+            "opens": 3.0,
+            "rejected": 61,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -20000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.25,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.0,
+            "late_capable": false
+          },
+          "id": "elite/stop/3/255/27"
+        },
+        {
+          "clued": {
+            "net": 0.0,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 33.5,
+            "opens": 3.0,
+            "rejected": 61,
+            "live_opens": 6,
+            "live_hits": 2,
+            "hit_rate": 0.3333333333333333,
+            "gain": [
+              0,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 34.5,
+            "opens": 3.0,
+            "rejected": 63,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 33.5,
+            "opens": 3.0,
+            "rejected": 61,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -20000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.25,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.0,
+            "late_capable": false
+          },
+          "id": "elite/on/3/240/21"
+        },
+        {
+          "clued": {
+            "net": 0.0,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 32.0,
+            "opens": 3.0,
+            "rejected": 58,
+            "live_opens": 6,
+            "live_hits": 2,
+            "hit_rate": 0.3333333333333333,
+            "gain": [
+              0,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 33.5,
+            "opens": 3.0,
+            "rejected": 61,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 33.0,
+            "opens": 3.0,
+            "rejected": 60,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -20000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.25,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.0,
+            "late_capable": false
+          },
+          "id": "elite/stop/3/243/8"
+        },
+        {
+          "clued": {
+            "net": -0.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 35.0,
+            "opens": 3.5,
+            "rejected": 63,
+            "live_opens": 7,
+            "live_hits": 2,
+            "hit_rate": 0.2857142857142857,
+            "gain": [
+              -20000,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 35.5,
+            "opens": 3.0,
+            "rejected": 65,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.5,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 33.5,
+            "opens": 3.5,
+            "rejected": 60,
+            "live_opens": 7,
+            "live_hits": 1,
+            "hit_rate": 0.14285714285714285,
+            "gain": [
+              -40000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.0,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.25,
+            "late_capable": false
+          },
+          "id": "elite/on/3/236/45"
+        },
+        {
+          "clued": {
+            "net": 0.0,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 32.5,
+            "opens": 3.0,
+            "rejected": 59,
+            "live_opens": 6,
+            "live_hits": 2,
+            "hit_rate": 0.3333333333333333,
+            "gain": [
+              0,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 34.5,
+            "opens": 3.0,
+            "rejected": 63,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 32.5,
+            "opens": 3.0,
+            "rejected": 59,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -20000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.25,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.0,
+            "late_capable": false
+          },
+          "id": "elite/stop/3/255/33"
+        },
+        {
+          "clued": {
+            "net": -0.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 1.0,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 37.0,
+            "opens": 3.5,
+            "rejected": 67,
+            "live_opens": 7,
+            "live_hits": 2,
+            "hit_rate": 0.2857142857142857,
+            "gain": [
+              -20000,
+              0
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "swap": {
+            "net": -1.25,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.5,
+            "requests": 37.5,
+            "opens": 3.0,
+            "rejected": 69,
+            "live_opens": 6,
+            "live_hits": 1,
+            "hit_rate": 0.16666666666666666,
+            "gain": [
+              -80000,
+              -20000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "indep": {
+            "net": -1.5,
+            "lives": 2,
+            "survival": 2,
+            "positive": 0,
+            "viable": 0,
+            "early": 0.5,
+            "late": 0.0,
+            "false_open": 0.75,
+            "requests": 34.5,
+            "opens": 3.5,
+            "rejected": 62,
+            "live_opens": 7,
+            "live_hits": 1,
+            "hit_rate": 0.14285714285714285,
+            "gain": [
+              -40000,
+              -80000
+            ],
+            "deaths": [
+              -1,
+              -1
+            ]
+          },
+          "role": "not_qualified",
+          "paired": {
+            "mean": 1.0,
+            "wins": 2,
+            "ideal_single_mean": 1.0,
+            "above_ideal": -1.25,
+            "late_capable": false
+          },
+          "id": "elite/stop/3/249/15"
+        }
+      ],
+      "pond": {
+        "ghost_mean": -1.4375,
+        "ghost_seats": [
+          -1.375,
+          -1.375,
+          -1.375,
+          -1.375,
+          -1.375,
+          -1.625,
+          -1.375,
+          -1.625
+        ],
+        "lives": 2,
+        "live_seats": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "alive_by_life": [
+          8,
+          8
+        ],
+        "alive": 16,
+        "any_alive": 2,
+        "profitable": 0,
+        "death_round": [
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ],
+        "early": {
+          "events": 2,
+          "unclaimed": 0,
+          "recipients_hist": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "energy": 72.0,
+          "unused": 0.0
+        },
+        "late": {
+          "events": 2,
+          "unclaimed": 2,
+          "recipients_hist": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "energy": 0.0,
+          "unused": 72.0
+        }
+      },
+      "best_late": 0,
+      "best_net": 0,
+      "inversion": null
+    }
+  },
+  "frames": 101120
+}

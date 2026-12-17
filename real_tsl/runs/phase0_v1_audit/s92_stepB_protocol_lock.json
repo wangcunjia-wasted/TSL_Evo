@@ -1,0 +1,412 @@
+{
+  "protocol_version": "s92_stepB_formal_5_3_5_longlife_241s_gamma0999_v1",
+  "locked_utc": "2026-12-16T11:50:46Z",
+  "source_manifest_sha256": "0942cf679af63a889d667ee7644deb8490f4e5495391ef55213b051e3d98383c",
+  "code_sha256_prefix": {
+    "world_v1.py": "45166d881cfc7ac1",
+    "features_v1.py": "22cd3c225b5969f5",
+    "wiring_v1.py": "f431379d01d25dc8",
+    "tsl_stream.py": "34f15f7bac41ebaf",
+    "manifest.py": "b049e162e39df1bb",
+    "s88_longlife_core.py": "880a09760444f399",
+    "s90_forgetting_core.py": "a28d319a62cb4702",
+    "verify_s92_gamma0999_unit.py": "e0e0f833dc1e7982",
+    "audit_s92_stepB_formal.py": "b7709210b0ff85d2",
+    "verify_s92_stepB_clean_e2e.py": "7bf28fc5f37471d8"
+  },
+  "splits_disjoint_4tuples": {
+    "music": {
+      "evo_train": [
+        {
+          "tuple_id": "s92_music_train_T1",
+          "tuple_idx": 0,
+          "A_idx": 0,
+          "B_idx": 1,
+          "C_idx": 2,
+          "D_idx": 3,
+          "A": "s92_music:01",
+          "B": "s92_music:02",
+          "C": "s92_music:03",
+          "D": "s92_music:04"
+        },
+        {
+          "tuple_id": "s92_music_train_T2",
+          "tuple_idx": 1,
+          "A_idx": 4,
+          "B_idx": 5,
+          "C_idx": 6,
+          "D_idx": 7,
+          "A": "s92_music:05",
+          "B": "s92_music:06",
+          "C": "s92_music:07",
+          "D": "s92_music:08"
+        },
+        {
+          "tuple_id": "s92_music_train_T3",
+          "tuple_idx": 2,
+          "A_idx": 8,
+          "B_idx": 9,
+          "C_idx": 10,
+          "D_idx": 11,
+          "A": "s92_music:09",
+          "B": "s92_music:10",
+          "C": "s92_music:11",
+          "D": "s92_music:12"
+        },
+        {
+          "tuple_id": "s92_music_train_T4",
+          "tuple_idx": 3,
+          "A_idx": 12,
+          "B_idx": 13,
+          "C_idx": 14,
+          "D_idx": 15,
+          "A": "s92_music:13",
+          "B": "s92_music:14",
+          "C": "s92_music:15",
+          "D": "s92_music:16"
+        },
+        {
+          "tuple_id": "s92_music_train_T5",
+          "tuple_idx": 4,
+          "A_idx": 16,
+          "B_idx": 17,
+          "C_idx": 18,
+          "D_idx": 19,
+          "A": "s92_music:17",
+          "B": "s92_music:18",
+          "C": "s92_music:19",
+          "D": "s92_music:20"
+        }
+      ],
+      "evo_val": [
+        {
+          "tuple_id": "s92_music_val_T1",
+          "tuple_idx": 0,
+          "A_idx": 0,
+          "B_idx": 1,
+          "C_idx": 2,
+          "D_idx": 3,
+          "A": "s92_music:21",
+          "B": "s92_music:22",
+          "C": "s92_music:23",
+          "D": "s92_music:24"
+        },
+        {
+          "tuple_id": "s92_music_val_T2",
+          "tuple_idx": 1,
+          "A_idx": 4,
+          "B_idx": 5,
+          "C_idx": 6,
+          "D_idx": 7,
+          "A": "s92_music:25",
+          "B": "s92_music:26",
+          "C": "s92_music:27",
+          "D": "s92_music:28"
+        },
+        {
+          "tuple_id": "s92_music_val_T3",
+          "tuple_idx": 2,
+          "A_idx": 8,
+          "B_idx": 9,
+          "C_idx": 10,
+          "D_idx": 11,
+          "A": "s92_music:29",
+          "B": "s92_music:30",
+          "C": "s92_music:31",
+          "D": "s92_music:32"
+        }
+      ],
+      "evo_blind": [
+        {
+          "tuple_id": "s92_music_blind_T1",
+          "tuple_idx": 0,
+          "A_idx": 0,
+          "B_idx": 1,
+          "C_idx": 2,
+          "D_idx": 3,
+          "A": "s92_music:33",
+          "B": "s92_music:34",
+          "C": "s92_music:35",
+          "D": "s92_music:36"
+        },
+        {
+          "tuple_id": "s92_music_blind_T2",
+          "tuple_idx": 1,
+          "A_idx": 4,
+          "B_idx": 5,
+          "C_idx": 6,
+          "D_idx": 7,
+          "A": "s92_music:37",
+          "B": "s92_music:38",
+          "C": "s92_music:39",
+          "D": "s92_music:40"
+        },
+        {
+          "tuple_id": "s92_music_blind_T3",
+          "tuple_idx": 2,
+          "A_idx": 8,
+          "B_idx": 9,
+          "C_idx": 10,
+          "D_idx": 11,
+          "A": "s92_music:41",
+          "B": "s92_music:42",
+          "C": "s92_music:43",
+          "D": "s92_music:44"
+        },
+        {
+          "tuple_id": "s92_music_blind_T4",
+          "tuple_idx": 3,
+          "A_idx": 12,
+          "B_idx": 13,
+          "C_idx": 14,
+          "D_idx": 15,
+          "A": "s92_music:45",
+          "B": "s92_music:46",
+          "C": "s92_music:47",
+          "D": "s92_music:48"
+        },
+        {
+          "tuple_id": "s92_music_blind_T5",
+          "tuple_idx": 4,
+          "A_idx": 16,
+          "B_idx": 17,
+          "C_idx": 18,
+          "D_idx": 19,
+          "A": "s92_music:49",
+          "B": "s92_music:50",
+          "C": "s92_music:51",
+          "D": "s92_music:52"
+        }
+      ]
+    },
+    "env": {
+      "evo_train": [
+        {
+          "tuple_id": "s92_env_train_T1",
+          "tuple_idx": 0,
+          "A_idx": 0,
+          "B_idx": 1,
+          "C_idx": 2,
+          "D_idx": 3,
+          "A": "s92_env:01",
+          "B": "s92_env:02",
+          "C": "s92_env:03",
+          "D": "s92_env:04"
+        },
+        {
+          "tuple_id": "s92_env_train_T2",
+          "tuple_idx": 1,
+          "A_idx": 4,
+          "B_idx": 5,
+          "C_idx": 6,
+          "D_idx": 7,
+          "A": "s92_env:05",
+          "B": "s92_env:06",
+          "C": "s92_env:07",
+          "D": "s92_env:08"
+        },
+        {
+          "tuple_id": "s92_env_train_T3",
+          "tuple_idx": 2,
+          "A_idx": 8,
+          "B_idx": 9,
+          "C_idx": 10,
+          "D_idx": 11,
+          "A": "s92_env:09",
+          "B": "s92_env:10",
+          "C": "s92_env:11",
+          "D": "s92_env:12"
+        },
+        {
+          "tuple_id": "s92_env_train_T4",
+          "tuple_idx": 3,
+          "A_idx": 12,
+          "B_idx": 13,
+          "C_idx": 14,
+          "D_idx": 15,
+          "A": "s92_env:13",
+          "B": "s92_env:14",
+          "C": "s92_env:15",
+          "D": "s92_env:16"
+        },
+        {
+          "tuple_id": "s92_env_train_T5",
+          "tuple_idx": 4,
+          "A_idx": 16,
+          "B_idx": 17,
+          "C_idx": 18,
+          "D_idx": 19,
+          "A": "s92_env:17",
+          "B": "s92_env:18",
+          "C": "s92_env:19",
+          "D": "s92_env:20"
+        }
+      ],
+      "evo_val": [
+        {
+          "tuple_id": "s92_env_val_T1",
+          "tuple_idx": 0,
+          "A_idx": 0,
+          "B_idx": 1,
+          "C_idx": 2,
+          "D_idx": 3,
+          "A": "s92_env:21",
+          "B": "s92_env:22",
+          "C": "s92_env:23",
+          "D": "s92_env:24"
+        },
+        {
+          "tuple_id": "s92_env_val_T2",
+          "tuple_idx": 1,
+          "A_idx": 4,
+          "B_idx": 5,
+          "C_idx": 6,
+          "D_idx": 7,
+          "A": "s92_env:25",
+          "B": "s92_env:26",
+          "C": "s92_env:27",
+          "D": "s92_env:28"
+        },
+        {
+          "tuple_id": "s92_env_val_T3",
+          "tuple_idx": 2,
+          "A_idx": 8,
+          "B_idx": 9,
+          "C_idx": 10,
+          "D_idx": 11,
+          "A": "s92_env:29",
+          "B": "s92_env:30",
+          "C": "s92_env:31",
+          "D": "s92_env:32"
+        }
+      ],
+      "evo_blind": [
+        {
+          "tuple_id": "s92_env_blind_T1",
+          "tuple_idx": 0,
+          "A_idx": 0,
+          "B_idx": 1,
+          "C_idx": 2,
+          "D_idx": 3,
+          "A": "s92_env:33",
+          "B": "s92_env:34",
+          "C": "s92_env:35",
+          "D": "s92_env:36"
+        },
+        {
+          "tuple_id": "s92_env_blind_T2",
+          "tuple_idx": 1,
+          "A_idx": 4,
+          "B_idx": 5,
+          "C_idx": 6,
+          "D_idx": 7,
+          "A": "s92_env:37",
+          "B": "s92_env:38",
+          "C": "s92_env:39",
+          "D": "s92_env:40"
+        },
+        {
+          "tuple_id": "s92_env_blind_T3",
+          "tuple_idx": 2,
+          "A_idx": 8,
+          "B_idx": 9,
+          "C_idx": 10,
+          "D_idx": 11,
+          "A": "s92_env:41",
+          "B": "s92_env:42",
+          "C": "s92_env:43",
+          "D": "s92_env:44"
+        },
+        {
+          "tuple_id": "s92_env_blind_T4",
+          "tuple_idx": 3,
+          "A_idx": 12,
+          "B_idx": 13,
+          "C_idx": 14,
+          "D_idx": 15,
+          "A": "s92_env:45",
+          "B": "s92_env:46",
+          "C": "s92_env:47",
+          "D": "s92_env:48"
+        },
+        {
+          "tuple_id": "s92_env_blind_T5",
+          "tuple_idx": 4,
+          "A_idx": 16,
+          "B_idx": 17,
+          "C_idx": 18,
+          "D_idx": 19,
+          "A": "s92_env:49",
+          "B": "s92_env:50",
+          "C": "s92_env:51",
+          "D": "s92_env:52"
+        }
+      ]
+    }
+  },
+  "stream_geometry": {
+    "total_sec": 241.0,
+    "prefix_sec": 1.0,
+    "S_net_sec": 96.0,
+    "T_net_sec": 96.0,
+    "Tail_net_sec": 48.0,
+    "fade_sec": 0.2,
+    "horizon_frames": 5
+  },
+  "rls_config": {
+    "features": [
+      "intercept",
+      "is_live_saved",
+      "base_is_prior",
+      "rel_gain_10",
+      "rel_gain_3",
+      "win_frac_10",
+      "rel_pred_div",
+      "n_evid_norm"
+    ],
+    "l2_reg": 10.0,
+    "scale_floor": 0.001,
+    "scale_win": 10,
+    "feat_clip": 5.0,
+    "target_clip": 5.0,
+    "min_evid": 5,
+    "gamma_main": 0.999,
+    "gamma_control": 1.0,
+    "gamma_A_lowcost_ref": 0.995,
+    "hysteresis": false
+  },
+  "evo_protocol": {
+    "seeds": [
+      8201,
+      8202,
+      8203,
+      8204,
+      8205,
+      8206,
+      8207,
+      8208,
+      8209,
+      8210
+    ],
+    "budget_per_arm_per_seed": 400,
+    "arms_evolved": [
+      "B",
+      "C_g1",
+      "C_g999",
+      "D_g999"
+    ],
+    "val_top_k": 4,
+    "val_tiebreak": "lowest evo_val -> lowest evo_train -> earliest cid",
+    "deploy_tiebreak": "lowest evo_val -> smallest seed -> earliest cid",
+    "SS_in_search_or_primary": false
+  },
+  "primary_rule_s92_3": "B - C(0.999) on evo_blind ST+TS (50/50 per tuple, 10-seed avg, domain-equal); supported iff overall > 0, wins >= 6/10, reweighted LMO > 0, pos_seeds >= 6/10 (|diff|<=1e-9 = tie).",
+  "sealed_and_retired": [
+    "cc0_music_8_test_tracks",
+    "B1_evolution",
+    "s72_retired",
+    "s76_retired",
+    "s80_retired",
+    "s85_104_retired"
+  ]
+}

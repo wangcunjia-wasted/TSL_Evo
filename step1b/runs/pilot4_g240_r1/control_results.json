@@ -1,0 +1,128 @@
+{
+  "eligible": [
+    "elite_B3_stop_local"
+  ],
+  "controls": {
+    "elite_B3_stop_local": {
+      "normal": {
+        "net": 0.67,
+        "lives": 8,
+        "survival": 7,
+        "positive": 8,
+        "viable": 7,
+        "early": 0.8861386138613861,
+        "late": 0.0,
+        "false_open": 0.015748031496062992,
+        "requests": 272.375,
+        "opens": 28.375,
+        "rejected": 1952,
+        "live_opens": 215,
+        "live_hits": 167,
+        "hit_rate": 0.788546255506608,
+        "net_per_second": 0.1046875,
+        "changed_actions": 0
+      },
+      "sham": {
+        "net": 0.67,
+        "lives": 8,
+        "survival": 7,
+        "positive": 8,
+        "viable": 7,
+        "early": 0.8861386138613861,
+        "late": 0.0,
+        "false_open": 0.015748031496062992,
+        "requests": 272.375,
+        "opens": 28.375,
+        "rejected": 1952,
+        "live_opens": 215,
+        "live_hits": 167,
+        "hit_rate": 0.788546255506608,
+        "net_per_second": 0.1046875,
+        "changed_actions": 0
+      },
+      "gated": {
+        "net": -2.675,
+        "lives": 8,
+        "survival": 0,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.21287128712871287,
+        "late": 0.0,
+        "false_open": 1.0,
+        "requests": 1053.875,
+        "opens": 110.625,
+        "rejected": 7546,
+        "live_opens": 64,
+        "live_hits": 0,
+        "hit_rate": 0.04858757062146893,
+        "net_per_second": -0.41796874999999994,
+        "changed_actions": 6498
+      },
+      "all": {
+        "net": -6.2575,
+        "lives": 8,
+        "survival": 0,
+        "positive": 0,
+        "viable": 0,
+        "early": 0.0,
+        "late": 0.2995391705069124,
+        "false_open": 1.0,
+        "requests": 3673.25,
+        "opens": 303.5,
+        "rejected": 26958,
+        "live_opens": 80,
+        "live_hits": 2,
+        "hit_rate": 0.026771004942339374,
+        "net_per_second": -0.977734375,
+        "changed_actions": 27207
+      },
+      "gap": {
+        "net": 0.6525000000000001,
+        "lives": 8,
+        "survival": 8,
+        "positive": 8,
+        "viable": 8,
+        "early": 0.8811881188118812,
+        "late": 0.0,
+        "false_open": 0.015748031496062992,
+        "requests": 270.875,
+        "opens": 28.625,
+        "rejected": 1938,
+        "live_opens": 229,
+        "live_hits": 178,
+        "hit_rate": 0.777292576419214,
+        "net_per_second": 0.101953125
+      },
+      "paired": {
+        "normal": {
+          "no_cue_any_request": 44,
+          "no_cue_frames": 194,
+          "max_score_gap": 0.846284806728363,
+          "mean_score_gap": 0.16411279141902924,
+          "action_disagreements": 627
+        },
+        "sham": {
+          "no_cue_any_request": 44,
+          "no_cue_frames": 194,
+          "max_score_gap": 0.846284806728363,
+          "mean_score_gap": 0.16411279141902924,
+          "action_disagreements": 627
+        },
+        "gated": {
+          "no_cue_any_request": 48,
+          "no_cue_frames": 509,
+          "max_score_gap": 0.28599825501441956,
+          "mean_score_gap": 0.05356202647089958,
+          "action_disagreements": 280
+        },
+        "all": {
+          "no_cue_any_request": 48,
+          "no_cue_frames": 1771,
+          "max_score_gap": 0.0,
+          "mean_score_gap": 0.0,
+          "action_disagreements": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+ "identifier": "dawn-chorus-may-06-2022-st-full",
+ "creator": "John Grzinich",
+ "date": null,
+ "title": "Dawn Chorus May 06 2022 Stereo full",
+ "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+ "description": "Dawn chorus recording from south Estonia recording on the morning of May 6th, 2022. The microphone position was at the edge of a small forest next to a open field. The recording was made with a Sennheiser Ambeo ambisonic mic and a Sound Devices MixPre 6 II then converted to stereo in a DAW.",
+ "subject": [
+  "dawn chorus",
+  "field recording",
+  "ambisonic",
+  "bird song"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "Dawn_Chorus-May06-2022-ST-full.flac",
+   "length": "3616.1",
+   "size": "635126245",
+   "source": "derivative",
+   "md5": "87d94e3b6dc1508a8eaa049b026b53e8",
+   "sha1": "46c816dc004b794ce0b65af952021d0d75137eed",
+   "format": "Flac"
+  },
+  {
+   "name": "Dawn_Chorus-May06-2022-ST-full.mp3",
+   "length": "3616.13",
+   "size": "87534733",
+   "source": "derivative",
+   "md5": "b47250803432b1a2fd237fd7ab1b21f6",
+   "sha1": "8b849a47b69b955068203883a392b1b56d173d44",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "Dawn_Chorus-May06-2022-ST-full.wav",
+   "length": "3616.1",
+   "size": "1041437498",
+   "source": "original",
+   "md5": "8bbeebb67d43ddeefc3a5525f5403c68",
+   "sha1": "501412b03e26463b8e1f6305824ad76d9379177a",
+   "format": "WAVE"
+  }
+ ]
+}

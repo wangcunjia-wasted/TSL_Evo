@@ -1,0 +1,17 @@
+{
+  "signature": {
+    "PROTOCOL.md": "e845fb6da3902e3b53e5db4d32dd02509b86384a44a5a32800f0baf3fa898408",
+    "world.py": "b5b5e8275e63c1cc697766569a9edb70d869fad553a3573d2b74c19d16a6b25f",
+    "policies.py": "420924d256eab7a3982422066538c289c7d37362bf6d2ae927804677269dfad5",
+    "audit.py": "325268af2261f4e1d8af8ef894e86d4e475a9ebbc8cb7f6e6deefdcea351f3c3",
+    "test_world.py": "554b66b018bdccbf2c64b9d982d3216f473a876acb62c8f2f276f9d407d5de9e",
+    "balanced_frontend.py": "f01764fe05e04f5daac71f3c3780b3171169676781aeb865ec428008d3dbe96c",
+    "payoff_audit.py": "e5a42ce25197c331d4d4887a20fd71a263d307ecb172df4d8ddd68bc91a935e1",
+    "payoff_audit_v2.json": "1d98a1703cd827cacc1edd6497dd8dfee90766026909227eda7e68986ff93db0"
+  },
+  "files": {
+    "data.npz": "43dda91fd96c08012d90f1e94ebc460d48a0a92a43966e63da709564497eeae1",
+    "results.json": "82d2013373f28b2c7cd503639bde34ef32d4b489ccc41dc749dff5ae2607c24f",
+    "traces.json": "0bf0f4dbf933b37c2be1d6112fff4ed09c1d7e4b8ccb79df88bfa02bf6bb9a79"
+  }
+}

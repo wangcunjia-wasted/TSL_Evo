@@ -1,0 +1,162 @@
+{
+ "identifier": "amsterdam-thunder-2019",
+ "creator": "Oorlab DV",
+ "date": "2019-05-25",
+ "title": "Amsterdam Thunder Spring 2019",
+ "licenseurl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "description": "Recorded outside, on the streets. handheld Edirol recorder<br />",
+ "subject": [
+  "Amsterdam",
+  "sound",
+  "soundscape",
+  "thunder",
+  "fieldrecordings"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "amsterdam-12-april-2019-oudemanhuispoort.flac",
+   "length": "54.57",
+   "size": "4783640",
+   "source": "derivative",
+   "md5": "b69dd8d300f857833df80cccbe363f35",
+   "sha1": "5fb0e90179af082f8c77cb0be3619fd99715f835",
+   "format": "Flac"
+  },
+  {
+   "name": "amsterdam-12-april-2019-oudemanhuispoort.mp3",
+   "length": "00:54",
+   "size": "1172129",
+   "source": "derivative",
+   "md5": "9f28d848981fb29f409a344ee9d6e4ad",
+   "sha1": "003068c301c3c7fd89c4ad848a3d4e6b67d6ac62",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "amsterdam-12-april-2019-oudemanhuispoort.ogg",
+   "length": "54.57",
+   "size": "618818",
+   "source": "derivative",
+   "md5": "6f69b95e349568b13f04ad68cc1bc509",
+   "sha1": "35a51dc4591b7c189e791f3ffc9d4547d1cf210e",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "amsterdam-12-april-2019-oudemanhuispoort.wav",
+   "length": "54.57",
+   "size": "9625618",
+   "source": "original",
+   "md5": "3d22fd631aee912eed4c7aa2dd7f1602",
+   "sha1": "115ad55fa56775eebc2bc1e81208205fea2db716",
+   "format": "WAVE"
+  },
+  {
+   "name": "amsterdam-12-april-2019-straatmuzikanten-CSstation.flac",
+   "length": "32.8",
+   "size": "3312474",
+   "source": "derivative",
+   "md5": "68f1086785c519452b374509ad5dd93c",
+   "sha1": "13e7df30d6e4a83a2d75473ff071085b03966de6",
+   "format": "Flac"
+  },
+  {
+   "name": "amsterdam-12-april-2019-straatmuzikanten-CSstation.mp3",
+   "length": "00:32",
+   "size": "829632",
+   "source": "derivative",
+   "md5": "bb6638dacc3c34d4944bce5659f7aa9e",
+   "sha1": "72b05746b397ac2f8136bb9df24b1235cebe0c55",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "amsterdam-12-april-2019-straatmuzikanten-CSstation.ogg",
+   "length": "32.8",
+   "size": "404484",
+   "source": "derivative",
+   "md5": "9aa15a4ff0df9311fa6b5a6bfb39c86d",
+   "sha1": "6fdf7f77faafb71d2ec6d7431b82774471172ff4",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "amsterdam-12-april-2019-straatmuzikanten-CSstation.wav",
+   "length": "32.8",
+   "size": "5786854",
+   "source": "original",
+   "md5": "8beaadcf302531a4cc3ab6c76635ad82",
+   "sha1": "c7c5ab6a1a2bfd7adab28a4cda82ed72582073ef",
+   "format": "WAVE"
+  },
+  {
+   "name": "amsterdam-12-april-2019-straatmuzikanten-zeedijk.flac",
+   "length": "180.99",
+   "size": "18129034",
+   "source": "derivative",
+   "md5": "5b6ede6b9ad1ed019b6bf700f172c68b",
+   "sha1": "a731a0ae3252ed31a199d5236bf5623832f2d8e7",
+   "format": "Flac"
+  },
+  {
+   "name": "amsterdam-12-april-2019-straatmuzikanten-zeedijk.mp3",
+   "length": "03:01",
+   "size": "4213347",
+   "source": "derivative",
+   "md5": "5da6be148ced4eef3cc2499f637f5de9",
+   "sha1": "45b55997307a3a1decaacf6e0662559fe08e9348",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "amsterdam-12-april-2019-straatmuzikanten-zeedijk.ogg",
+   "length": "180.99",
+   "size": "2043491",
+   "source": "derivative",
+   "md5": "3f066203ae7da4c873a79f6e8c559bba",
+   "sha1": "f47ff72c4c9dca9597f4c5ee757f60a5f46d5ac7",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "amsterdam-12-april-2019-straatmuzikanten-zeedijk.wav",
+   "length": "180.99",
+   "size": "31926502",
+   "source": "original",
+   "md5": "aab68e7e27dc88f7e999685987cde1c7",
+   "sha1": "e46e3f71e4d3bb62c7b4e7ebff6e93ff2ca844c7",
+   "format": "WAVE"
+  },
+  {
+   "name": "onweer-2-4-2019.flac",
+   "length": "110.86",
+   "size": "9935657",
+   "source": "derivative",
+   "md5": "24d2acb4d3a1628ccbe5089ac7f21ea3",
+   "sha1": "2243cfa2bfbf224187075c6fcb1343cce6289d7d",
+   "format": "Flac"
+  },
+  {
+   "name": "onweer-2-4-2019.mp3",
+   "length": "01:50",
+   "size": "2461614",
+   "source": "derivative",
+   "md5": "c82e6b8f4229017d418b83c76051e2a4",
+   "sha1": "727828f2d64064f9ccca14eeff7f0227f24124e2",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "onweer-2-4-2019.ogg",
+   "length": "110.86",
+   "size": "1257839",
+   "source": "derivative",
+   "md5": "a65d4bbb089046527056c6d59efd7955",
+   "sha1": "f3d70fd448e372f1f8acca88469e8eed83855317",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "onweer-2-4-2019.wav",
+   "length": "110.86",
+   "size": "19556134",
+   "source": "original",
+   "md5": "5acc2ad4e16ff8d0652b415cde6ba135",
+   "sha1": "0d7a54742c8fd7cedb5317a58913df19c2c2c9c8",
+   "format": "WAVE"
+  }
+ ]
+}

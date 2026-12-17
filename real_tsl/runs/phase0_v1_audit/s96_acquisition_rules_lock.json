@@ -1,0 +1,133 @@
+{
+  "protocol_version": "s96_real_continuous_acquisition_rules_v1",
+  "locked_utc": "2026-12-16T13:46:27Z",
+  "targets": {
+    "live_music": 12,
+    "env_natural_target": 6,
+    "env_urban_target": 6,
+    "env_total": 12
+  },
+  "duration_range_sec": [
+    300.0,
+    600.0
+  ],
+  "min_orig_sample_rate_hz": 16000,
+  "primary_window_sec": [
+    30.0,
+    271.0
+  ],
+  "mechanical_qc_rules": {
+    "rms_primary_gt": 0.0001,
+    "max_zero_run_le_samples": 80000,
+    "clip_frame_640_ratio_lt": 0.05,
+    "clip_thresh": "32767/32768"
+  },
+  "within_item_track_selection": "deterministic: format priority (.flac > .wav > .ogg > .mp3) then alphabetical filename; length in [300, 600]s; excludes intro/tuning/banter/medley/full-show",
+  "fallback_order": "exhaust env_natural buckets (target 6) and env_urban buckets (target 6); if either < 6, fill remainder from the other real field bucket in locked order and report exact composition",
+  "live_music_queries": [
+    [
+      "etree_acoustic_folk",
+      "collection:etree AND (subject:\"acoustic\" OR subject:\"folk\" OR subject:\"bluegrass\") AND NOT access-restricted-item:true"
+    ],
+    [
+      "etree_jazz_blues",
+      "collection:etree AND (subject:\"jazz\" OR subject:\"blues\" OR subject:\"funk\") AND NOT access-restricted-item:true"
+    ],
+    [
+      "etree_rock_jam",
+      "collection:etree AND (subject:\"rock\" OR subject:\"indie\" OR subject:\"jam\") AND NOT access-restricted-item:true"
+    ],
+    [
+      "etree_chamber_world",
+      "collection:etree AND (subject:\"classical\" OR subject:\"chamber\" OR subject:\"world\" OR subject:\"solo\") AND NOT access-restricted-item:true"
+    ],
+    [
+      "etree_general_live",
+      "collection:etree AND mediatype:etree AND NOT access-restricted-item:true"
+    ]
+  ],
+  "env_natural_queries": [
+    [
+      "nat_strict_fieldrec_feature",
+      "mediatype:audio AND subject:\"field recording\" AND (rain OR river OR stream OR creek OR ocean OR waves OR waterfall OR forest OR birds OR birdsong OR frogs OR crickets OR wind) AND (licenseurl:*creativecommons* OR licenseurl:*publicdomain*) AND NOT collection:netlabels AND NOT subject:music AND NOT subject:podcast AND NOT subject:\"audiobook\""
+    ],
+    [
+      "nat_strict_nature_subjects",
+      "mediatype:audio AND (subject:\"nature sounds\" OR subject:\"field recordings\" OR subject:\"environmental sounds\" OR subject:\"natural sounds\") AND (licenseurl:*creativecommons* OR licenseurl:*publicdomain*) AND NOT collection:netlabels AND NOT subject:music AND NOT subject:podcast AND NOT subject:\"audiobook\""
+    ],
+    [
+      "nat_strict_fieldrec_forest_birds",
+      "mediatype:audio AND subject:\"field recording\" AND (forest OR woodland OR birds OR birdsong OR dawn OR frogs OR crickets OR wildlife) AND (licenseurl:*creativecommons* OR licenseurl:*publicdomain*) AND NOT collection:netlabels AND NOT subject:music"
+    ],
+    [
+      "nat_rain_water",
+      "mediatype:audio AND (subject:\"field recording\" OR subject:\"field recordings\" OR title:\"field recording\") AND (rain OR river OR stream OR creek OR ocean OR waves OR waterfall) AND (licenseurl:*creativecommons* OR licenseurl:*publicdomain*) AND NOT collection:netlabels"
+    ],
+    [
+      "nat_forest_birds",
+      "mediatype:audio AND (subject:\"field recording\" OR subject:\"field recordings\" OR subject:\"nature\" OR title:\"nature\") AND (birds OR forest OR woodland OR dawn OR frogs OR crickets OR wind) AND (licenseurl:*creativecommons* OR licenseurl:*publicdomain*) AND NOT collection:netlabels"
+    ],
+    [
+      "nat_nature_general",
+      "mediatype:audio AND (subject:\"nature sounds\" OR subject:\"natural sounds\" OR subject:\"wildlife\" OR subject:\"outdoors\") AND (licenseurl:*creativecommons* OR licenseurl:*publicdomain*) AND NOT collection:netlabels"
+    ]
+  ],
+  "env_urban_queries": [
+    [
+      "urb_strict_fieldrec_city_subject",
+      "mediatype:audio AND subject:\"field recording\" AND (subject:urban OR subject:city OR subject:street OR subject:traffic OR subject:market OR subject:subway OR subject:station OR subject:train OR subject:\"city sounds\" OR subject:soundwalk OR subject:\"urban sounds\") AND (licenseurl:*creativecommons* OR licenseurl:*publicdomain*) AND NOT collection:netlabels AND NOT subject:music AND NOT subject:podcast"
+    ],
+    [
+      "urb_strict_city_subjects",
+      "mediatype:audio AND (subject:\"city sounds\" OR subject:\"urban soundscape\" OR subject:\"street sounds\" OR subject:\"soundwalk\" OR subject:\"city ambience\" OR subject:\"street ambience\" OR subject:\"urban ambience\") AND (licenseurl:*creativecommons* OR licenseurl:*publicdomain*) AND NOT collection:netlabels AND NOT subject:music AND NOT subject:podcast"
+    ],
+    [
+      "urb_transit_train",
+      "mediatype:audio AND (subject:\"field recording\" OR subject:\"field recordings\" OR title:\"field recording\" OR subject:\"soundscape\") AND (train OR station OR subway OR metro OR tram OR ferry OR harbor OR airport) AND (licenseurl:*creativecommons* OR licenseurl:*publicdomain*) AND NOT collection:netlabels"
+    ],
+    [
+      "urb_street_city",
+      "mediatype:audio AND (subject:\"field recording\" OR subject:\"field recordings\" OR title:\"field recording\" OR subject:\"urban\") AND (street OR city OR traffic OR market OR square OR crowd OR cafe OR plaza) AND (licenseurl:*creativecommons* OR licenseurl:*publicdomain*) AND NOT collection:netlabels"
+    ],
+    [
+      "urb_soundwalk_env",
+      "mediatype:audio AND (subject:\"soundwalk\" OR subject:\"city sounds\" OR subject:\"urban field recording\" OR title:\"street\" OR title:\"station\") AND (subject:\"field recording\" OR subject:\"ambience\" OR subject:\"soundscape\") AND (licenseurl:*creativecommons* OR licenseurl:*publicdomain*) AND NOT collection:netlabels"
+    ]
+  ],
+  "rule_addendum_v1": {
+    "date": "2026-12-16",
+    "reason": "Manual metadata review found 3 of 6 first-round env_natural entries were a lecture, a LibriVox audiobook and a radio program; the original broad env queries also over-matched spoken/broadcast audio and the bare 'sound art' term had wrongly excluded 481 field-recording items.",
+    "changes": [
+      "env query pages extended from (1..4) to (1..8) per handoff step A.2",
+      "strict positive-subject env queries prepended for natural and urban buckets",
+      "ENV_NON_FIELD_BAD: removed 'sound art'; added spoken/broadcast/audiobook/lecture terms",
+      "env metadata validation now requires strong positive field-recording evidence (strong subject tag or explicit 'field recording' / 'recorded with|on|at|using|by' phrase)",
+      "manual_metadata_review entries in exclusion_log are skipped on backfill by archive_id"
+    ],
+    "thresholds_unchanged": {
+      "min_orig_sample_rate_hz": 16000,
+      "duration_range_sec": [
+        300.0,
+        600.0
+      ],
+      "qc": "unchanged"
+    }
+  },
+  "historical_exclusions_summary": {
+    "manifests_scanned": [
+      "D:\\Python_Project\\TSL_Evo\\real_tsl\\runs\\phase0_v1_audit\\source_manifest_v1.json",
+      "D:\\Python_Project\\TSL_Evo\\real_tsl\\runs\\phase0_audit\\source_manifest.json",
+      "D:\\Python_Project\\TSL_Evo\\real_tsl\\data\\replication_source_manifest.json",
+      "D:\\Python_Project\\TSL_Evo\\real_tsl\\data\\s75_blind_source_manifest.json",
+      "D:\\Python_Project\\TSL_Evo\\real_tsl\\data\\s79_blind_source_manifest.json",
+      "D:\\Python_Project\\TSL_Evo\\real_tsl\\data\\s84_formal_source_manifest.json",
+      "D:\\Python_Project\\TSL_Evo\\real_tsl\\data\\s92_stepB_source_manifest.json"
+    ],
+    "n_hist_ids": 292,
+    "n_hist_shas": 292,
+    "n_hist_creator_keys": 401,
+    "n_hist_creator_tokens": 858,
+    "n_hist_title_keys": 605,
+    "old_audio_opened_or_rehashed": false
+  }
+}

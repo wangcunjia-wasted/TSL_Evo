@@ -1,0 +1,494 @@
+{
+  "audit_version": "s71_3_route_a_archive_accounting_v1",
+  "config": {
+    "name": "W10_M5_R85",
+    "evid_win": 10,
+    "min_evid": 5,
+    "ratio_in": 0.85,
+    "ratio_stay": 0.95,
+    "min_win_frac": 0.6
+  },
+  "b_dur_sec": 15.0,
+  "old_dev_separate": {
+    "old_dev_music_5": {
+      "n_streams": 5,
+      "bucket_counts": {
+        "2_still_in_live_weights": 1,
+        "5a_invoked_helpful": 3,
+        "5b_invoked_harmful": 1
+      },
+      "unarchived_useful_state_count": 1,
+      "per_stream": [
+        {
+          "bucket": "5a_invoked_helpful",
+          "n_writes_with_x1": 3,
+          "live_x1_frac_at_target": 0.0,
+          "n_arch_x1_pre_target": 2,
+          "inv_x1_frames_p02": 50,
+          "G_seen_p02": 0.045296,
+          "end_x1_offline_gain_p02": 0.049714,
+          "best_arch_x1_offline_gain_p02": 0.049714,
+          "unarchived_useful_state": false,
+          "source_id": "cc0_09"
+        },
+        {
+          "bucket": "5a_invoked_helpful",
+          "n_writes_with_x1": 5,
+          "live_x1_frac_at_target": 0.0758,
+          "n_arch_x1_pre_target": 1,
+          "inv_x1_frames_p02": 26,
+          "G_seen_p02": 0.015965,
+          "end_x1_offline_gain_p02": 0.011593,
+          "best_arch_x1_offline_gain_p02": 0.011593,
+          "unarchived_useful_state": false,
+          "source_id": "cc0_12"
+        },
+        {
+          "bucket": "2_still_in_live_weights",
+          "n_writes_with_x1": 7,
+          "live_x1_frac_at_target": 0.7368,
+          "n_arch_x1_pre_target": 0,
+          "inv_x1_frames_p02": 0,
+          "G_seen_p02": 0.0,
+          "end_x1_offline_gain_p02": 0.028534,
+          "best_arch_x1_offline_gain_p02": null,
+          "unarchived_useful_state": true,
+          "source_id": "cc0_15"
+        },
+        {
+          "bucket": "5a_invoked_helpful",
+          "n_writes_with_x1": 6,
+          "live_x1_frac_at_target": 0.0,
+          "n_arch_x1_pre_target": 1,
+          "inv_x1_frames_p02": 39,
+          "G_seen_p02": 0.05615,
+          "end_x1_offline_gain_p02": 0.078208,
+          "best_arch_x1_offline_gain_p02": 0.078208,
+          "unarchived_useful_state": false,
+          "source_id": "cc0_18"
+        },
+        {
+          "bucket": "5b_invoked_harmful",
+          "n_writes_with_x1": 22,
+          "live_x1_frac_at_target": 0.0,
+          "n_arch_x1_pre_target": 2,
+          "inv_x1_frames_p02": 9,
+          "G_seen_p02": -0.028341,
+          "end_x1_offline_gain_p02": -0.025949,
+          "best_arch_x1_offline_gain_p02": -0.020147,
+          "unarchived_useful_state": false,
+          "source_id": "cc0_21"
+        }
+      ]
+    },
+    "old_dev_demand_10": {
+      "n_streams": 10,
+      "bucket_counts": {
+        "1_never_learned": 3,
+        "2_still_in_live_weights": 4,
+        "5a_invoked_helpful": 2,
+        "5b_invoked_harmful": 1
+      },
+      "unarchived_useful_state_count": 4,
+      "per_stream": [
+        {
+          "bucket": "2_still_in_live_weights",
+          "n_writes_with_x1": 35,
+          "live_x1_frac_at_target": 1.0,
+          "n_arch_x1_pre_target": 0,
+          "inv_x1_frames_p02": 0,
+          "G_seen_p02": 0.0,
+          "end_x1_offline_gain_p02": 0.04212,
+          "best_arch_x1_offline_gain_p02": null,
+          "unarchived_useful_state": true,
+          "source_id": "demand_nfield"
+        },
+        {
+          "bucket": "1_never_learned",
+          "n_writes_with_x1": 0,
+          "live_x1_frac_at_target": 0.0,
+          "n_arch_x1_pre_target": 0,
+          "inv_x1_frames_p02": 0,
+          "G_seen_p02": 0.0,
+          "end_x1_offline_gain_p02": -0.012716,
+          "best_arch_x1_offline_gain_p02": null,
+          "unarchived_useful_state": false,
+          "source_id": "demand_npark"
+        },
+        {
+          "bucket": "2_still_in_live_weights",
+          "n_writes_with_x1": 9,
+          "live_x1_frac_at_target": 0.9643,
+          "n_arch_x1_pre_target": 0,
+          "inv_x1_frames_p02": 0,
+          "G_seen_p02": 0.0,
+          "end_x1_offline_gain_p02": 0.011479,
+          "best_arch_x1_offline_gain_p02": null,
+          "unarchived_useful_state": true,
+          "source_id": "demand_nriver"
+        },
+        {
+          "bucket": "1_never_learned",
+          "n_writes_with_x1": 0,
+          "live_x1_frac_at_target": 0.0,
+          "n_arch_x1_pre_target": 0,
+          "inv_x1_frames_p02": 0,
+          "G_seen_p02": 0.0,
+          "end_x1_offline_gain_p02": 0.000684,
+          "best_arch_x1_offline_gain_p02": null,
+          "unarchived_useful_state": false,
+          "source_id": "demand_pcafeter"
+        },
+        {
+          "bucket": "2_still_in_live_weights",
+          "n_writes_with_x1": 3,
+          "live_x1_frac_at_target": 1.0,
+          "n_arch_x1_pre_target": 0,
+          "inv_x1_frames_p02": 0,
+          "G_seen_p02": 0.0,
+          "end_x1_offline_gain_p02": 0.013185,
+          "best_arch_x1_offline_gain_p02": null,
+          "unarchived_useful_state": true,
+          "source_id": "demand_pstation"
+        },
+        {
+          "bucket": "2_still_in_live_weights",
+          "n_writes_with_x1": 4,
+          "live_x1_frac_at_target": 0.1209,
+          "n_arch_x1_pre_target": 0,
+          "inv_x1_frames_p02": 0,
+          "G_seen_p02": 0.026182,
+          "end_x1_offline_gain_p02": 0.036958,
+          "best_arch_x1_offline_gain_p02": null,
+          "unarchived_useful_state": true,
+          "source_id": "demand_spsquare"
+        },
+        {
+          "bucket": "5a_invoked_helpful",
+          "n_writes_with_x1": 19,
+          "live_x1_frac_at_target": 1.0,
+          "n_arch_x1_pre_target": 2,
+          "inv_x1_frames_p02": 35,
+          "G_seen_p02": 0.003764,
+          "end_x1_offline_gain_p02": 0.004023,
+          "best_arch_x1_offline_gain_p02": 0.0087,
+          "unarchived_useful_state": false,
+          "source_id": "demand_straffic"
+        },
+        {
+          "bucket": "1_never_learned",
+          "n_writes_with_x1": 0,
+          "live_x1_frac_at_target": 0.0,
+          "n_arch_x1_pre_target": 0,
+          "inv_x1_frames_p02": 0,
+          "G_seen_p02": 0.000484,
+          "end_x1_offline_gain_p02": 0.001525,
+          "best_arch_x1_offline_gain_p02": null,
+          "unarchived_useful_state": false,
+          "source_id": "demand_tbus"
+        },
+        {
+          "bucket": "5b_invoked_harmful",
+          "n_writes_with_x1": 30,
+          "live_x1_frac_at_target": 0.0,
+          "n_arch_x1_pre_target": 1,
+          "inv_x1_frames_p02": 33,
+          "G_seen_p02": -0.005869,
+          "end_x1_offline_gain_p02": 0.019899,
+          "best_arch_x1_offline_gain_p02": 0.019899,
+          "unarchived_useful_state": false,
+          "source_id": "demand_tcar"
+        },
+        {
+          "bucket": "5a_invoked_helpful",
+          "n_writes_with_x1": 12,
+          "live_x1_frac_at_target": 0.0,
+          "n_arch_x1_pre_target": 1,
+          "inv_x1_frames_p02": 23,
+          "G_seen_p02": 0.001807,
+          "end_x1_offline_gain_p02": 0.01681,
+          "best_arch_x1_offline_gain_p02": 0.01681,
+          "unarchived_useful_state": false,
+          "source_id": "demand_tmetro"
+        }
+      ]
+    }
+  },
+  "new_replication_separate": {
+    "music_rep_B15s_seen_halves": {
+      "n_streams": 12,
+      "bucket_counts": {
+        "1_never_learned": 3,
+        "2_still_in_live_weights": 2,
+        "5a_invoked_helpful": 3,
+        "5b_invoked_harmful": 4
+      },
+      "unarchived_useful_state_count": 2,
+      "per_stream": [
+        {
+          "bucket": "5a_invoked_helpful",
+          "n_writes_with_x1": 4,
+          "live_x1_frac_at_target": 1.0,
+          "n_arch_x1_pre_target": 1,
+          "inv_x1_frames_p02": 22,
+          "G_seen_p02": 0.008491,
+          "end_x1_offline_gain_p02": 0.01491,
+          "best_arch_x1_offline_gain_p02": 0.039312,
+          "unarchived_useful_state": false,
+          "combo_id": "music_rep_C1",
+          "half": "AA",
+          "source_id": "music_rep:01"
+        },
+        {
+          "bucket": "1_never_learned",
+          "n_writes_with_x1": 0,
+          "live_x1_frac_at_target": 0.0,
+          "n_arch_x1_pre_target": 0,
+          "inv_x1_frames_p02": 0,
+          "G_seen_p02": 0.0,
+          "end_x1_offline_gain_p02": 0.004387,
+          "best_arch_x1_offline_gain_p02": null,
+          "unarchived_useful_state": false,
+          "combo_id": "music_rep_C1",
+          "half": "CC",
+          "source_id": "music_rep:02"
+        },
+        {
+          "bucket": "2_still_in_live_weights",
+          "n_writes_with_x1": 1,
+          "live_x1_frac_at_target": 0.3077,
+          "n_arch_x1_pre_target": 0,
+          "inv_x1_frames_p02": 0,
+          "G_seen_p02": 0.0,
+          "end_x1_offline_gain_p02": 0.004969,
+          "best_arch_x1_offline_gain_p02": null,
+          "unarchived_useful_state": true,
+          "combo_id": "music_rep_C2",
+          "half": "AA",
+          "source_id": "music_rep:03"
+        },
+        {
+          "bucket": "5b_invoked_harmful",
+          "n_writes_with_x1": 10,
+          "live_x1_frac_at_target": 1.0,
+          "n_arch_x1_pre_target": 1,
+          "inv_x1_frames_p02": 7,
+          "G_seen_p02": -0.018208,
+          "end_x1_offline_gain_p02": 0.003148,
+          "best_arch_x1_offline_gain_p02": -0.06928,
+          "unarchived_useful_state": false,
+          "combo_id": "music_rep_C2",
+          "half": "CC",
+          "source_id": "music_rep:04"
+        },
+        {
+          "bucket": "5a_invoked_helpful",
+          "n_writes_with_x1": 18,
+          "live_x1_frac_at_target": 0.0,
+          "n_arch_x1_pre_target": 1,
+          "inv_x1_frames_p02": 42,
+          "G_seen_p02": 0.126462,
+          "end_x1_offline_gain_p02": 0.172054,
+          "best_arch_x1_offline_gain_p02": 0.172054,
+          "unarchived_useful_state": false,
+          "combo_id": "music_rep_C3",
+          "half": "AA",
+          "source_id": "music_rep:05"
+        },
+        {
+          "bucket": "5a_invoked_helpful",
+          "n_writes_with_x1": 5,
+          "live_x1_frac_at_target": 0.0,
+          "n_arch_x1_pre_target": 1,
+          "inv_x1_frames_p02": 35,
+          "G_seen_p02": 0.036341,
+          "end_x1_offline_gain_p02": 0.058734,
+          "best_arch_x1_offline_gain_p02": 0.058734,
+          "unarchived_useful_state": false,
+          "combo_id": "music_rep_C3",
+          "half": "CC",
+          "source_id": "music_rep:06"
+        },
+        {
+          "bucket": "5b_invoked_harmful",
+          "n_writes_with_x1": 12,
+          "live_x1_frac_at_target": 0.0,
+          "n_arch_x1_pre_target": 1,
+          "inv_x1_frames_p02": 35,
+          "G_seen_p02": -0.004327,
+          "end_x1_offline_gain_p02": 0.011407,
+          "best_arch_x1_offline_gain_p02": 0.011407,
+          "unarchived_useful_state": false,
+          "combo_id": "music_rep_C4",
+          "half": "AA",
+          "source_id": "music_rep:07"
+        },
+        {
+          "bucket": "1_never_learned",
+          "n_writes_with_x1": 0,
+          "live_x1_frac_at_target": 0.0,
+          "n_arch_x1_pre_target": 0,
+          "inv_x1_frames_p02": 0,
+          "G_seen_p02": 0.0,
+          "end_x1_offline_gain_p02": -0.010772,
+          "best_arch_x1_offline_gain_p02": null,
+          "unarchived_useful_state": false,
+          "combo_id": "music_rep_C4",
+          "half": "CC",
+          "source_id": "music_rep:08"
+        },
+        {
+          "bucket": "2_still_in_live_weights",
+          "n_writes_with_x1": 10,
+          "live_x1_frac_at_target": 1.0,
+          "n_arch_x1_pre_target": 0,
+          "inv_x1_frames_p02": 0,
+          "G_seen_p02": 0.0,
+          "end_x1_offline_gain_p02": 0.013368,
+          "best_arch_x1_offline_gain_p02": null,
+          "unarchived_useful_state": true,
+          "combo_id": "music_rep_C5",
+          "half": "AA",
+          "source_id": "music_rep:09"
+        },
+        {
+          "bucket": "5b_invoked_harmful",
+          "n_writes_with_x1": 13,
+          "live_x1_frac_at_target": 0.1149,
+          "n_arch_x1_pre_target": 1,
+          "inv_x1_frames_p02": 2,
+          "G_seen_p02": -0.004668,
+          "end_x1_offline_gain_p02": -0.049929,
+          "best_arch_x1_offline_gain_p02": -0.049929,
+          "unarchived_useful_state": false,
+          "combo_id": "music_rep_C5",
+          "half": "CC",
+          "source_id": "music_rep:10"
+        },
+        {
+          "bucket": "5b_invoked_harmful",
+          "n_writes_with_x1": 31,
+          "live_x1_frac_at_target": 1.0,
+          "n_arch_x1_pre_target": 2,
+          "inv_x1_frames_p02": 24,
+          "G_seen_p02": -0.000393,
+          "end_x1_offline_gain_p02": -0.04688,
+          "best_arch_x1_offline_gain_p02": -0.001999,
+          "unarchived_useful_state": false,
+          "combo_id": "music_rep_C6",
+          "half": "AA",
+          "source_id": "music_rep:11"
+        },
+        {
+          "bucket": "1_never_learned",
+          "n_writes_with_x1": 0,
+          "live_x1_frac_at_target": 0.0,
+          "n_arch_x1_pre_target": 0,
+          "inv_x1_frames_p02": 0,
+          "G_seen_p02": 0.0,
+          "end_x1_offline_gain_p02": 0.0,
+          "best_arch_x1_offline_gain_p02": null,
+          "unarchived_useful_state": false,
+          "combo_id": "music_rep_C6",
+          "half": "CC",
+          "source_id": "music_rep:12"
+        }
+      ]
+    },
+    "demand_rep_B15s_seen_halves": {
+      "n_streams": 6,
+      "bucket_counts": {
+        "2_still_in_live_weights": 3,
+        "5a_invoked_helpful": 2,
+        "5b_invoked_harmful": 1
+      },
+      "unarchived_useful_state_count": 2,
+      "per_stream": [
+        {
+          "bucket": "5a_invoked_helpful",
+          "n_writes_with_x1": 19,
+          "live_x1_frac_at_target": 0.0,
+          "n_arch_x1_pre_target": 1,
+          "inv_x1_frames_p02": 32,
+          "G_seen_p02": 0.12555,
+          "end_x1_offline_gain_p02": 0.141644,
+          "best_arch_x1_offline_gain_p02": 0.141644,
+          "unarchived_useful_state": false,
+          "combo_id": "demand_rep_C1",
+          "half": "AA",
+          "source_id": "demand_rep:DKITCHEN"
+        },
+        {
+          "bucket": "2_still_in_live_weights",
+          "n_writes_with_x1": 16,
+          "live_x1_frac_at_target": 0.1566,
+          "n_arch_x1_pre_target": 0,
+          "inv_x1_frames_p02": 0,
+          "G_seen_p02": 0.0,
+          "end_x1_offline_gain_p02": 0.034328,
+          "best_arch_x1_offline_gain_p02": null,
+          "unarchived_useful_state": true,
+          "combo_id": "demand_rep_C1",
+          "half": "CC",
+          "source_id": "demand_rep:DLIVING"
+        },
+        {
+          "bucket": "5b_invoked_harmful",
+          "n_writes_with_x1": 15,
+          "live_x1_frac_at_target": 0.5652,
+          "n_arch_x1_pre_target": 2,
+          "inv_x1_frames_p02": 3,
+          "G_seen_p02": -0.005089,
+          "end_x1_offline_gain_p02": 0.019067,
+          "best_arch_x1_offline_gain_p02": -0.009826,
+          "unarchived_useful_state": false,
+          "combo_id": "demand_rep_C2",
+          "half": "AA",
+          "source_id": "demand_rep:DWASHING"
+        },
+        {
+          "bucket": "2_still_in_live_weights",
+          "n_writes_with_x1": 23,
+          "live_x1_frac_at_target": 1.0,
+          "n_arch_x1_pre_target": 0,
+          "inv_x1_frames_p02": 0,
+          "G_seen_p02": 0.0,
+          "end_x1_offline_gain_p02": -0.011147,
+          "best_arch_x1_offline_gain_p02": null,
+          "unarchived_useful_state": false,
+          "combo_id": "demand_rep_C2",
+          "half": "CC",
+          "source_id": "demand_rep:OHALLWAY"
+        },
+        {
+          "bucket": "2_still_in_live_weights",
+          "n_writes_with_x1": 1,
+          "live_x1_frac_at_target": 1.0,
+          "n_arch_x1_pre_target": 0,
+          "inv_x1_frames_p02": 0,
+          "G_seen_p02": 0.0,
+          "end_x1_offline_gain_p02": 0.023026,
+          "best_arch_x1_offline_gain_p02": null,
+          "unarchived_useful_state": true,
+          "combo_id": "demand_rep_C3",
+          "half": "AA",
+          "source_id": "demand_rep:OMEETING"
+        },
+        {
+          "bucket": "5a_invoked_helpful",
+          "n_writes_with_x1": 4,
+          "live_x1_frac_at_target": 0.3263,
+          "n_arch_x1_pre_target": 1,
+          "inv_x1_frames_p02": 27,
+          "G_seen_p02": 0.015741,
+          "end_x1_offline_gain_p02": 0.032866,
+          "best_arch_x1_offline_gain_p02": 0.028435,
+          "unarchived_useful_state": false,
+          "combo_id": "demand_rep_C3",
+          "half": "CC",
+          "source_id": "demand_rep:OOFFICE"
+        }
+      ]
+    }
+  }
+}

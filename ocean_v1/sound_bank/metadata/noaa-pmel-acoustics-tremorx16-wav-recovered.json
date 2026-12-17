@@ -1,0 +1,49 @@
+{
+ "identifier": "noaa-pmel-acoustics-tremorx16-wav-recovered",
+ "creator": "NOAA PMEL Acoustics Program",
+ "date": "2015",
+ "title": "Harmonic tremor recording, 16x slowed (PMEL Acoustics, recovered)",
+ "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "description": "Harmonic tremor recording, 16x slowed (PMEL Acoustics, recovered).\n\nABOUT\nRecording from the NOAA Pacific Marine Environmental Laboratory (PMEL)\nAcoustics Program's Vents/Acoustic Monitoring Program sound library. This\nfile was discovered via an Internet Archive Wayback Machine sweep of PMEL's\ndefunct /acoustics/sounds/ directory (files no longer served by NOAA).\n\nSOURCE (original)\nhttps://www.pmel.noaa.gov/acoustics/sounds/tremorx16.wav\n\nPROVENANCE (this copy)\nRecovered via the Internet Archive Wayback Machine from snapshot 20151022051227 of https://www.pmel.noaa.gov/acoustics/sounds/tremorx16.wav.\nBit-exact copy of the archived file; no processing applied.\n\nCREDIT\nNOAA PMEL Acoustics Program\n\nRIGHTS\nPublic domain (U.S. Government work, 17 U.S.C. sec. 105). Per the PMEL\nAcoustics Program (snapshot-era policy, verified 2026-09-27/29): information\npresented on the PMEL Acoustics Program webpage is considered public\ninformation and may be distributed freely. Please cite NOAA PMEL Acoustics\nProgram as the source and include the appropriate URL.\n\nDigital preservation recovery by the Hessel Digital Library (HDL).\n",
+ "subject": [
+  "PMEL",
+  "NOAA",
+  "acoustics",
+  "ocean acoustics",
+  "hydrophone",
+  "ambient ocean noise",
+  "harmonic tremor",
+  "Wayback recovery",
+  "digital preservation"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "tremorx16.flac",
+   "length": "77.75",
+   "size": "747078",
+   "source": "derivative",
+   "md5": "523bb9a702b329b9992906756e0bbeb1",
+   "sha1": "9d36d49e2428fd73eba96c5e00f479d0b8f1532d",
+   "format": "Flac"
+  },
+  {
+   "name": "tremorx16.mp3",
+   "length": "01:18",
+   "size": "296272",
+   "source": "derivative",
+   "md5": "f5c8dd7ebc1c2cd1e3a113af6a727920",
+   "sha1": "97125e74d7933052aa08fbdf3092a511afb0076a",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "tremorx16.wav",
+   "length": "77.75",
+   "size": "1244044",
+   "source": "original",
+   "md5": "cdb72edb1c81ecc58e0e4c3fe42ea5f2",
+   "sha1": "c6243e0d96afef137c5e8e584420aba565bf55b8",
+   "format": "WAVE"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "identifier": "noaa-pmel-acoustics-pio-eq-244-1159",
+ "creator": "NOAA PMEL Acoustics Program",
+ "date": null,
+ "title": "Hydrophone earthquake recording - Pioneer Array (t-phase)",
+ "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "description": "Hydrophone earthquake recording - Pioneer Array (t-phase).\n\nABOUT\nRecording from the NOAA Pacific Marine Environmental Laboratory (PMEL)\nAcoustics Program sound library. Linked from PMEL's own pages:\nPMEL Acoustics Program sound library\n\nSOURCE (original)\nhttps://www.pmel.noaa.gov/acoustics/pioneer/sounds/pio_eq_244_1159.wav\n\nPROVENANCE (this copy)\nMirrored from the live NOAA PMEL Acoustics Program website (https://www.pmel.noaa.gov/acoustics/pioneer/sounds/pio_eq_244_1159.wav, fetched 2026-09-29). Bit-exact copy; no processing applied. Note: No HTML story page survives for the PMEL Pioneer array sound directory (live and archived copies absent); title derived from filename (Pioneer array earthquake recording).\n\nCREDIT\nNOAA PMEL Acoustics Program\n\nRIGHTS\nPublic domain (U.S. Government work, 17 U.S.C. sec. 105). Per the PMEL\nAcoustics Program (policy verified 2026-09-27/29): information presented\non the PMEL Acoustics Program webpage is considered public information\nand may be distributed freely. Please cite NOAA PMEL Acoustics Program\nas the source and include the appropriate URL.\n\nMirrored to archive.org by the Hessel Digital Library (HDL) for\npreservation access.",
+ "subject": [
+  "PMEL",
+  "NOAA",
+  "acoustics",
+  "ocean acoustics",
+  "hydrophone",
+  "ambient ocean sound",
+  "digital preservation",
+  "earthquake",
+  "Pioneer Array",
+  "t-phase"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "pio_eq_244_1159.flac",
+   "length": "18.2",
+   "size": "224177",
+   "source": "derivative",
+   "md5": "47e121d8d327327e91136545e715249e",
+   "sha1": "7a5c2c65e549fa7dcb81218d48a3477fbe430fec",
+   "format": "Flac"
+  },
+  {
+   "name": "pio_eq_244_1159.mp3",
+   "length": "00:18",
+   "size": "64912",
+   "source": "derivative",
+   "md5": "902f6eef09593e5c6abb9c199718c249",
+   "sha1": "e23f36ace1428bd430ef97b4474b4e446a8c412d",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "pio_eq_244_1159.wav",
+   "length": "18.2",
+   "size": "291244",
+   "source": "original",
+   "md5": "ba951c43ebf56f1f3ff70ab306a0432f",
+   "sha1": "7045a72cbc15272b314d2738e1ca7ca535593d27",
+   "format": "WAVE"
+  }
+ ]
+}

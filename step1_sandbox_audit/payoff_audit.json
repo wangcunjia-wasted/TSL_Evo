@@ -1,0 +1,201 @@
+{
+  "params": {
+    "PROBS": [
+      0.25,
+      0.25,
+      0.5
+    ],
+    "REWARD": 10.0,
+    "OPEN_COST": 4.5,
+    "BMR": 1.0,
+    "TRIALS_PER_LIFE": 100,
+    "N_LIFETIMES": 2000
+  },
+  "control_empirical_cond_prob": {
+    "cue_0": [
+      0.2465,
+      0.2539,
+      0.4996
+    ],
+    "cue_1": [
+      0.2469,
+      0.2516,
+      0.5015
+    ],
+    "cue_2": [
+      0.2482,
+      0.2513,
+      0.5005
+    ]
+  },
+  "rows": [
+    {
+      "strategy": "Never-Open (Bayes-Optimal Cue-Blind)",
+      "clued": {
+        "analytical_ev": -1.0,
+        "mc_mean": -1.0,
+        "sim_95_interval": [
+          -1.0,
+          -1.0
+        ],
+        "positive_lifetimes_pct": 0.0
+      },
+      "control": {
+        "analytical_ev": -1.0,
+        "mc_mean": -1.0,
+        "sim_95_interval": [
+          -1.0,
+          -1.0
+        ],
+        "positive_lifetimes_pct": 0.0
+      }
+    },
+    {
+      "strategy": "Always-Both (Blind Sweep)",
+      "clued": {
+        "analytical_ev": -5.0,
+        "mc_mean": -5.005,
+        "sim_95_interval": [
+          -6.0,
+          -4.0
+        ],
+        "positive_lifetimes_pct": 0.0
+      },
+      "control": {
+        "analytical_ev": -5.0,
+        "mc_mean": -5.005,
+        "sim_95_interval": [
+          -6.0,
+          -4.0
+        ],
+        "positive_lifetimes_pct": 0.0
+      }
+    },
+    {
+      "strategy": "Blind-Early-Only",
+      "clued": {
+        "analytical_ev": -3.0,
+        "mc_mean": -3.0253,
+        "sim_95_interval": [
+          -3.9,
+          -2.2
+        ],
+        "positive_lifetimes_pct": 0.0
+      },
+      "control": {
+        "analytical_ev": -3.0,
+        "mc_mean": -3.0253,
+        "sim_95_interval": [
+          -3.9,
+          -2.2
+        ],
+        "positive_lifetimes_pct": 0.0
+      }
+    },
+    {
+      "strategy": "Blind-Late-Only",
+      "clued": {
+        "analytical_ev": -3.0,
+        "mc_mean": -2.9797,
+        "sim_95_interval": [
+          -3.8,
+          -2.1
+        ],
+        "positive_lifetimes_pct": 0.0
+      },
+      "control": {
+        "analytical_ev": -3.0,
+        "mc_mean": -2.9797,
+        "sim_95_interval": [
+          -3.8,
+          -2.1
+        ],
+        "positive_lifetimes_pct": 0.0
+      }
+    },
+    {
+      "strategy": "Time-And-Absence (GPT Counterexample)",
+      "clued": {
+        "analytical_ev": -1.875,
+        "mc_mean": -1.8661,
+        "sim_95_interval": [
+          -2.645,
+          -1.0398
+        ],
+        "positive_lifetimes_pct": 0.0
+      },
+      "control": {
+        "analytical_ev": -1.875,
+        "mc_mean": -1.8661,
+        "sim_95_interval": [
+          -2.645,
+          -1.0398
+        ],
+        "positive_lifetimes_pct": 0.0
+      }
+    },
+    {
+      "strategy": "Pure-Reflex (300ms Warmup Miss)",
+      "clued": {
+        "analytical_ev": -3.25,
+        "mc_mean": -3.2477,
+        "sim_95_interval": [
+          -3.7,
+          -2.8
+        ],
+        "positive_lifetimes_pct": 0.0
+      },
+      "control": {
+        "analytical_ev": -3.25,
+        "mc_mean": -3.2477,
+        "sim_95_interval": [
+          -3.7,
+          -2.8
+        ],
+        "positive_lifetimes_pct": 0.0
+      }
+    },
+    {
+      "strategy": "Cue-Memory (80% Accuracy)",
+      "clued": {
+        "analytical_ev": 0.525,
+        "mc_mean": 0.5279,
+        "sim_95_interval": [
+          -0.165,
+          1.2401
+        ],
+        "positive_lifetimes_pct": 92.95
+      },
+      "control": {
+        "analytical_ev": -2.1,
+        "mc_mean": -2.1033,
+        "sim_95_interval": [
+          -2.7701,
+          -1.42
+        ],
+        "positive_lifetimes_pct": 0.0
+      }
+    },
+    {
+      "strategy": "Cue-Memory (Perfect Identity)",
+      "clued": {
+        "analytical_ev": 1.75,
+        "mc_mean": 1.7472,
+        "sim_95_interval": [
+          1.2,
+          2.3
+        ],
+        "positive_lifetimes_pct": 100.0
+      },
+      "control": {
+        "analytical_ev": -2.0,
+        "mc_mean": -2.0047,
+        "sim_95_interval": [
+          -2.6102,
+          -1.37
+        ],
+        "positive_lifetimes_pct": 0.0
+      }
+    }
+  ]
+}

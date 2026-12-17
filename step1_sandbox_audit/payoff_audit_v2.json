@@ -1,0 +1,307 @@
+{
+  "params": {
+    "PROBS": [
+      0.25,
+      0.25,
+      0.5
+    ],
+    "REWARD": 10.0,
+    "OPEN_COST": 4.5,
+    "BMR": 1.0,
+    "INIT_ENERGY": 20.0,
+    "TRIALS_PER_LIFE": 100,
+    "N_LIFETIMES": 2000
+  },
+  "swap_cond": {
+    "cue_0": [
+      0.4946,
+      0.5054,
+      0.0
+    ],
+    "cue_1": [
+      0.4963,
+      0.5037,
+      0.0
+    ],
+    "cue_2": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "indep_cond": {
+    "cue_0": [
+      0.2465,
+      0.2539,
+      0.4996
+    ],
+    "cue_1": [
+      0.2469,
+      0.2516,
+      0.5015
+    ],
+    "cue_2": [
+      0.2482,
+      0.2513,
+      0.5005
+    ]
+  },
+  "rows": [
+    {
+      "strategy": "Never-Open (Cue-Blind Opt)",
+      "clued": {
+        "mean_net": -1.0,
+        "q95": [
+          -1.0,
+          -1.0
+        ],
+        "pos_end_pct": 0.0,
+        "survival_pct": 0.0
+      },
+      "swap": {
+        "mean_net": -1.0,
+        "q95": [
+          -1.0,
+          -1.0
+        ],
+        "pos_end_pct": 0.0,
+        "survival_pct": 0.0
+      },
+      "indep": {
+        "mean_net": -1.0,
+        "q95": [
+          -1.0,
+          -1.0
+        ],
+        "pos_end_pct": 0.0,
+        "survival_pct": 0.0
+      },
+      "temporal_value_1_minus_2": 0.0,
+      "food_id_value_2_minus_3": 0.0
+    },
+    {
+      "strategy": "Always-Both (Blind Sweep)",
+      "clued": {
+        "mean_net": -5.005,
+        "q95": [
+          -6.0,
+          -4.0
+        ],
+        "pos_end_pct": 0.0,
+        "survival_pct": 0.0
+      },
+      "swap": {
+        "mean_net": -5.005,
+        "q95": [
+          -6.0,
+          -4.0
+        ],
+        "pos_end_pct": 0.0,
+        "survival_pct": 0.0
+      },
+      "indep": {
+        "mean_net": -5.005,
+        "q95": [
+          -6.0,
+          -4.0
+        ],
+        "pos_end_pct": 0.0,
+        "survival_pct": 0.0
+      },
+      "temporal_value_1_minus_2": 0.0,
+      "food_id_value_2_minus_3": 0.0
+    },
+    {
+      "strategy": "Time-And-Absence (No Cue ID)",
+      "clued": {
+        "mean_net": -1.8661,
+        "q95": [
+          -2.645,
+          -1.0398
+        ],
+        "pos_end_pct": 0.0,
+        "survival_pct": 0.0
+      },
+      "swap": {
+        "mean_net": -1.8661,
+        "q95": [
+          -2.645,
+          -1.0398
+        ],
+        "pos_end_pct": 0.0,
+        "survival_pct": 0.0
+      },
+      "indep": {
+        "mean_net": -1.8661,
+        "q95": [
+          -2.645,
+          -1.0398
+        ],
+        "pos_end_pct": 0.0,
+        "survival_pct": 0.0
+      },
+      "temporal_value_1_minus_2": 0.0,
+      "food_id_value_2_minus_3": 0.0
+    },
+    {
+      "strategy": "Pure-Reflex (300ms Warmup Miss)",
+      "clued": {
+        "mean_net": -3.2477,
+        "q95": [
+          -3.7,
+          -2.8
+        ],
+        "pos_end_pct": 0.0,
+        "survival_pct": 0.0
+      },
+      "swap": {
+        "mean_net": -3.2477,
+        "q95": [
+          -3.7,
+          -2.8
+        ],
+        "pos_end_pct": 0.0,
+        "survival_pct": 0.0
+      },
+      "indep": {
+        "mean_net": -3.2477,
+        "q95": [
+          -3.7,
+          -2.8
+        ],
+        "pos_end_pct": 0.0,
+        "survival_pct": 0.0
+      },
+      "temporal_value_1_minus_2": 0.0,
+      "food_id_value_2_minus_3": 0.0
+    },
+    {
+      "strategy": "Specialist (Early-Only Cue)",
+      "clued": {
+        "mean_net": 0.3611,
+        "q95": [
+          -0.12,
+          0.815
+        ],
+        "pos_end_pct": 92.35,
+        "survival_pct": 90.35
+      },
+      "swap": {
+        "mean_net": -0.889,
+        "q95": [
+          -1.36,
+          -0.4049
+        ],
+        "pos_end_pct": 0.0,
+        "survival_pct": 0.0
+      },
+      "indep": {
+        "mean_net": -1.5066,
+        "q95": [
+          -1.9503,
+          -1.0549
+        ],
+        "pos_end_pct": 0.0,
+        "survival_pct": 0.0
+      },
+      "temporal_value_1_minus_2": 1.2501,
+      "food_id_value_2_minus_3": 0.6176
+    },
+    {
+      "strategy": "1-Bit Opportunist (Food->Early,Miss->Late)",
+      "clued": {
+        "mean_net": 0.6131,
+        "q95": [
+          0.175,
+          1.0451
+        ],
+        "pos_end_pct": 99.75,
+        "survival_pct": 97.15
+      },
+      "swap": {
+        "mean_net": 0.6131,
+        "q95": [
+          0.175,
+          1.0451
+        ],
+        "pos_end_pct": 99.75,
+        "survival_pct": 97.15
+      },
+      "indep": {
+        "mean_net": -2.4477,
+        "q95": [
+          -3.34,
+          -1.54
+        ],
+        "pos_end_pct": 0.0,
+        "survival_pct": 0.0
+      },
+      "temporal_value_1_minus_2": 0.0,
+      "food_id_value_2_minus_3": 3.0608
+    },
+    {
+      "strategy": "Full Cue-Memory (80% Acc)",
+      "clued": {
+        "mean_net": 0.5328,
+        "q95": [
+          -0.175,
+          1.255
+        ],
+        "pos_end_pct": 93.05,
+        "survival_pct": 74.95
+      },
+      "swap": {
+        "mean_net": -1.227,
+        "q95": [
+          -1.905,
+          -0.495
+        ],
+        "pos_end_pct": 0.05,
+        "survival_pct": 0.05
+      },
+      "indep": {
+        "mean_net": -2.1041,
+        "q95": [
+          -2.755,
+          -1.43
+        ],
+        "pos_end_pct": 0.0,
+        "survival_pct": 0.0
+      },
+      "temporal_value_1_minus_2": 1.7598,
+      "food_id_value_2_minus_3": 0.8771
+    },
+    {
+      "strategy": "Full Cue-Memory (Perfect)",
+      "clued": {
+        "mean_net": 1.7472,
+        "q95": [
+          1.2,
+          2.3
+        ],
+        "pos_end_pct": 100.0,
+        "survival_pct": 100.0
+      },
+      "swap": {
+        "mean_net": -0.7545,
+        "q95": [
+          -1.45,
+          -0.0549
+        ],
+        "pos_end_pct": 1.45,
+        "survival_pct": 1.1
+      },
+      "indep": {
+        "mean_net": -2.0047,
+        "q95": [
+          -2.6102,
+          -1.37
+        ],
+        "pos_end_pct": 0.0,
+        "survival_pct": 0.0
+      },
+      "temporal_value_1_minus_2": 2.5017,
+      "food_id_value_2_minus_3": 1.2502
+    }
+  ]
+}

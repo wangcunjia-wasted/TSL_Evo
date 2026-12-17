@@ -1,0 +1,49 @@
+{
+ "identifier": "noaa-pmel-acoustics-challengerdeep-25june2020-011003-shipglorius-modem-x10-2",
+ "creator": "NOAA PMEL Acoustics Program",
+ "date": null,
+ "title": "Challenger Deep hydrophone: ship modem signal, 25 June 2020 (10x slowed)",
+ "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "description": "Challenger Deep hydrophone: ship modem signal, 25 June 2020 (10x slowed).\n\nABOUT\nRecording from the NOAA Pacific Marine Environmental Laboratory (PMEL)\nAcoustics Program sound library. Linked from PMEL's own pages:\nhttps://www.pmel.noaa.gov/acoustics/multimedia.html\n\nSOURCE (original)\nhttps://www.pmel.noaa.gov/acoustics/multimedia/ChallengerDeep_25June2020-011003_ShipGlorius_modem_x10%20(2).wav\n\nPROVENANCE (this copy)\nMirrored from the live NOAA PMEL Acoustics Program website (https://www.pmel.noaa.gov/acoustics/multimedia/ChallengerDeep_25June2020-011003_ShipGlorius_modem_x10%20(2).wav, fetched 2026-09-29). Bit-exact copy; no processing applied. Note: Linked from PMEL Acoustics Multimedia hub; capture date/playback-speed from filename.\n\nCREDIT\nNOAA PMEL Acoustics Program\n\nRIGHTS\nPublic domain (U.S. Government work, 17 U.S.C. sec. 105). Per the PMEL\nAcoustics Program (policy verified 2026-09-27/29): information presented\non the PMEL Acoustics Program webpage is considered public information\nand may be distributed freely. Please cite NOAA PMEL Acoustics Program\nas the source and include the appropriate URL.\n\nMirrored to archive.org by the Hessel Digital Library (HDL) for\npreservation access.",
+ "subject": [
+  "PMEL",
+  "NOAA",
+  "acoustics",
+  "ocean acoustics",
+  "hydrophone",
+  "ambient ocean sound",
+  "digital preservation",
+  "shipping noise",
+  "anthropogenic sound"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "ChallengerDeep_25June2020-011003_ShipGlorius_modem_x10 (2).flac",
+   "length": "6",
+   "size": "451675",
+   "source": "derivative",
+   "md5": "500f425a8c77649fdc2a7111b1aca513",
+   "sha1": "8525fd7cd387322996a91b69e656782e1e0a092a",
+   "format": "Flac"
+  },
+  {
+   "name": "ChallengerDeep_25June2020-011003_ShipGlorius_modem_x10 (2).mp3",
+   "length": "00:06",
+   "size": "47821",
+   "source": "derivative",
+   "md5": "69cc2317169507b583eef336ce32fa43",
+   "sha1": "9ed45d2b87017be58136385a581a052ceb7234b3",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "ChallengerDeep_25June2020-011003_ShipGlorius_modem_x10 (2).wav",
+   "length": "6",
+   "size": "3840046",
+   "source": "original",
+   "md5": "ded80c6eab2003afb94a8c037c8bb80a",
+   "sha1": "296bd0de909f52104036840a002f3ab3914fe754",
+   "format": "WAVE"
+  }
+ ]
+}

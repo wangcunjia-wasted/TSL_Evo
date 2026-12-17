@@ -1,0 +1,56 @@
+{
+ "identifier": "CardiffThunderstorm",
+ "creator": "12 Gates to the City",
+ "date": "2016-09-13",
+ "title": "Cardiff thunderstorm",
+ "licenseurl": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+ "description": "Audio recording of a thunderstorm over central Cardiff, 13 September 2016.<br />",
+ "subject": [
+  "Thunderstorm",
+  "rain",
+  "Cardiff",
+  "Wales",
+  "field recording",
+  "12 Gates to the City",
+  "hebdomadal sound project"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "Cardiff thunderstorm.flac",
+   "length": "750.53",
+   "size": "122077447",
+   "source": "derivative",
+   "md5": "d68cd13dbe6e0d285a1838e5315b7cbe",
+   "sha1": "1c78f9979b9f9f72ee9aa8edddec49d652d6c3f3",
+   "format": "Flac"
+  },
+  {
+   "name": "Cardiff thunderstorm.mp3",
+   "length": "12:30",
+   "size": "17980928",
+   "source": "derivative",
+   "md5": "e739744eede6939f78bae162588e3c48",
+   "sha1": "f5236aba1c7e0ec19222418925620bd83108bc8e",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "Cardiff thunderstorm.ogg",
+   "length": "750.53",
+   "size": "9177875",
+   "source": "derivative",
+   "md5": "640db20ae35de5e0da0dd29e90f07b2c",
+   "sha1": "699261cd14bc292653551970cc0ba554a10bf5c7",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "Cardiff thunderstorm.wav",
+   "length": "750.53",
+   "size": "198589918",
+   "source": "original",
+   "md5": "bca946105c2c7b7dc90c15f4550fc664",
+   "sha1": "ffd33921a91a6411323d04870a86dad4a38f4925",
+   "format": "WAVE"
+  }
+ ]
+}

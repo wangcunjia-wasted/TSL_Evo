@@ -1,0 +1,71 @@
+{
+  "deploy_version": "s84_formal_deploy_theta0_v1",
+  "frozen_before_blind_utc": "2026-12-15T17:27:57Z",
+  "selected_on": "evo_val (3 music + 3 env disjoint 4-tuples, ZERO blind peeking)",
+  "selected_seed": 8206,
+  "selected_cid": 233,
+  "evo_train_obj": 0.27515266851069037,
+  "evo_val_obj": 0.24515623079936166,
+  "feature_names": [
+    "intercept",
+    "is_live_saved",
+    "base_is_prior",
+    "rel_gain_10",
+    "rel_gain_3",
+    "win_frac_10",
+    "rel_pred_div",
+    "n_evid_norm"
+  ],
+  "r": 7.0095290459275565,
+  "u": [
+    -0.08579787301159017,
+    0.5291550299497504,
+    0.6941145915079828,
+    0.3239760283092917,
+    0.19110134968281545,
+    0.29500716109283737,
+    -0.0005463610156788811,
+    0.04825864425365296
+  ],
+  "theta_0": [
+    -0.6014026829535453,
+    3.7091275522314415,
+    4.865416390377346,
+    2.270919380618228,
+    1.3395304613176537,
+    2.0678612644368735,
+    -0.0038297334089635983,
+    0.3382703686130654
+  ],
+  "rls_config": {
+    "features": [
+      "intercept",
+      "is_live_saved",
+      "base_is_prior",
+      "rel_gain_10",
+      "rel_gain_3",
+      "win_frac_10",
+      "rel_pred_div",
+      "n_evid_norm"
+    ],
+    "l2_reg": 10.0,
+    "scale_floor": 0.001,
+    "scale_win": 10,
+    "feat_clip": 5.0,
+    "target_clip": 5.0,
+    "min_evid": 5,
+    "forgetting_factor": 1.0,
+    "hysteresis": false
+  },
+  "code_sha256_prefix": {
+    "world_v1.py": "45166d881cfc7ac1",
+    "features_v1.py": "22cd3c225b5969f5",
+    "wiring_v1.py": "f431379d01d25dc8",
+    "tsl_stream.py": "34f15f7bac41ebaf",
+    "manifest.py": "b049e162e39df1bb",
+    "audit_s77_online_rls.py": "7685c3f8ce98c426",
+    "audit_s82_evo_dryrun.py": "c81c46bfffa0d94a",
+    "audit_s84_formal_evo.py": "f4c35af270b1285a",
+    "verify_s84_deploy_clean_e2e.py": "2e325f4a39776783"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "all_passed": true,
+  "tests": {
+    "mechanical_qc_boundaries": {
+      "pass": true
+    },
+    "zero_candidate_stream": {
+      "pass": true,
+      "n_life": 281,
+      "n_ready_frames": 0
+    },
+    "primary_independent_birth_and_quartiles": {
+      "pass": true,
+      "n_life": 6006,
+      "quartile_counts": [
+        1486,
+        1500,
+        1500,
+        1520
+      ],
+      "mse_diff_vs_direct": 0.0,
+      "prefix_mutation_diff": 0.0,
+      "U_mean": 0.023141,
+      "G_mean": 0.022667,
+      "regret_recon_err": 4.440892098500626e-16
+    },
+    "max_length_600s_non_integer_tail": {
+      "pass": true,
+      "n_samples": 9600317,
+      "n_life": 14981,
+      "max_mse_diff_vs_direct": 0.0,
+      "n_snaps_end": 0
+    }
+  },
+  "elapsed_sec": 12.07,
+  "peak_rss_mb": 1238.27
+}

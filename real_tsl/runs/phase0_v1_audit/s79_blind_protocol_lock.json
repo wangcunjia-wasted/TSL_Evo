@@ -1,0 +1,340 @@
+{
+  "protocol_version": "s79_3_online_rls_blind_replication_v1",
+  "locked_utc": "2026-12-15T15:53:17Z",
+  "blind_manifest_sha256": "eb918f549983d75a1c0212c4f9b64e5cfa328d916c5c09a8940eb82e7250f85a",
+  "code_sha256_prefix": {
+    "world_v1.py": "45166d881cfc7ac1",
+    "features_v1.py": "22cd3c225b5969f5",
+    "wiring_v1.py": "f431379d01d25dc8",
+    "tsl_stream.py": "34f15f7bac41ebaf",
+    "manifest.py": "b049e162e39df1bb",
+    "audit_saved_and_selector.py": "fe9f43f8cb9e9492",
+    "audit_s77_online_rls.py": "7685c3f8ce98c426",
+    "audit_s79_online_rls_blind.py": "092b9f161795e2dd"
+  },
+  "rls_hyperparams_frozen_identical_to_s78": {
+    "features": [
+      "intercept",
+      "is_live_saved",
+      "base_is_prior",
+      "rel_gain_10",
+      "rel_gain_3",
+      "win_frac_10",
+      "rel_pred_div",
+      "n_evid_norm"
+    ],
+    "l2_reg": 10.0,
+    "scale_floor": 0.001,
+    "scale_win": 10,
+    "feat_clip": 5.0,
+    "target_clip": 5.0,
+    "min_evid": 5,
+    "fork_sec": 30.0,
+    "fork_frame": 750,
+    "forgetting_factor": 1.0,
+    "hysteresis": false
+  },
+  "old_dev_mech_verify_passed": true,
+  "primary_rule_s79_3": "post_fork (t>=30s) Continue - Frozen30s equal-weighted 4 streams/combo, equal-weighted across N=5 disjoint combos; replicated iff mean>0, lmo>0, wins > N/2 (>=3/5).",
+  "music_disjoint_combos": [
+    {
+      "combo_id": "s79_music_C1",
+      "A": "s79_music:01",
+      "C": "s79_music:02",
+      "P": "s79_music:03",
+      "B": "s79_music:04",
+      "A_idx": 0,
+      "C_idx": 1,
+      "P_idx": 2,
+      "B_idx": 3,
+      "offsets_sec": {
+        "P": [
+          0.0,
+          2.0
+        ],
+        "X1": [
+          5.0,
+          25.0
+        ],
+        "X2": [
+          40.0,
+          60.0
+        ],
+        "B_15s": [
+          10.0,
+          25.0
+        ]
+      }
+    },
+    {
+      "combo_id": "s79_music_C2",
+      "A": "s79_music:05",
+      "C": "s79_music:06",
+      "P": "s79_music:07",
+      "B": "s79_music:08",
+      "A_idx": 4,
+      "C_idx": 5,
+      "P_idx": 6,
+      "B_idx": 7,
+      "offsets_sec": {
+        "P": [
+          0.0,
+          2.0
+        ],
+        "X1": [
+          5.0,
+          25.0
+        ],
+        "X2": [
+          40.0,
+          60.0
+        ],
+        "B_15s": [
+          10.0,
+          25.0
+        ]
+      }
+    },
+    {
+      "combo_id": "s79_music_C3",
+      "A": "s79_music:09",
+      "C": "s79_music:10",
+      "P": "s79_music:11",
+      "B": "s79_music:12",
+      "A_idx": 8,
+      "C_idx": 9,
+      "P_idx": 10,
+      "B_idx": 11,
+      "offsets_sec": {
+        "P": [
+          0.0,
+          2.0
+        ],
+        "X1": [
+          5.0,
+          25.0
+        ],
+        "X2": [
+          40.0,
+          60.0
+        ],
+        "B_15s": [
+          10.0,
+          25.0
+        ]
+      }
+    },
+    {
+      "combo_id": "s79_music_C4",
+      "A": "s79_music:13",
+      "C": "s79_music:14",
+      "P": "s79_music:15",
+      "B": "s79_music:16",
+      "A_idx": 12,
+      "C_idx": 13,
+      "P_idx": 14,
+      "B_idx": 15,
+      "offsets_sec": {
+        "P": [
+          0.0,
+          2.0
+        ],
+        "X1": [
+          5.0,
+          25.0
+        ],
+        "X2": [
+          40.0,
+          60.0
+        ],
+        "B_15s": [
+          10.0,
+          25.0
+        ]
+      }
+    },
+    {
+      "combo_id": "s79_music_C5",
+      "A": "s79_music:17",
+      "C": "s79_music:18",
+      "P": "s79_music:19",
+      "B": "s79_music:20",
+      "A_idx": 16,
+      "C_idx": 17,
+      "P_idx": 18,
+      "B_idx": 19,
+      "offsets_sec": {
+        "P": [
+          0.0,
+          2.0
+        ],
+        "X1": [
+          5.0,
+          25.0
+        ],
+        "X2": [
+          40.0,
+          60.0
+        ],
+        "B_15s": [
+          10.0,
+          25.0
+        ]
+      }
+    }
+  ],
+  "env_disjoint_combos": [
+    {
+      "combo_id": "s79_env_C1",
+      "A": "s79_env:01",
+      "C": "s79_env:02",
+      "P": "s79_env:03",
+      "B": "s79_env:04",
+      "A_idx": 0,
+      "C_idx": 1,
+      "P_idx": 2,
+      "B_idx": 3,
+      "offsets_sec": {
+        "P": [
+          0.0,
+          2.0
+        ],
+        "X1": [
+          5.0,
+          25.0
+        ],
+        "X2": [
+          40.0,
+          60.0
+        ],
+        "B_15s": [
+          10.0,
+          25.0
+        ]
+      }
+    },
+    {
+      "combo_id": "s79_env_C2",
+      "A": "s79_env:05",
+      "C": "s79_env:06",
+      "P": "s79_env:07",
+      "B": "s79_env:08",
+      "A_idx": 4,
+      "C_idx": 5,
+      "P_idx": 6,
+      "B_idx": 7,
+      "offsets_sec": {
+        "P": [
+          0.0,
+          2.0
+        ],
+        "X1": [
+          5.0,
+          25.0
+        ],
+        "X2": [
+          40.0,
+          60.0
+        ],
+        "B_15s": [
+          10.0,
+          25.0
+        ]
+      }
+    },
+    {
+      "combo_id": "s79_env_C3",
+      "A": "s79_env:09",
+      "C": "s79_env:10",
+      "P": "s79_env:11",
+      "B": "s79_env:12",
+      "A_idx": 8,
+      "C_idx": 9,
+      "P_idx": 10,
+      "B_idx": 11,
+      "offsets_sec": {
+        "P": [
+          0.0,
+          2.0
+        ],
+        "X1": [
+          5.0,
+          25.0
+        ],
+        "X2": [
+          40.0,
+          60.0
+        ],
+        "B_15s": [
+          10.0,
+          25.0
+        ]
+      }
+    },
+    {
+      "combo_id": "s79_env_C4",
+      "A": "s79_env:13",
+      "C": "s79_env:14",
+      "P": "s79_env:15",
+      "B": "s79_env:16",
+      "A_idx": 12,
+      "C_idx": 13,
+      "P_idx": 14,
+      "B_idx": 15,
+      "offsets_sec": {
+        "P": [
+          0.0,
+          2.0
+        ],
+        "X1": [
+          5.0,
+          25.0
+        ],
+        "X2": [
+          40.0,
+          60.0
+        ],
+        "B_15s": [
+          10.0,
+          25.0
+        ]
+      }
+    },
+    {
+      "combo_id": "s79_env_C5",
+      "A": "s79_env:17",
+      "C": "s79_env:18",
+      "P": "s79_env:19",
+      "B": "s79_env:20",
+      "A_idx": 16,
+      "C_idx": 17,
+      "P_idx": 18,
+      "B_idx": 19,
+      "offsets_sec": {
+        "P": [
+          0.0,
+          2.0
+        ],
+        "X1": [
+          5.0,
+          25.0
+        ],
+        "X2": [
+          40.0,
+          60.0
+        ],
+        "B_15s": [
+          10.0,
+          25.0
+        ]
+      }
+    }
+  ],
+  "sealed_and_retired": [
+    "cc0_music_8_test_tracks",
+    "B1_evolution",
+    "generational_evolution",
+    "s72_retired",
+    "s75_s76_retired"
+  ]
+}

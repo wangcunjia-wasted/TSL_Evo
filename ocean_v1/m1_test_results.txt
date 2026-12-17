@@ -1,0 +1,10 @@
+test_delay (test_m1.Audit) ... ok
+test_empty_world (test_m1.Audit) ... ok
+test_inertia_and_clock (test_m1.Audit) ... ok
+test_reference (test_m1.Audit) ... ok
+test_restart (test_m1.Audit) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 13.367s
+
+OK

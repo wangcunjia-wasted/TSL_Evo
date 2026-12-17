@@ -1,0 +1,351 @@
+{
+  "protocol_version": "s71_3_independent_crossover_replication_v1",
+  "locked_utc": "2026-12-15T11:23:06Z",
+  "manifest_sha256": "fbf01cdf198f2953966f38ee3e94c54e4a6962f73a124db981cffe850a214f80",
+  "code_sha256_prefix": {
+    "world_v1.py": "45166d881cfc7ac1",
+    "features_v1.py": "22cd3c225b5969f5",
+    "wiring_v1.py": "f431379d01d25dc8",
+    "tsl_stream.py": "34f15f7bac41ebaf",
+    "manifest.py": "b049e162e39df1bb",
+    "audit_return_retriever.py": "b5b0af1a663012fd",
+    "audit_return_replication.py": "82fe27277d72e817"
+  },
+  "frozen_configs": {
+    "W10_M5_R85": {
+      "name": "W10_M5_R85",
+      "evid_win": 10,
+      "min_evid": 5,
+      "ratio_in": 0.85,
+      "ratio_stay": 0.95,
+      "min_win_frac": 0.6
+    },
+    "W6_M3_R85": {
+      "name": "W6_M3_R85",
+      "evid_win": 6,
+      "min_evid": 3,
+      "ratio_in": 0.85,
+      "ratio_stay": 0.95,
+      "min_win_frac": 0.66
+    }
+  },
+  "primary_spec": {
+    "config": "W10_M5_R85",
+    "b_dur_sec": 15.0,
+    "window": "primary_0_2s",
+    "auxiliary": [
+      "W6_M3_R85",
+      "B5s_exact_tail_of_B15s"
+    ]
+  },
+  "acceptance_criteria": {
+    "layer1": "Combo-level mean G_seen > 0, DiD = G_seen - G_unseen > 0, matched-source mask_drop > 0 (all combos incl. 0-cand); report win/tie/loss, leave-max-combo-out mean, unseen & steady-state costs, per-frame candidate compute.",
+    "layer2": "Compare all_snaps vs latest_only + count multi-source non-latest opportunities (pre-target pool >=2 distinct primary sources and matched source is NOT latest). If opportunities < 3, leave Layer 2 unjudged."
+  },
+  "music_combos": [
+    {
+      "combo_id": "music_rep_C1",
+      "A": "music_rep:01",
+      "C": "music_rep:02",
+      "P": "music_rep:03",
+      "B": "music_rep:04",
+      "A_idx": 0,
+      "C_idx": 1,
+      "P_idx": 2,
+      "B_idx": 3,
+      "offsets_sec": {
+        "P": [
+          0.0,
+          2.0
+        ],
+        "X1": [
+          5.0,
+          25.0
+        ],
+        "X2": [
+          40.0,
+          60.0
+        ],
+        "B_15s": [
+          10.0,
+          25.0
+        ],
+        "B_5s": [
+          20.0,
+          25.0
+        ]
+      }
+    },
+    {
+      "combo_id": "music_rep_C2",
+      "A": "music_rep:03",
+      "C": "music_rep:04",
+      "P": "music_rep:05",
+      "B": "music_rep:06",
+      "A_idx": 2,
+      "C_idx": 3,
+      "P_idx": 4,
+      "B_idx": 5,
+      "offsets_sec": {
+        "P": [
+          0.0,
+          2.0
+        ],
+        "X1": [
+          5.0,
+          25.0
+        ],
+        "X2": [
+          40.0,
+          60.0
+        ],
+        "B_15s": [
+          10.0,
+          25.0
+        ],
+        "B_5s": [
+          20.0,
+          25.0
+        ]
+      }
+    },
+    {
+      "combo_id": "music_rep_C3",
+      "A": "music_rep:05",
+      "C": "music_rep:06",
+      "P": "music_rep:07",
+      "B": "music_rep:08",
+      "A_idx": 4,
+      "C_idx": 5,
+      "P_idx": 6,
+      "B_idx": 7,
+      "offsets_sec": {
+        "P": [
+          0.0,
+          2.0
+        ],
+        "X1": [
+          5.0,
+          25.0
+        ],
+        "X2": [
+          40.0,
+          60.0
+        ],
+        "B_15s": [
+          10.0,
+          25.0
+        ],
+        "B_5s": [
+          20.0,
+          25.0
+        ]
+      }
+    },
+    {
+      "combo_id": "music_rep_C4",
+      "A": "music_rep:07",
+      "C": "music_rep:08",
+      "P": "music_rep:09",
+      "B": "music_rep:10",
+      "A_idx": 6,
+      "C_idx": 7,
+      "P_idx": 8,
+      "B_idx": 9,
+      "offsets_sec": {
+        "P": [
+          0.0,
+          2.0
+        ],
+        "X1": [
+          5.0,
+          25.0
+        ],
+        "X2": [
+          40.0,
+          60.0
+        ],
+        "B_15s": [
+          10.0,
+          25.0
+        ],
+        "B_5s": [
+          20.0,
+          25.0
+        ]
+      }
+    },
+    {
+      "combo_id": "music_rep_C5",
+      "A": "music_rep:09",
+      "C": "music_rep:10",
+      "P": "music_rep:11",
+      "B": "music_rep:12",
+      "A_idx": 8,
+      "C_idx": 9,
+      "P_idx": 10,
+      "B_idx": 11,
+      "offsets_sec": {
+        "P": [
+          0.0,
+          2.0
+        ],
+        "X1": [
+          5.0,
+          25.0
+        ],
+        "X2": [
+          40.0,
+          60.0
+        ],
+        "B_15s": [
+          10.0,
+          25.0
+        ],
+        "B_5s": [
+          20.0,
+          25.0
+        ]
+      }
+    },
+    {
+      "combo_id": "music_rep_C6",
+      "A": "music_rep:11",
+      "C": "music_rep:12",
+      "P": "music_rep:01",
+      "B": "music_rep:02",
+      "A_idx": 10,
+      "C_idx": 11,
+      "P_idx": 0,
+      "B_idx": 1,
+      "offsets_sec": {
+        "P": [
+          0.0,
+          2.0
+        ],
+        "X1": [
+          5.0,
+          25.0
+        ],
+        "X2": [
+          40.0,
+          60.0
+        ],
+        "B_15s": [
+          10.0,
+          25.0
+        ],
+        "B_5s": [
+          20.0,
+          25.0
+        ]
+      }
+    }
+  ],
+  "demand_combos": [
+    {
+      "combo_id": "demand_rep_C1",
+      "A": "demand_rep:DKITCHEN",
+      "C": "demand_rep:DLIVING",
+      "P": "demand_rep:DWASHING",
+      "B": "demand_rep:OHALLWAY",
+      "A_idx": 0,
+      "C_idx": 1,
+      "P_idx": 2,
+      "B_idx": 3,
+      "offsets_sec": {
+        "P": [
+          0.0,
+          2.0
+        ],
+        "X1": [
+          10.0,
+          30.0
+        ],
+        "X2": [
+          150.0,
+          170.0
+        ],
+        "B_15s": [
+          10.0,
+          25.0
+        ],
+        "B_5s": [
+          20.0,
+          25.0
+        ]
+      }
+    },
+    {
+      "combo_id": "demand_rep_C2",
+      "A": "demand_rep:DWASHING",
+      "C": "demand_rep:OHALLWAY",
+      "P": "demand_rep:OMEETING",
+      "B": "demand_rep:OOFFICE",
+      "A_idx": 2,
+      "C_idx": 3,
+      "P_idx": 4,
+      "B_idx": 5,
+      "offsets_sec": {
+        "P": [
+          0.0,
+          2.0
+        ],
+        "X1": [
+          10.0,
+          30.0
+        ],
+        "X2": [
+          150.0,
+          170.0
+        ],
+        "B_15s": [
+          10.0,
+          25.0
+        ],
+        "B_5s": [
+          20.0,
+          25.0
+        ]
+      }
+    },
+    {
+      "combo_id": "demand_rep_C3",
+      "A": "demand_rep:OMEETING",
+      "C": "demand_rep:OOFFICE",
+      "P": "demand_rep:PRESTO",
+      "B": "demand_rep:DKITCHEN",
+      "A_idx": 4,
+      "C_idx": 5,
+      "P_idx": 6,
+      "B_idx": 0,
+      "offsets_sec": {
+        "P": [
+          0.0,
+          2.0
+        ],
+        "X1": [
+          10.0,
+          30.0
+        ],
+        "X2": [
+          150.0,
+          170.0
+        ],
+        "B_15s": [
+          10.0,
+          25.0
+        ],
+        "B_5s": [
+          20.0,
+          25.0
+        ]
+      }
+    }
+  ],
+  "sealed_and_paused": [
+    "cc0_music_8_test_tracks",
+    "B1_evolution",
+    "generational_evolution"
+  ]
+}

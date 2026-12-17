@@ -1,0 +1,37 @@
+{
+ "identifier": "PocigTowarowyPoznaStaroka19.09.2018",
+ "creator": "Agata Stanisz",
+ "date": "2018-09-19",
+ "title": "Pociąg Towarowy Poznań Starołęka 19.09.2018",
+ "licenseurl": "http://creativecommons.org/licenses/by-sa/4.0/",
+ "description": "Peron na stacji Poznań Starołęka. Około godziny 13.30. Powolnie przejeżdżający pociąg towarowy. <br />",
+ "subject": [
+  "pociąg",
+  "train",
+  "Poznań",
+  "station",
+  "railway",
+  "field recording"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "pociąg towarowy_Poznań Starołęka_19.09.2018.mp3",
+   "length": "153.28",
+   "size": "2458971",
+   "source": "original",
+   "md5": "684eaec8a6d8a15d2c8bf6743f3542b6",
+   "sha1": "acdbea3425187d37ac3af63989fde3200a60812f",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "pociąg towarowy_Poznań Starołęka_19.09.2018.ogg",
+   "length": "153.63",
+   "size": "1548896",
+   "source": "derivative",
+   "md5": "05daea76481702c4224653f62ee0031e",
+   "sha1": "6fffeaf4f77f9187c571b183e6d7b5cae2f3f794",
+   "format": "Ogg Vorbis"
+  }
+ ]
+}

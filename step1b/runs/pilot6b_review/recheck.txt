@@ -1,0 +1,61 @@
+max static 0 0.6755906939506531
+gates 0 [0.6419 0.9262 0.3194 0.2979 0.2776 0.8964 0.643  0.3004] best 1 0.5221 naive 0.07978026 true P10/50/90 [0.06524401 0.07513545 0.08119356] max med channel 0.07513544981822481 n 203
+endpoint 0 40 36 0.0 0
+endpoint 0 40 80 0.0 0
+endpoint 0 80 36 0.0 0
+endpoint 0 80 80 0.0 0
+endpoint 0 240 36 0.0 0
+endpoint 0 240 80 0.0 0
+max static 1 0.6768592000007629
+gates 1 [0.4405 0.8817 0.6691 0.5349 0.6952 0.5576 0.614  0.5131] best 1 0.3176 naive 0.015662244 true P10/50/90 [0.01569494 0.02248153 0.03131206] max med channel 0.022481532981927593 n 204
+endpoint 1 40 36 0.0 0
+endpoint 1 40 80 0.0 0
+endpoint 1 80 36 0.0 0
+endpoint 1 80 80 0.0 0
+endpoint 1 240 36 0.0 0
+endpoint 1 240 80 0.0 0
+max static 2 0.6799560189247131
+gates 2 [0.3224 0.6121 0.6402 0.8456 0.7934 0.7527 0.721  0.3624] best 3 0.2385 naive 0.003950641 true P10/50/90 [0.00294483 0.00330968 0.00375054] max med channel 0.0033096819509687934 n 208
+endpoint 2 40 36 0.0 0
+endpoint 2 40 80 0.0 0
+endpoint 2 80 36 0.0 0
+endpoint 2 80 80 0.0 0
+endpoint 2 240 36 0.0 0
+endpoint 2 240 80 0.0 0
+result
+40 [-0.218    0.31138  0.50909  0.697    0.86742] [[ 89. 170. 179. 182. 184.]
+ [  4.   0.   0.   0.   0.]] min [-0.3931  0.0497  0.2072  0.351   0.4722]
+80 [-0.17531  0.39469  0.61469  0.82917  1.03458] [[116. 173. 184. 186. 187.]
+ [  2.   0.   0.   0.   0.]] min [-0.4133  0.088   0.2767  0.4567  0.6255]
+240 [0.0044  0.60836 0.84815 1.08638 1.32054] [[156. 190. 192. 192. 192.]
+ [  3.   0.   0.   0.   0.]] min [-0.0888  0.4565  0.6715  0.8852  1.0952]
+ref maxerr 5.811453e-07
+minimum paired margins E-L, no tone-L, empty-L [np.float64(0.045893618038722446), np.float64(0.015671461820602417), np.float64(0.016828373074531555)]
+0 intact N 203 means E/L/none/empty [-0.057034 -0.117977 -0.096332 -0.093702] E>L L<none 203 203 L<empty 203 requests 11 0 0 0
+minimum paired margins E-L, no tone-L, empty-L [np.float64(0.017380312085151672), np.float64(0.001585338796888075), np.float64(-0.00048567354679107666)]
+0 only_GRU N 203 means E/L/none/empty [-0.074902 -0.099464 -0.096332 -0.096774] E>L L<none 203 203 L<empty 199 requests 2 0 0 0
+minimum paired margins E-L, no tone-L, empty-L [np.float64(0.027338445186614997), np.float64(0.013518091291189194), np.float64(0.015945062041282654)]
+0 only_ear N 203 means E/L/none/empty [-0.077848 -0.11464  -0.096332 -0.093225] E>L L<none 203 203 L<empty 203 requests 1 0 0 0
+no cue state baseline residual 1.1920929e-07
+minimum paired margins E-L, no tone-L, empty-L [np.float64(0.0), np.float64(0.0), np.float64(0.0)]
+0 none N 203 means E/L/none/empty [-0.096332 -0.096332 -0.096332 -0.096332] E>L L<none 0 1 L<empty 1 requests 0 0 0 0
+ref maxerr 9.536743e-07
+minimum paired margins E-L, no tone-L, empty-L [np.float64(0.10230357306344162), np.float64(0.049841472080775606), np.float64(0.0779145104544503)]
+1 intact N 204 means E/L/none/empty [-0.360864 -0.532059 -0.433616 -0.388663] E>L L<none 204 204 L<empty 204 requests 0 0 0 0
+minimum paired margins E-L, no tone-L, empty-L [np.float64(0.017559085573468858), np.float64(0.014337471553257541), np.float64(0.021575280598231716)]
+1 only_GRU N 204 means E/L/none/empty [-0.398485 -0.480614 -0.433616 -0.413409] E>L L<none 204 204 L<empty 204 requests 0 0 0 0
+minimum paired margins E-L, no tone-L, empty-L [np.float64(0.05086503710065571), np.float64(0.02330126081194195), np.float64(0.03168215070452007)]
+1 only_ear N 204 means E/L/none/empty [-0.383321 -0.488747 -0.433616 -0.410274] E>L L<none 204 204 L<empty 204 requests 0 0 0 0
+no cue state baseline residual 0.0
+minimum paired margins E-L, no tone-L, empty-L [np.float64(0.0), np.float64(0.0), np.float64(0.0)]
+1 none N 204 means E/L/none/empty [-0.433616 -0.433616 -0.433616 -0.433616] E>L L<none 0 0 L<empty 0 requests 0 0 0 0
+ref maxerr 6.7055225e-07
+minimum paired margins E-L, no tone-L, empty-L [np.float64(0.027479512350899835), np.float64(0.009926191398075643), np.float64(0.018012404441833496)]
+2 intact N 208 means E/L/none/empty [-0.125053 -0.163085 -0.149564 -0.139206] E>L L<none 208 208 L<empty 208 requests 1 0 0 0
+minimum paired margins E-L, no tone-L, empty-L [np.float64(0.008372204644339437), np.float64(0.0021850722176688098), np.float64(0.004146277904510498)]
+2 only_GRU N 208 means E/L/none/empty [-0.139569 -0.152932 -0.149564 -0.146633] E>L L<none 208 208 L<empty 208 requests 0 0 0 0
+minimum paired margins E-L, no tone-L, empty-L [np.float64(0.017778821289539337), np.float64(0.007016922746385851), np.float64(0.012661712510245185)]
+2 only_ear N 208 means E/L/none/empty [-0.135888 -0.159764 -0.149564 -0.142161] E>L L<none 208 208 L<empty 208 requests 0 0 0 0
+no cue state baseline residual 2.0861626e-07
+minimum paired margins E-L, no tone-L, empty-L [np.float64(0.0), np.float64(-4.470348358154297e-08), np.float64(-4.470348358154297e-08)]
+2 none N 208 means E/L/none/empty [-0.149564 -0.149564 -0.149564 -0.149564] E>L L<none 0 1 L<empty 1 requests 0 0 0 0

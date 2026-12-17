@@ -1,0 +1,57 @@
+{
+  "export_version": "s82_dryrun_theta0_v1",
+  "scope_warning": "ENGINEERING DRY-RUN ON OLD DEV 15 PAIRS ONLY — NOT A BLIND DEPLOYMENT SCORE.",
+  "seed": 8201,
+  "feature_names": [
+    "intercept",
+    "is_live_saved",
+    "base_is_prior",
+    "rel_gain_10",
+    "rel_gain_3",
+    "win_frac_10",
+    "rel_pred_div",
+    "n_evid_norm"
+  ],
+  "r": 2.18867,
+  "u": [
+    -0.2677237,
+    0.2719942,
+    0.61350101,
+    0.47579046,
+    -0.04261135,
+    0.3830169,
+    0.295972,
+    -0.12434483
+  ],
+  "theta_0": [
+    -0.58595882864247,
+    0.5953055372117456,
+    1.3427512640275838,
+    1.0413483041111598,
+    -0.09326217766521054,
+    0.8382976026279533,
+    0.6477850369682755,
+    -0.2721497925845793
+  ],
+  "rls_config": {
+    "l2_reg": 10.0,
+    "scale_floor": 0.001,
+    "scale_win": 10,
+    "feat_clip": 5.0,
+    "target_clip": 5.0,
+    "min_evid": 5,
+    "forgetting_factor": 1.0,
+    "hysteresis": false
+  },
+  "expected_cached_equal_domain_mse": 0.131673,
+  "expected_cached_music_mse": 0.187266,
+  "expected_cached_demand_mse": 0.07608,
+  "code_sha256_prefix": {
+    "world_v1.py": "45166d881cfc7ac1",
+    "features_v1.py": "22cd3c225b5969f5",
+    "wiring_v1.py": "f431379d01d25dc8",
+    "tsl_stream.py": "34f15f7bac41ebaf",
+    "manifest.py": "b049e162e39df1bb",
+    "audit_s82_evo_dryrun.py": "c81c46bfffa0d94a"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "hashes": {
+    "pilot6_a.py": "8b039b64f02fb17335ba011ff307881a52fd9c932ed6147302092fb34e957722",
+    "p6_physics.py": "bb3088733da8c542e8dd1f88726b4299aab06d35800c994622c15ad928e2b137",
+    "p6_crowding.py": "9940c9a75d1b5697ec301a394c196b4d8b97424299f2fdde448d05f9fb96499d"
+  },
+  "arms": [
+    "M0",
+    "M0_half",
+    "M1a",
+    "M1b",
+    "M1c",
+    "M2"
+  ],
+  "prices": [
+    2.0,
+    1.1,
+    0.55
+  ],
+  "n": 96,
+  "device": "cuda:0",
+  "torch": "2.6.0+cu124",
+  "rule": "initial+5, <=100 extra; wins both, new late increase, >=10 pp cue gap"
+}

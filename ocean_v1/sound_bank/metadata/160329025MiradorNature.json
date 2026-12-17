@@ -1,0 +1,43 @@
+{
+ "identifier": "160329025MiradorNature",
+ "creator": "Anon6116",
+ "date": "2016-03-29",
+ "title": "El Mirador Nature",
+ "licenseurl": "http://creativecommons.org/publicdomain/zero/1.0/",
+ "description": "Guatemala, Petén, El Mirador, nature soundscape in the rainforest with howler monkeys at sunset, 03/29/2016, Zoom H4N, build-in microphones, 24 bits, 96 kHz",
+ "subject": [
+  "howler monkeys",
+  "nature soundscape",
+  "rainforest"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "160329-025_Mirador_Nature.flac",
+   "length": "179.49",
+   "size": "38961006",
+   "source": "original",
+   "md5": "0aa040d9c8692a4e11671afc513aab3b",
+   "sha1": "8299ffd477ec3256a790b25a03b7a9ea44b3990a",
+   "format": "24bit Flac"
+  },
+  {
+   "name": "160329-025_Mirador_Nature.mp3",
+   "length": "02:59",
+   "size": "2415616",
+   "source": "derivative",
+   "md5": "8caebf0741a61568c68e891a4dacdfaa",
+   "sha1": "c0601b9995d4818a6f321e3c8d818229ed27d0b2",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "160329-025_Mirador_Nature.ogg",
+   "length": "179.49",
+   "size": "1857849",
+   "source": "derivative",
+   "md5": "6c81a3ba7499d6932431a822cd702c17",
+   "sha1": "65287a246bbf5dd192073f1b82651f0e7763390e",
+   "format": "Ogg Vorbis"
+  }
+ ]
+}

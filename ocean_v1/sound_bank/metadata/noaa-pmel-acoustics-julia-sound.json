@@ -1,0 +1,50 @@
+{
+ "identifier": "noaa-pmel-acoustics-julia-sound",
+ "creator": "NOAA PMEL Acoustics Program",
+ "date": null,
+ "title": "Acoustics Monitoring Program - Iceberg Grounding (Julia)",
+ "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "description": "Acoustics Monitoring Program - Iceberg Grounding (Julia).\n\nABOUT\nRecording from the NOAA Pacific Marine Environmental Laboratory (PMEL)\nAcoustics Program sound library. Linked from PMEL's own pages:\nhttps://www.pmel.noaa.gov/acoustics/sounds/julia.html\n\nSOURCE (original)\nhttps://www.pmel.noaa.gov/acoustics/sounds/julia_sound.wav\n\nPROVENANCE (this copy)\nMirrored from the live NOAA PMEL Acoustics Program website (https://www.pmel.noaa.gov/acoustics/sounds/julia_sound.wav, fetched 2026-09-29). Bit-exact copy; no processing applied.\n\nCREDIT\nNOAA PMEL Acoustics Program\n\nRIGHTS\nPublic domain (U.S. Government work, 17 U.S.C. sec. 105). Per the PMEL\nAcoustics Program (policy verified 2026-09-27/29): information presented\non the PMEL Acoustics Program webpage is considered public information\nand may be distributed freely. Please cite NOAA PMEL Acoustics Program\nas the source and include the appropriate URL.\n\nMirrored to archive.org by the Hessel Digital Library (HDL) for\npreservation access.",
+ "subject": [
+  "PMEL",
+  "NOAA",
+  "acoustics",
+  "ocean acoustics",
+  "hydrophone",
+  "ambient ocean sound",
+  "digital preservation",
+  "iceberg",
+  "julia",
+  "Antarctica"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "julia_sound.flac",
+   "length": "10.34",
+   "size": "72800",
+   "source": "derivative",
+   "md5": "d3fe28c3c30ffb4500a85d59dc9b126a",
+   "sha1": "3202e14411a46a25195abaabc5680d1a07493e2b",
+   "format": "Flac"
+  },
+  {
+   "name": "julia_sound.mp3",
+   "length": "00:10",
+   "size": "51504",
+   "source": "derivative",
+   "md5": "385c5e6cd8a290f908b32cfd71b3a584",
+   "sha1": "7784d66a05dcecdde0c848977b20cb8752d760cb",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "julia_sound.wav",
+   "length": "10.34",
+   "size": "165526",
+   "source": "original",
+   "md5": "0b12edb3603c265e846725909e367691",
+   "sha1": "85d5eb53da8e7bc703ba6bc4c1325d4ddd2b3090",
+   "format": "WAVE"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+  "analysis_version": "s99_branch1_fixed_comparison_v1",
+  "npz_sha256_prefix": "98b0c8713da5aba3",
+  "native_json_sha256_prefix": "c96e9a0965f4df2b",
+  "primary_change": {
+    "description": "raise call threshold from best_score>0 to best_score>0.05; theta_0 / gamma=0.999 / pool / ranking unchanged",
+    "tau": 0.05
+  },
+  "domains": {
+    "music_dev": {
+      "baseline": {
+        "n_life": 11030,
+        "n_called": 2436,
+        "call_rate_all": 0.22085222121486853,
+        "G_mean": 0.007904545888400932,
+        "regret_mean": 0.011977062952130423,
+        "missed_mean": 0.0055229761520113555,
+        "wrong_mean": 0.006387900851049107,
+        "subopt_mean": 6.618594906996149e-05,
+        "U_mean": 0.019881608840531355
+      },
+      "variant_tau005": {
+        "n_life": 11030,
+        "n_called": 2136,
+        "call_rate_all": 0.19365367180417045,
+        "G_mean": 0.007142963453378654,
+        "regret_mean": 0.0127386453871527,
+        "missed_mean": 0.0072022589614192545,
+        "wrong_mean": 0.005470200476663485,
+        "subopt_mean": 6.618594906996149e-05,
+        "U_mean": 0.019881608840531355
+      },
+      "delta_regret_mean": 0.0007615824350222771,
+      "delta_G_mean": -0.000761582435022278,
+      "delta_wrong_mean": -0.0009177003743856219,
+      "delta_missed_mean": 0.001679282809407899,
+      "delta_calls": -300
+    },
+    "demand": {
+      "baseline": {
+        "n_life": 60060,
+        "n_called": 21952,
+        "call_rate_all": 0.3655011655011655,
+        "G_mean": 0.01000422797036245,
+        "regret_mean": 0.004353376777881283,
+        "missed_mean": 0.0016408673814895137,
+        "wrong_mean": 0.002264061830490379,
+        "subopt_mean": 0.00044844756590138845,
+        "U_mean": 0.01435760474824373
+      },
+      "variant_tau005": {
+        "n_life": 60060,
+        "n_called": 19574,
+        "call_rate_all": 0.3259074259074259,
+        "G_mean": 0.009843976943171366,
+        "regret_mean": 0.004513627805072365,
+        "missed_mean": 0.002252151537655666,
+        "wrong_mean": 0.0018836294989526983,
+        "subopt_mean": 0.0003778467684640012,
+        "U_mean": 0.01435760474824373
+      },
+      "delta_regret_mean": 0.000160251027191082,
+      "delta_G_mean": -0.00016025102719108286,
+      "delta_wrong_mean": -0.00038043233153768076,
+      "delta_missed_mean": 0.0006112841561661524,
+      "delta_calls": -2378
+    }
+  },
+  "sensitivity_diagnostic_only": {
+    "music_dev": {
+      "baseline_regret_mean": 0.011977062952130423,
+      "tau_to_regret_mean": {
+        "0.005": 0.011969069984606619,
+        "0.01": 0.012061454317935748,
+        "0.02": 0.012139093084618368,
+        "0.05": 0.0127386453871527,
+        "0.1": 0.0133838604199973,
+        "0.2": 0.015065049258416407
+      }
+    },
+    "demand": {
+      "baseline_regret_mean": 0.004353376777881283,
+      "tau_to_regret_mean": {
+        "0.005": 0.004357965770059726,
+        "0.01": 0.0043649880079070676,
+        "0.02": 0.00442135838074774,
+        "0.05": 0.004513627805072365,
+        "0.1": 0.004711722201497074,
+        "0.2": 0.005185675945300683
+      }
+    }
+  },
+  "equal_domain": {
+    "baseline": {
+      "G_mean": 0.008954386929381691,
+      "U_mean": 0.017119606794387544,
+      "regret_mean": 0.008165219865005853,
+      "missed_mean": 0.0035819217667504345,
+      "wrong_mean": 0.004325981340769744,
+      "subopt_mean": 0.000257316757485675
+    },
+    "variant_tau005": {
+      "G_mean": 0.00849347019827501,
+      "U_mean": 0.017119606794387544,
+      "regret_mean": 0.008626136596112532,
+      "missed_mean": 0.00472720524953746,
+      "wrong_mean": 0.0036769149878080917,
+      "subopt_mean": 0.00022201635876698133
+    },
+    "delta_regret_mean": 0.0004609167311066791,
+    "relative_change_pct": 5.6448783832760725
+  }
+}

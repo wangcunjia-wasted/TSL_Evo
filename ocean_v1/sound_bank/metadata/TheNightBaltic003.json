@@ -1,0 +1,40 @@
+{
+ "identifier": "TheNightBaltic003",
+ "creator": "Agata Stanisz",
+ "date": "2014-02-14",
+ "title": "The Night Baltic 003 14022014",
+ "licenseurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+ "description": "Fieldrecording: the Baltic coast in Niechorze. Sound of calm Baltic at the night (about 22.00).<br />Recorder: Martantz PMD661MKII + Shure VP88 mic<br />",
+ "subject": [
+  "sea",
+  "Baltic",
+  "Poland",
+  "Niechorze",
+  "Agata Stanisz",
+  "fieldrecording",
+  "water",
+  "coast",
+  "waves"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "the night Baltic003_14022014.mp3",
+   "length": "91.64",
+   "size": "1466226",
+   "source": "original",
+   "md5": "94f316921a589cf6526402735029ad78",
+   "sha1": "6ee1f1589ae77b38e06eab86c2a7d688cbee8a7c",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "the night Baltic003_14022014.ogg",
+   "length": "91.64",
+   "size": "1040112",
+   "source": "derivative",
+   "md5": "41daacae6633412c3c0127ef04c46c06",
+   "sha1": "f93b138aaba03591b0f6b608002145a80d00615c",
+   "format": "Ogg Vorbis"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>音乐海洋 · M0 声场观测</title>
+<style>
+*{box-sizing:border-box}body{background:#091523;color:#e9f5fb;font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;margin:0}
+main{max-width:1000px;margin:auto;padding:22px 26px}h1{font-size:28px;letter-spacing:1px;margin:2px 0 4px}
+small,p,summary{color:#a5bcca}p{margin:2px 0 14px}.cap{letter-spacing:3px;font-size:12px;color:#5ad5c8}
+b,output{font-variant-numeric:tabular-nums;color:#fbd691}nav,header,.tools,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.row{justify-content:space-between}button,select{background:#142b41;color:#f2f8fb;border:1px solid #39526a;border-radius:7px;padding:8px 12px;font:inherit;cursor:pointer}
+button:hover,select:hover{border-color:#6ce0d4}section{background:#102336;border-radius:12px;padding:14px 16px;min-width:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:15px 0}canvas.map{display:block;image-rendering:pixelated;width:100%;aspect-ratio:1;background:#07111f;margin:9px 0}
+.tools{background:#102336;padding:12px;border-radius:12px}input{flex:1;min-width:100px;accent-color:#62dec7}output{min-width:68px;font-size:18px}#flag{font-size:13px;color:#9dc1cf}summary{cursor:pointer}
+.legend{width:100px;height:9px;display:inline-block;background:linear-gradient(to right,#07111f,#00496a,#0ca5a4,#f5dd99);border-radius:3px}
+#spark{height:68px;width:100%;display:block;margin:5px 0 12px}#jump button{font-size:13px;padding:5px 8px}
+@media(max-width:640px){main{padding:12px}.grid{gap:6px}section{padding:7px}.row{font-size:12px;gap:3px}h1{font-size:23px}select,button{padding:6px;font-size:13px}}
+</style>
+<main><header><div><div class="cap">TSL EVO　/　M0</div><h1>音乐海洋 · 声场观测</h1></div><small>32 × 32 网格　·　32 频带　·　无生物</small></header>
+<p>两侧使用相同的六个声源。前 24 秒持续驱动，随后撤源 4 秒。</p>
+<nav>
+<select aria-label="驱动" id="family"><option value="field">真实环境录音</option><option value="synth">合成节律</option></select>
+<select aria-label="位置" id="loc"><option value="moving">移动声源</option><option value="fixed">固定声源</option></select>
+<select aria-label="种子" id="seed"><option>10501</option><option>10502</option><option>10503</option></select>
+<select aria-label="指标" id="mode"><option value="2">规律斑块</option><option value="1">短时相似度</option><option value="0">局部能量</option></select>
+<small id="legend"></small></nav>
+<div class="grid">
+<section><div class="row">线性传播<b id="pct0"></b></div><canvas class="map" id="m0" width="32" height="32"></canvas><div class="row" id="s0"></div></section>
+<section><div class="row">非线性跨频耦合<b id="pct1"></b></div><canvas class="map" id="m1" width="32" height="32"></canvas><div class="row" id="s1"></div></section>
+</div>
+<div class="tools"><button id="play">播放</button><input type="range" id="time" min="0" max="138" value="40" step="1" aria-label="时间"><output id="t"></output><span id="flag"></span></div>
+<small>全场能量　<span style="color:#6eded2">━ 线性</span>　<span style="color:#ffcb83">━ 非线性</span>　虚线处撤源</small>
+<canvas id="spark" width="1000" height="86"></canvas>
+<nav id="jump"></nav><p id="desc"></p>
+<details><summary>如何读图</summary>
+<p>每格颜色来自物理引擎的记录，间隔 0.2 秒。规律斑块为近 5 帧的平均幅度谱相似度 ≥ 0.83、当前能量 ≥ 0.05 且至少四格连通的区域。两侧边缘相接。连续高亮可能由平稳声源或短时惯性造成。事件按钮指向非线性组首次检测时间，事件识别以 2–24 秒为限。</p>
+<p>局部能量采用对数色标 0.01–31.62，相似度采用线性色标 0.55–1。极端值只在显示时截断，斑块来自原始地图。真实源取自 DEMAND 旧开发样本六段环境录音的频带包络，传播相位由模拟器生成。</p></details>
+</main>
+<script>
+const data=__DATA__;
+const $=x=>document.getElementById(x);
+let rows=[],buf=[],timer;
+function choose(){
+ const key=$('family').value+'_'+$('seed').value+'_';
+ rows=['linear','mix'].map(a=>data[$('loc').value][key+a]);
+ buf=rows.map(r=>atob(r.m));
+ $('jump').replaceChildren(document.createTextNode('非线性组首次'));
+ for(const [kind,label] of Object.entries({move:'移动',merge:'合并',split:'分裂',lost:'消失'})){
+ const t=rows[1].summary.first_s[kind];if(t===undefined)continue;
+ const b=document.createElement('button');b.textContent=label+' '+t.toFixed(1)+'s';b.onclick=()=>{stop();$('time').value=Math.round(t*5)-2;draw()};$('jump').append(b)}
+ draw()
+}
+const colors=[[7,17,31],[0,73,106],[12,165,164],[245,221,153]];
+function tint(x){let z=x*3,a=Math.min(2,Math.floor(z));return colors[a].map((v,i)=>v+(z-a)*(colors[a+1][i]-v))}
+function draw(){
+ const f=+$('time').value,t=(f+2)/5,mode=+$('mode').value;
+ $('t').textContent=t.toFixed(1)+' s';$('flag').textContent=t<=24?'驱动中':'撤源后';
+ $('legend').innerHTML=mode===2?'金色为纳入统计的斑块':'低 <i class="legend"></i> 高';
+ for(let j=0;j<2;j++){
+ const ctx=$('m'+j).getContext('2d'),im=ctx.createImageData(32,32);let n=0;
+ for(let i=0;i<1024;i++){
+ const r=(f*1024+i)*2,e=buf[j].charCodeAt(r)/255,v=buf[j].charCodeAt(r+1),q=(v&127)/127,on=v>127;
+ if(on)n++;const c=mode===2?(on?[255,211,130]:tint(q*.44)):tint(mode===1?q:e);
+ im.data.set([...c,255],4*i)}
+ ctx.putImageData(im,0,0);
+ $('pct'+j).textContent='斑块占比 '+(n*100/1024).toFixed(1)+'%';
+ $('s'+j).textContent='当前总能量 '+rows[j].e[f].toFixed(1)+'　 最长轨迹 '+rows[j].summary.longest_s.toFixed(1)+' s';
+ }
+ const c=$('spark').getContext('2d'),max=Math.max(...rows[0].e,...rows[1].e);
+ c.clearRect(0,0,1000,86);c.lineWidth=2;
+ rows.forEach((r,j)=>{c.strokeStyle=j?'#ffcb83':'#6eded2';c.beginPath();r.e.forEach((y,i)=>c.lineTo(1000*i/138,83-y*80/max));c.stroke()});
+ for(const i of [118,f]){c.setLineDash(i===118?[4,5]:[]);c.strokeStyle='#d9e6f0';c.beginPath();c.moveTo(1000*i/138,0);c.lineTo(1000*i/138,86);c.stroke()}c.setLineDash([]);
+ $('desc').textContent=['金色斑块随阈值而变。','两张图共用色标。','高亮区域表示短时频谱相似，不能直接推断适合生存。'][mode]
+}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='播放'}
+$('play').onclick=()=>{if(timer)return stop();$('play').textContent='暂停';timer=setInterval(()=>{$('time').value=(+$('time').value+1)%139;draw()},200)};
+$('time').oninput=draw;for(const k of ['seed','family','loc'])$(k).onchange=choose;$('mode').onchange=draw;choose();
+</script></html>

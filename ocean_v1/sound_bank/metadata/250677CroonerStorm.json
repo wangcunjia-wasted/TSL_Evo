@@ -1,0 +1,58 @@
+{
+ "identifier": "250677CroonerStorm",
+ "creator": "Albert Murillo",
+ "date": "2014-10-05",
+ "title": "Tormenta",
+ "licenseurl": "http://creativecommons.org/publicdomain/zero/1.0/",
+ "description": "<p>No sé si existe este fenómeno: tormenta seca, pero así fue. Una tormenta sin casi lluvia y encima de mi cabeza. Ésta es una de las grabaciones de la que estoy más contento de haber estado en el momento oportuno con la grabadora en la mano.</p><p>El sonido de los truenos es duro y cercano pero además tiene una reverberación que me encanta.</p>",
+ "subject": [
+  "storm, tormenta, lluvia, rain",
+  "rain",
+  "thunderstorm",
+  "thunder",
+  "nature",
+  "field-recording",
+  "trueno",
+  "relámpago",
+  "tormenta"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "250677__crooner__storm.flac",
+   "length": "454.58",
+   "size": "32882159",
+   "source": "derivative",
+   "md5": "e80717a7140fc0e541cbbdfe7436757e",
+   "sha1": "1bf168b377f73952e78271722a1e41969c42a1bf",
+   "format": "Flac"
+  },
+  {
+   "name": "250677__crooner__storm.mp3",
+   "length": "07:34",
+   "size": "9995168",
+   "source": "derivative",
+   "md5": "e39f1f556eba1008aed545a41b2b5633",
+   "sha1": "03d2662091f351e344d3c11bf502d20284028cf6",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "250677__crooner__storm.ogg",
+   "length": "454.58",
+   "size": "5292139",
+   "source": "derivative",
+   "md5": "6f6225d212363c411aef2e3e994a6717",
+   "sha1": "e7fdae910f9d1ef72a23ae7913659dd501934023",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "250677__crooner__storm.wav",
+   "length": "454.58",
+   "size": "80187828",
+   "source": "original",
+   "md5": "780c5866bff7c27cdfafbe08834493b6",
+   "sha1": "c489e30b610179709e4fd14fc9f59c92276ce07d",
+   "format": "WAVE"
+  }
+ ]
+}

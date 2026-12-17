@@ -1,0 +1,264 @@
+{
+ "identifier": "UnderwaterSounds-SollefteaSwedenExpedition-July2010",
+ "creator": "THENOISER (aka JULIEN OTTAVI)",
+ "date": null,
+ "title": "Underwater sounds - Solleftea / Sweden expedition - July2010",
+ "licenseurl": "http://creativecommons.org/licenses/by/3.0/",
+ "description": "recordings made in Solleftea field - Sweden July 2010",
+ "subject": "hydrophone; thenoiser; julien ottavi; fibrr recordings; sweden; open recordings",
+ "source": null,
+ "files": [
+  {
+   "name": "Barage_side2_riverSide.flac",
+   "length": "186.3",
+   "size": "14427778",
+   "source": "derivative",
+   "md5": "d0e497201d9b71a8223f15326ddd5dec",
+   "sha1": "2d801ab882665895f933298cd4c39f82bc52c81a",
+   "format": "Flac"
+  },
+  {
+   "name": "Barage_side2_riverSide.mp3",
+   "length": "186.33",
+   "size": "3218847",
+   "source": "original",
+   "md5": "ebee47b72f39c748034460c4f26a405e",
+   "sha1": "40e48f1d768af79710da6a6d8369d5706567ed70",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "Barage_side2_riverSide.ogg",
+   "length": "186.3",
+   "size": "1680323",
+   "source": "derivative",
+   "md5": "b78bdd482a94043df44e0c70dc0bf09e",
+   "sha1": "cf78ef6f4df8dd655a9f86266d314b631209811c",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "Barage_side2_riverSide.wav",
+   "length": "186.3",
+   "size": "32863306",
+   "source": "original",
+   "md5": "1dcd08999b722165f0c49f6b06fb6aca",
+   "sha1": "e4fa0298dd35a9377ffc413c27ce89b7af2b8136",
+   "format": "WAVE"
+  },
+  {
+   "name": "ants_roots_tree_voice_walks_vibration.flac",
+   "length": "390.96",
+   "size": "20333458",
+   "source": "derivative",
+   "md5": "8af70aac60a0aceae3cdfe8a7323f4f6",
+   "sha1": "62eb8d5bf61fee88ea30cecf57229b36ce73e61e",
+   "format": "Flac"
+  },
+  {
+   "name": "ants_roots_tree_voice_walks_vibration.mp3",
+   "length": "06:31",
+   "size": "6947328",
+   "source": "derivative",
+   "md5": "ec5c4f67c3d56b16dd02dd845a878168",
+   "sha1": "732a424c751f37bf09595bf1fbbad8745956b4d5",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "ants_roots_tree_voice_walks_vibration.ogg",
+   "length": "390.96",
+   "size": "3905990",
+   "source": "derivative",
+   "md5": "a89c63b61686d475c5957f4a7c273727",
+   "sha1": "ac1f5d341831c736b255f22fe634b962f5258654",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "ants_roots_tree_voice_walks_vibration.wav",
+   "length": "390.96",
+   "size": "68964682",
+   "source": "original",
+   "md5": "21a91b1343200ef53a3e2f9e223c1aac",
+   "sha1": "5c2224328bcef4ff5711eb6c05cf856455ef8c98",
+   "format": "WAVE"
+  },
+  {
+   "name": "barage_side1_city_part.flac",
+   "length": "365.87",
+   "size": "21163758",
+   "source": "derivative",
+   "md5": "51b6f96c616fb8be8e3c98f4809830fa",
+   "sha1": "9b92e5b5e165f6694f9169fc182415f38dc1343e",
+   "format": "Flac"
+  },
+  {
+   "name": "barage_side1_city_part.mp3",
+   "length": "365.9",
+   "size": "7428836",
+   "source": "original",
+   "md5": "45494273ca017af942777fd032dc9bb0",
+   "sha1": "5bf38d14b7e23598ec728c49166a8ecd6b39bc7a",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "barage_side1_city_part.ogg",
+   "length": "365.87",
+   "size": "3144576",
+   "source": "derivative",
+   "md5": "036fd0c4c32926f297c0050336e720b7",
+   "sha1": "8bbf2858c96687bcf74ca7714f73fffd9461047e",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "barage_side1_city_part.wav",
+   "length": "365.87",
+   "size": "64539210",
+   "source": "original",
+   "md5": "eeacd5724e2524795a4e355ae98f361f",
+   "sha1": "4ecb8cde92444595edf296e45d9b24b21dd56a17",
+   "format": "WAVE"
+  },
+  {
+   "name": "bridge_park_city_fontaine.flac",
+   "length": "106.19",
+   "size": "7034962",
+   "source": "derivative",
+   "md5": "da527a60e8b7e334fd5b8a7f9b6a77ae",
+   "sha1": "73eedace151601bc73de7352621a3a3cfd77c4f7",
+   "format": "Flac"
+  },
+  {
+   "name": "bridge_park_city_fontaine.mp3",
+   "length": "106.21",
+   "size": "1910924",
+   "source": "original",
+   "md5": "770b7fa98ece5bb667ee91c24d62494c",
+   "sha1": "916fa07ff95363da5e005fd5888993b80cc2fe35",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "bridge_park_city_fontaine.ogg",
+   "length": "106.19",
+   "size": "952395",
+   "source": "derivative",
+   "md5": "e5c7d1e8423548fcb05dac14fc684752",
+   "sha1": "8dfb7a7940cf786d7136cf1ec7845437fec14d20",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "bridge_park_city_fontaine.wav",
+   "length": "106.19",
+   "size": "18731250",
+   "source": "original",
+   "md5": "9a91dd8f4870a02645ed078eb2d31bdc",
+   "sha1": "f9ebe423c0392bbff6adf6aefaed2d2c55359e4c",
+   "format": "WAVE"
+  },
+  {
+   "name": "camp_underwater_stones_insects_high_pitch.flac",
+   "length": "488.1",
+   "size": "28864896",
+   "source": "derivative",
+   "md5": "85fd8b5d4eef95d8509ca1a11d429499",
+   "sha1": "27a38e8386e3bab2b9b910ff74ff160ef980bfb0",
+   "format": "Flac"
+  },
+  {
+   "name": "camp_underwater_stones_insects_high_pitch.mp3",
+   "length": "488.12",
+   "size": "9100774",
+   "source": "original",
+   "md5": "9a77fae5da41cc3d36145bec55253765",
+   "sha1": "c254eb2a7c8bc1708bcaa3e09fd9f81fd2fac919",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "camp_underwater_stones_insects_high_pitch.ogg",
+   "length": "488.1",
+   "size": "4572342",
+   "source": "derivative",
+   "md5": "6064a22774c7141b979a241d20b2d8dc",
+   "sha1": "5bdb120a954f81376c14a7269fe3a0c8e7c1e507",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "camp_underwater_stones_insects_high_pitch.wav",
+   "length": "488.1",
+   "size": "86100042",
+   "source": "original",
+   "md5": "1cfcb273e5971bc58a3ddab3384be1b4",
+   "sha1": "e0f250d9b6d8c7ad7dc9bebce937811a1965478d",
+   "format": "WAVE"
+  },
+  {
+   "name": "high_bridge_current_mic_filtering_water.flac",
+   "length": "325.11",
+   "size": "16849792",
+   "source": "derivative",
+   "md5": "4e44a950c14ad5853a95b2c878861137",
+   "sha1": "e56847fd934edf18d413a18f6ecd9e9b3754076f",
+   "format": "Flac"
+  },
+  {
+   "name": "high_bridge_current_mic_filtering_water.mp3",
+   "length": "325.15",
+   "size": "8079741",
+   "source": "original",
+   "md5": "972259b2638ec5e13ff9bad84773fca0",
+   "sha1": "fb794a091dcbf9434f5a29e15341ca20e4b098f8",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "high_bridge_current_mic_filtering_water.ogg",
+   "length": "325.11",
+   "size": "4586502",
+   "source": "derivative",
+   "md5": "45faf741d89d13b9269ceaff83368e91",
+   "sha1": "ea4af2b3c6a0cc11917315ad3d04c4c54467822c",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "high_bridge_current_mic_filtering_water.wav",
+   "length": "325.11",
+   "size": "57350218",
+   "source": "original",
+   "md5": "fc507a3982f7121b164f30f21e917509",
+   "sha1": "a1df4bdb4e482e54458fcd9b2a3dfa94ce0f9510",
+   "format": "WAVE"
+  },
+  {
+   "name": "island_hig_pitch_insects_little_drops.flac",
+   "length": "302.61",
+   "size": "22957750",
+   "source": "derivative",
+   "md5": "fc98ff81d3e335e4f73217a508ab9132",
+   "sha1": "e75151202be03f6475a0eaaa2756fa9c0a4505b2",
+   "format": "Flac"
+  },
+  {
+   "name": "island_hig_pitch_insects_little_drops.mp3",
+   "length": "302.63",
+   "size": "5596852",
+   "source": "original",
+   "md5": "fbd9b2bfb388b7dd33c1101668b11eb9",
+   "sha1": "7e06a47381fdc03e53fc4be5f14d462236e40d14",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "island_hig_pitch_insects_little_drops.ogg",
+   "length": "302.61",
+   "size": "2862378",
+   "source": "derivative",
+   "md5": "804790c876b114b8c04c8f3959a44d5d",
+   "sha1": "2408f097af72cff872b246966c80936ae8fa056f",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "island_hig_pitch_insects_little_drops.wav",
+   "length": "302.61",
+   "size": "53380474",
+   "source": "original",
+   "md5": "18766c082eb1779afedd1c741005d930",
+   "sha1": "3a83460cb0caf421304b2f863d006303aa02d6c9",
+   "format": "WAVE"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "identifier": "noaa-pmel-acoustics-ak52-10x",
+ "creator": "NOAA PMEL Acoustics Program",
+ "date": null,
+ "title": "52Hz sound - PMEL Acoustics Program",
+ "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "description": "52Hz sound - PMEL Acoustics Program.\n\nABOUT\nRecording from the NOAA Pacific Marine Environmental Laboratory (PMEL)\nAcoustics Program sound library. Linked from PMEL's own pages:\nhttps://www.pmel.noaa.gov/acoustics/whales/sounds/sounds_52blue.html\n\nSOURCE (original)\nhttps://www.pmel.noaa.gov/acoustics/whales/sounds/whalewav/ak52_10x.wav\n\nPROVENANCE (this copy)\nMirrored from the live NOAA PMEL Acoustics Program website (https://www.pmel.noaa.gov/acoustics/whales/sounds/whalewav/ak52_10x.wav, fetched 2026-09-29). Bit-exact copy; no processing applied.\n\nCREDIT\nNOAA PMEL Acoustics Program\n\nRIGHTS\nPublic domain (U.S. Government work, 17 U.S.C. sec. 105). Per the PMEL\nAcoustics Program (policy verified 2026-09-27/29): information presented\non the PMEL Acoustics Program webpage is considered public information\nand may be distributed freely. Please cite NOAA PMEL Acoustics Program\nas the source and include the appropriate URL.\n\nMirrored to archive.org by the Hessel Digital Library (HDL) for\npreservation access.",
+ "subject": [
+  "PMEL",
+  "NOAA",
+  "acoustics",
+  "ocean acoustics",
+  "hydrophone",
+  "ambient ocean sound",
+  "digital preservation"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "ak52_10x.flac",
+   "length": "15.37",
+   "size": "90218",
+   "source": "derivative",
+   "md5": "6626e3139d5337ee1fd7ee04b65af172",
+   "sha1": "fdf0e280058df3e0b5b2e21756e946df443ff3b7",
+   "format": "Flac"
+  },
+  {
+   "name": "ak52_10x.mp3",
+   "length": "00:15",
+   "size": "67213",
+   "source": "derivative",
+   "md5": "7d6dfd7c5e4cf31651ce600510dd5907",
+   "sha1": "99c1aa7be9ede0c7e332b2e397542036b3e30f92",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "ak52_10x.wav",
+   "length": "15.37",
+   "size": "245916",
+   "source": "original",
+   "md5": "c5f4c8d0a5fb770719a130e8fe49570d",
+   "sha1": "379ec90c60e95128c0ed5d27d86ce443917aa2ff",
+   "format": "WAVE"
+  }
+ ]
+}

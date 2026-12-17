@@ -1,0 +1,36 @@
+{
+  "music_dev_5": {
+    "got": {
+      "total": 0.00125,
+      "vs_int": 0.001246,
+      "gate": 6.4e-05,
+      "rank": 0.001186,
+      "only_F_invoked": -0.000222,
+      "both_diff_cand": 0.001158
+    },
+    "s79_2_expected": {
+      "total": 0.00125,
+      "vs_int": 0.001246,
+      "gate": 6.4e-05,
+      "rank": 0.001186
+    },
+    "match_lt_2e5": true
+  },
+  "demand_10": {
+    "got": {
+      "total": 0.00205,
+      "vs_int": 0.001553,
+      "gate": 0.001839,
+      "rank": 0.000211,
+      "only_F_invoked": 0.001721,
+      "both_diff_cand": 0.00011
+    },
+    "s79_2_expected": {
+      "total": 0.00205,
+      "vs_int": 0.001553,
+      "gate": 0.001839,
+      "rank": 0.000211
+    },
+    "match_lt_2e5": true
+  }
+}

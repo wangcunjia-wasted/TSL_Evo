@@ -1,0 +1,584 @@
+[
+  {
+    "C0": {
+      "trials": 11520,
+      "accepted": 216,
+      "any_late": {
+        "n": 4268,
+        "wins": 3,
+        "kept": 3,
+        "fail_even_alone": 4265,
+        "median_net_change": -18.935,
+        "median_more_opens": 3750.0,
+        "median_more_early": -43.0,
+        "median_more_late": 37.0,
+        "median_more_false_rounds": 191.0
+      },
+      "extra": {
+        "n": 4256,
+        "wins": 1,
+        "kept": 1,
+        "fail_even_alone": 4255,
+        "median_net_change": -18.99,
+        "median_more_opens": 3762.5,
+        "median_more_early": -43.0,
+        "median_more_late": 37.0,
+        "median_more_false_rounds": 191.0
+      },
+      "extra_10": {
+        "n": 3202,
+        "wins": 0,
+        "kept": 0,
+        "fail_even_alone": 3202,
+        "median_net_change": -20.275,
+        "median_more_opens": 4096.0,
+        "median_more_early": -46.0,
+        "median_more_late": 43.0,
+        "median_more_false_rounds": 194.0
+      },
+      "extra_early": {
+        "n": 751,
+        "wins": 148,
+        "kept": 134,
+        "fail_even_alone": 603,
+        "median_net_change": -0.285,
+        "median_more_opens": 83.0,
+        "median_more_early": 4.0,
+        "median_more_late": 0.0,
+        "median_more_false_rounds": 30.0
+      },
+      "extra_early_10": {
+        "n": 98,
+        "wins": 13,
+        "kept": 11,
+        "fail_even_alone": 85,
+        "median_net_change": -1.1725,
+        "median_more_opens": 327.5,
+        "median_more_early": 12.0,
+        "median_more_late": 1.0,
+        "median_more_false_rounds": 99.0
+      },
+      "max_kept_extra_early": 17,
+      "max_extra": 68,
+      "max_kept_extra": 1,
+      "max_winning_extra": 1,
+      "max_kept_hits": 1
+    },
+    "C1": {
+      "trials": 11520,
+      "accepted": 328,
+      "any_late": {
+        "n": 4135,
+        "wins": 2,
+        "kept": 2,
+        "fail_even_alone": 4013,
+        "median_net_change": -18.148821428571427,
+        "median_more_opens": 3743.0,
+        "median_more_early": -39.0,
+        "median_more_late": 37.0,
+        "median_more_false_rounds": 192.0
+      },
+      "extra": {
+        "n": 4133,
+        "wins": 2,
+        "kept": 2,
+        "fail_even_alone": 4011,
+        "median_net_change": -18.149642857142858,
+        "median_more_opens": 3747.0,
+        "median_more_early": -39.0,
+        "median_more_late": 37.0,
+        "median_more_false_rounds": 192.0
+      },
+      "extra_10": {
+        "n": 3072,
+        "wins": 0,
+        "kept": 0,
+        "fail_even_alone": 3072,
+        "median_net_change": -19.70267857142857,
+        "median_more_opens": 4107.0,
+        "median_more_early": -43.0,
+        "median_more_late": 44.0,
+        "median_more_false_rounds": 196.0
+      },
+      "extra_early": {
+        "n": 960,
+        "wins": 196,
+        "kept": 185,
+        "fail_even_alone": 251,
+        "median_net_change": -0.20985714285714285,
+        "median_more_opens": 72.0,
+        "median_more_early": 5.0,
+        "median_more_late": 0.0,
+        "median_more_false_rounds": 24.5
+      },
+      "extra_early_10": {
+        "n": 256,
+        "wins": 56,
+        "kept": 55,
+        "fail_even_alone": 90,
+        "median_net_change": -0.42839285714285713,
+        "median_more_opens": 143.0,
+        "median_more_early": 13.0,
+        "median_more_late": 0.0,
+        "median_more_false_rounds": 47.0
+      },
+      "max_kept_extra_early": 43,
+      "max_extra": 72,
+      "max_kept_extra": 1,
+      "max_winning_extra": 1,
+      "max_kept_hits": 1
+    },
+    "C2": {
+      "trials": 11520,
+      "accepted": 304,
+      "any_late": {
+        "n": 4307,
+        "wins": 4,
+        "kept": 3,
+        "fail_even_alone": 4190,
+        "median_net_change": -18.242464285714284,
+        "median_more_opens": 3745.0,
+        "median_more_early": -40.0,
+        "median_more_late": 37.0,
+        "median_more_false_rounds": 192.0
+      },
+      "extra": {
+        "n": 4295,
+        "wins": 2,
+        "kept": 1,
+        "fail_even_alone": 4188,
+        "median_net_change": -18.25582142857143,
+        "median_more_opens": 3752.0,
+        "median_more_early": -40.0,
+        "median_more_late": 38.0,
+        "median_more_false_rounds": 192.0
+      },
+      "extra_10": {
+        "n": 3229,
+        "wins": 0,
+        "kept": 0,
+        "fail_even_alone": 3229,
+        "median_net_change": -19.710642857142858,
+        "median_more_opens": 4101.0,
+        "median_more_early": -43.0,
+        "median_more_late": 43.0,
+        "median_more_false_rounds": 195.0
+      },
+      "extra_early": {
+        "n": 903,
+        "wins": 195,
+        "kept": 183,
+        "fail_even_alone": 247,
+        "median_net_change": -0.24764285714285714,
+        "median_more_opens": 79.0,
+        "median_more_early": 5.0,
+        "median_more_late": 0.0,
+        "median_more_false_rounds": 26.0
+      },
+      "extra_early_10": {
+        "n": 231,
+        "wins": 51,
+        "kept": 49,
+        "fail_even_alone": 73,
+        "median_net_change": -0.3936428571428571,
+        "median_more_opens": 131.0,
+        "median_more_early": 14.0,
+        "median_more_late": 0.0,
+        "median_more_false_rounds": 43.0
+      },
+      "max_kept_extra_early": 36,
+      "max_extra": 77,
+      "max_kept_extra": 1,
+      "max_winning_extra": 1,
+      "max_kept_hits": 1
+    }
+  },
+  {
+    "C0": {
+      "trials": 11520,
+      "accepted": 513,
+      "any_late": {
+        "n": 3384,
+        "wins": 13,
+        "kept": 12,
+        "fail_even_alone": 3371,
+        "median_net_change": -12.3925,
+        "median_more_opens": 2387.5,
+        "median_more_early": -38.0,
+        "median_more_late": 28.0,
+        "median_more_false_rounds": 185.0
+      },
+      "extra": {
+        "n": 3321,
+        "wins": 7,
+        "kept": 6,
+        "fail_even_alone": 3314,
+        "median_net_change": -12.84,
+        "median_more_opens": 2507.0,
+        "median_more_early": -39.0,
+        "median_more_late": 30.0,
+        "median_more_false_rounds": 185.0
+      },
+      "extra_10": {
+        "n": 2238,
+        "wins": 0,
+        "kept": 0,
+        "fail_even_alone": 2238,
+        "median_net_change": -19.05,
+        "median_more_opens": 3843.0,
+        "median_more_early": -43.0,
+        "median_more_late": 42.0,
+        "median_more_false_rounds": 192.0
+      },
+      "extra_early": {
+        "n": 924,
+        "wins": 388,
+        "kept": 358,
+        "fail_even_alone": 536,
+        "median_net_change": -0.02,
+        "median_more_opens": 20.0,
+        "median_more_early": 2.0,
+        "median_more_late": 0.0,
+        "median_more_false_rounds": 9.0
+      },
+      "extra_early_10": {
+        "n": 33,
+        "wins": 13,
+        "kept": 13,
+        "fail_even_alone": 20,
+        "median_net_change": -0.13,
+        "median_more_opens": 89.0,
+        "median_more_early": 11.0,
+        "median_more_late": 0.0,
+        "median_more_false_rounds": 39.0
+      },
+      "max_kept_extra_early": 15,
+      "max_extra": 86,
+      "max_kept_extra": 2,
+      "max_winning_extra": 2,
+      "max_kept_hits": 2
+    },
+    "C1": {
+      "trials": 11520,
+      "accepted": 719,
+      "any_late": {
+        "n": 3280,
+        "wins": 36,
+        "kept": 29,
+        "fail_even_alone": 2785,
+        "median_net_change": -10.561339285714286,
+        "median_more_opens": 2141.5,
+        "median_more_early": -36.0,
+        "median_more_late": 26.0,
+        "median_more_false_rounds": 186.0
+      },
+      "extra": {
+        "n": 3211,
+        "wins": 23,
+        "kept": 18,
+        "fail_even_alone": 2781,
+        "median_net_change": -11.123821428571429,
+        "median_more_opens": 2274.0,
+        "median_more_early": -37.0,
+        "median_more_late": 27.0,
+        "median_more_false_rounds": 187.0
+      },
+      "extra_10": {
+        "n": 2095,
+        "wins": 0,
+        "kept": 0,
+        "fail_even_alone": 2092,
+        "median_net_change": -18.399107142857144,
+        "median_more_opens": 3821.0,
+        "median_more_early": -42.0,
+        "median_more_late": 43.0,
+        "median_more_false_rounds": 194.0
+      },
+      "extra_early": {
+        "n": 1160,
+        "wins": 507,
+        "kept": 450,
+        "fail_even_alone": 114,
+        "median_net_change": -0.013446428571428571,
+        "median_more_opens": 15.0,
+        "median_more_early": 2.0,
+        "median_more_late": 0.0,
+        "median_more_false_rounds": 5.0
+      },
+      "extra_early_10": {
+        "n": 65,
+        "wins": 32,
+        "kept": 29,
+        "fail_even_alone": 11,
+        "median_net_change": -0.00375,
+        "median_more_opens": 44.0,
+        "median_more_early": 12.0,
+        "median_more_late": 0.0,
+        "median_more_false_rounds": 13.0
+      },
+      "max_kept_extra_early": 36,
+      "max_extra": 87,
+      "max_kept_extra": 2,
+      "max_winning_extra": 2,
+      "max_kept_hits": 2
+    },
+    "C2": {
+      "trials": 11520,
+      "accepted": 551,
+      "any_late": {
+        "n": 3314,
+        "wins": 9,
+        "kept": 6,
+        "fail_even_alone": 3031,
+        "median_net_change": -12.066821428571428,
+        "median_more_opens": 2440.0,
+        "median_more_early": -39.0,
+        "median_more_late": 29.0,
+        "median_more_false_rounds": 187.0
+      },
+      "extra": {
+        "n": 3300,
+        "wins": 7,
+        "kept": 4,
+        "fail_even_alone": 3029,
+        "median_net_change": -12.144946428571428,
+        "median_more_opens": 2460.0,
+        "median_more_early": -39.0,
+        "median_more_late": 29.0,
+        "median_more_false_rounds": 187.0
+      },
+      "extra_10": {
+        "n": 2254,
+        "wins": 0,
+        "kept": 0,
+        "fail_even_alone": 2254,
+        "median_net_change": -18.661160714285714,
+        "median_more_opens": 3865.0,
+        "median_more_early": -42.0,
+        "median_more_late": 42.0,
+        "median_more_false_rounds": 193.0
+      },
+      "extra_early": {
+        "n": 1041,
+        "wins": 399,
+        "kept": 353,
+        "fail_even_alone": 118,
+        "median_net_change": -0.027392857142857142,
+        "median_more_opens": 19.0,
+        "median_more_early": 3.0,
+        "median_more_late": 0.0,
+        "median_more_false_rounds": 9.0
+      },
+      "extra_early_10": {
+        "n": 91,
+        "wins": 34,
+        "kept": 30,
+        "fail_even_alone": 16,
+        "median_net_change": -0.08639285714285715,
+        "median_more_opens": 56.0,
+        "median_more_early": 12.0,
+        "median_more_late": 0.0,
+        "median_more_false_rounds": 22.0
+      },
+      "max_kept_extra_early": 36,
+      "max_extra": 83,
+      "max_kept_extra": 1,
+      "max_winning_extra": 1,
+      "max_kept_hits": 1
+    }
+  },
+  {
+    "C0": {
+      "trials": 11520,
+      "accepted": 329,
+      "any_late": {
+        "n": 4598,
+        "wins": 10,
+        "kept": 9,
+        "fail_even_alone": 4588,
+        "median_net_change": -17.08,
+        "median_more_opens": 3391.5,
+        "median_more_early": -39.0,
+        "median_more_late": 36.0,
+        "median_more_false_rounds": 189.0
+      },
+      "extra": {
+        "n": 4550,
+        "wins": 6,
+        "kept": 5,
+        "fail_even_alone": 4544,
+        "median_net_change": -17.31,
+        "median_more_opens": 3430.5,
+        "median_more_early": -40.0,
+        "median_more_late": 37.0,
+        "median_more_false_rounds": 189.0
+      },
+      "extra_10": {
+        "n": 3285,
+        "wins": 0,
+        "kept": 0,
+        "fail_even_alone": 3285,
+        "median_net_change": -20.18,
+        "median_more_opens": 4096.0,
+        "median_more_early": -43.0,
+        "median_more_late": 45.0,
+        "median_more_false_rounds": 194.0
+      },
+      "extra_early": {
+        "n": 824,
+        "wins": 253,
+        "kept": 230,
+        "fail_even_alone": 571,
+        "median_net_change": -0.1025,
+        "median_more_opens": 36.5,
+        "median_more_early": 3.0,
+        "median_more_late": 0.0,
+        "median_more_false_rounds": 14.5
+      },
+      "extra_early_10": {
+        "n": 42,
+        "wins": 13,
+        "kept": 12,
+        "fail_even_alone": 29,
+        "median_net_change": -0.475,
+        "median_more_opens": 165.0,
+        "median_more_early": 12.0,
+        "median_more_late": 1.0,
+        "median_more_false_rounds": 56.5
+      },
+      "max_kept_extra_early": 13,
+      "max_extra": 73,
+      "max_kept_extra": 1,
+      "max_winning_extra": 1,
+      "max_kept_hits": 2
+    },
+    "C1": {
+      "trials": 11520,
+      "accepted": 457,
+      "any_late": {
+        "n": 4283,
+        "wins": 16,
+        "kept": 14,
+        "fail_even_alone": 4002,
+        "median_net_change": -16.957107142857144,
+        "median_more_opens": 3489.0,
+        "median_more_early": -38.0,
+        "median_more_late": 37.0,
+        "median_more_false_rounds": 190.0
+      },
+      "extra": {
+        "n": 4257,
+        "wins": 10,
+        "kept": 9,
+        "fail_even_alone": 4001,
+        "median_net_change": -17.10375,
+        "median_more_opens": 3513.0,
+        "median_more_early": -38.0,
+        "median_more_late": 38.0,
+        "median_more_false_rounds": 190.0
+      },
+      "extra_10": {
+        "n": 3120,
+        "wins": 0,
+        "kept": 0,
+        "fail_even_alone": 3120,
+        "median_net_change": -19.646607142857142,
+        "median_more_opens": 4114.0,
+        "median_more_early": -41.0,
+        "median_more_late": 44.0,
+        "median_more_false_rounds": 196.0
+      },
+      "extra_early": {
+        "n": 996,
+        "wins": 307,
+        "kept": 281,
+        "fail_even_alone": 194,
+        "median_net_change": -0.06725,
+        "median_more_opens": 31.0,
+        "median_more_early": 4.0,
+        "median_more_late": 0.0,
+        "median_more_false_rounds": 9.0
+      },
+      "extra_early_10": {
+        "n": 153,
+        "wins": 49,
+        "kept": 44,
+        "fail_even_alone": 41,
+        "median_net_change": -0.16839285714285715,
+        "median_more_opens": 76.0,
+        "median_more_early": 13.0,
+        "median_more_late": 0.0,
+        "median_more_false_rounds": 26.0
+      },
+      "max_kept_extra_early": 34,
+      "max_extra": 89,
+      "max_kept_extra": 2,
+      "max_winning_extra": 2,
+      "max_kept_hits": 2
+    },
+    "C2": {
+      "trials": 11520,
+      "accepted": 454,
+      "any_late": {
+        "n": 4141,
+        "wins": 10,
+        "kept": 9,
+        "fail_even_alone": 3884,
+        "median_net_change": -16.965857142857143,
+        "median_more_opens": 3495.0,
+        "median_more_early": -39.0,
+        "median_more_late": 37.0,
+        "median_more_false_rounds": 191.0
+      },
+      "extra": {
+        "n": 4117,
+        "wins": 8,
+        "kept": 7,
+        "fail_even_alone": 3882,
+        "median_net_change": -17.067285714285713,
+        "median_more_opens": 3533.0,
+        "median_more_early": -40.0,
+        "median_more_late": 37.0,
+        "median_more_false_rounds": 191.0
+      },
+      "extra_10": {
+        "n": 3048,
+        "wins": 0,
+        "kept": 0,
+        "fail_even_alone": 3048,
+        "median_net_change": -19.62825,
+        "median_more_opens": 4099.5,
+        "median_more_early": -42.0,
+        "median_more_late": 44.0,
+        "median_more_false_rounds": 196.0
+      },
+      "extra_early": {
+        "n": 939,
+        "wins": 320,
+        "kept": 293,
+        "fail_even_alone": 158,
+        "median_net_change": -0.045892857142857145,
+        "median_more_opens": 24.0,
+        "median_more_early": 3.0,
+        "median_more_late": 0.0,
+        "median_more_false_rounds": 7.0
+      },
+      "extra_early_10": {
+        "n": 108,
+        "wins": 33,
+        "kept": 30,
+        "fail_even_alone": 29,
+        "median_net_change": -0.13532142857142856,
+        "median_more_opens": 75.0,
+        "median_more_early": 13.0,
+        "median_more_late": 0.0,
+        "median_more_false_rounds": 24.0
+      },
+      "max_kept_extra_early": 24,
+      "max_extra": 77,
+      "max_kept_extra": 1,
+      "max_winning_extra": 1,
+      "max_kept_hits": 2
+    }
+  }
+]

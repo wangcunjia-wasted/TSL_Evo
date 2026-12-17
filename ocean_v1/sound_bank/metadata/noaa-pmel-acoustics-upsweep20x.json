@@ -1,0 +1,49 @@
+{
+ "identifier": "noaa-pmel-acoustics-upsweep20x",
+ "creator": "NOAA PMEL Acoustics Program",
+ "date": null,
+ "title": "Acoustics Monitoring Program - Upsweep",
+ "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "description": "Acoustics Monitoring Program - Upsweep.\n\nABOUT\nRecording from the NOAA Pacific Marine Environmental Laboratory (PMEL)\nAcoustics Program sound library. Linked from PMEL's own pages:\nhttps://www.pmel.noaa.gov/acoustics/sounds/upsweep.html\n\nSOURCE (original)\nhttps://www.pmel.noaa.gov/acoustics/sounds/upsweep20x.wav\n\nPROVENANCE (this copy)\nMirrored from the live NOAA PMEL Acoustics Program website (https://www.pmel.noaa.gov/acoustics/sounds/upsweep20x.wav, fetched 2026-09-29). Bit-exact copy; no processing applied.\n\nCREDIT\nNOAA PMEL Acoustics Program\n\nRIGHTS\nPublic domain (U.S. Government work, 17 U.S.C. sec. 105). Per the PMEL\nAcoustics Program (policy verified 2026-09-27/29): information presented\non the PMEL Acoustics Program webpage is considered public information\nand may be distributed freely. Please cite NOAA PMEL Acoustics Program\nas the source and include the appropriate URL.\n\nMirrored to archive.org by the Hessel Digital Library (HDL) for\npreservation access.",
+ "subject": [
+  "PMEL",
+  "NOAA",
+  "acoustics",
+  "ocean acoustics",
+  "hydrophone",
+  "ambient ocean sound",
+  "digital preservation",
+  "upsweep",
+  "Antarctica"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "upsweep20x.flac",
+   "length": "28.8",
+   "size": "312176",
+   "source": "derivative",
+   "md5": "ff23d68fd8043777d2831786766d03e4",
+   "sha1": "35c23c1e816412c46d29d490d8a95bc151310ba8",
+   "format": "Flac"
+  },
+  {
+   "name": "upsweep20x.mp3",
+   "length": "00:28",
+   "size": "110241",
+   "source": "derivative",
+   "md5": "a43e19a0cbe55aef376de1ac1afe959e",
+   "sha1": "a4c0c80ddf53dc902a1de283315e08d79c1fe2b8",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "upsweep20x.wav",
+   "length": "28.8",
+   "size": "460844",
+   "source": "original",
+   "md5": "f1ac0df2a6af15a792d9da96ea29642c",
+   "sha1": "dd92fc3f215d5b1e1ecdf8d37c1845905c34b130",
+   "format": "WAVE"
+  }
+ ]
+}

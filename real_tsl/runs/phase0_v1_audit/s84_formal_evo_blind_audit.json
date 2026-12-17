@@ -1,0 +1,924 @@
+{
+  "audit_version": "s84_formal_5_3_5_evo_blind_v1",
+  "protocol_lock_sha256": "0ed2c3eccfd35443",
+  "deploy_file_sha256": "e8f9fbd27c61100e",
+  "code_sha256_prefix": {
+    "world_v1.py": "45166d881cfc7ac1",
+    "features_v1.py": "22cd3c225b5969f5",
+    "wiring_v1.py": "f431379d01d25dc8",
+    "tsl_stream.py": "34f15f7bac41ebaf",
+    "manifest.py": "b049e162e39df1bb",
+    "audit_s77_online_rls.py": "7685c3f8ce98c426",
+    "audit_s82_evo_dryrun.py": "c81c46bfffa0d94a",
+    "audit_s84_formal_evo.py": "f4c35af270b1285a",
+    "verify_s84_deploy_clean_e2e.py": "2e325f4a39776783"
+  },
+  "runtime_and_memory": {
+    "train_val_cache_64_streams_sec": 301.2,
+    "evo_10seeds_train_val_sec": 190.12,
+    "blind_cache_40_streams_sec": 213.51,
+    "peak_python_mem_mb": 356.16,
+    "total_elapsed_sec": 804.86
+  },
+  "clean_process_blind_e2e_verify": {
+    "pass": true,
+    "metadata_and_code_sha256_verified": true,
+    "n_blind_streams": 40,
+    "total_life_frames_verified": 55640,
+    "decision_hash_mismatches": 0,
+    "max_unrounded_stream_mse_diff": 1.11e-16,
+    "max_unrounded_base_mse_diff": 0.0,
+    "clean_e2e_music_mse": 0.311224,
+    "clean_e2e_env_mse": 0.162112,
+    "clean_e2e_equal_domain_mse": 0.236668,
+    "inference_sec_total_40_streams": 75.66,
+    "inference_sec_per_57s_stream": 1.8916,
+    "total_wall_sec": 77.28
+  },
+  "deploy_selection_from_val": {
+    "selected_seed": 8206,
+    "selected_cid": 233,
+    "r": 7.00953,
+    "evo_train_obj": 0.275153,
+    "evo_val_obj": 0.245156,
+    "blind_divergence_rates": {
+      "vs_zero_prior": 0.1914,
+      "vs_same_prior_frozen": 0.3674,
+      "vs_same_prior_zero_q": 0.1994
+    }
+  },
+  "train_checkpoints_10seed_mean": {
+    "B": {
+      "20": 0.280339,
+      "100": 0.276178,
+      "200": 0.27503,
+      "400": 0.274639
+    },
+    "C": {
+      "20": 0.277227,
+      "100": 0.276057,
+      "200": 0.275347,
+      "400": 0.275037
+    },
+    "D": {
+      "20": 0.277227,
+      "100": 0.276745,
+      "200": 0.276615,
+      "400": 0.276478
+    }
+  },
+  "c_finalist_radii_10seeds": [
+    6.2482,
+    6.1989,
+    6.8058,
+    6.6023,
+    6.4551,
+    7.0095,
+    7.9799,
+    6.4185,
+    5.4574,
+    7.6018
+  ],
+  "d_finalist_radii_10seeds": [
+    1.4071,
+    1.5858,
+    1.877,
+    1.5375,
+    2.9787,
+    5.5869,
+    1.3317,
+    3.3929,
+    3.305,
+    5.4835
+  ],
+  "blind_arm_summaries": {
+    "original_5C": {
+      "music_mean": 0.323219,
+      "env_mean": 0.177661,
+      "equal_domain_mean": 0.25044,
+      "equal_domain_pop_std": 0.0,
+      "equal_domain_median": 0.25044,
+      "per_seed_equal_domain": [
+        0.25044,
+        0.25044,
+        0.25044,
+        0.25044,
+        0.25044,
+        0.25044,
+        0.25044,
+        0.25044,
+        0.25044,
+        0.25044
+      ],
+      "mean_switches_music": null,
+      "mean_switches_env": null
+    },
+    "W10_plus_saved": {
+      "music_mean": 0.315096,
+      "env_mean": 0.164833,
+      "equal_domain_mean": 0.239965,
+      "equal_domain_pop_std": 0.0,
+      "equal_domain_median": 0.239965,
+      "per_seed_equal_domain": [
+        0.239965,
+        0.239965,
+        0.239965,
+        0.239965,
+        0.239965,
+        0.239965,
+        0.239965,
+        0.239965,
+        0.239965,
+        0.239965
+      ],
+      "mean_switches_music": null,
+      "mean_switches_env": null
+    },
+    "A_ZeroPrior_Online": {
+      "music_mean": 0.312944,
+      "env_mean": 0.163199,
+      "equal_domain_mean": 0.238072,
+      "equal_domain_pop_std": 0.0,
+      "equal_domain_median": 0.238072,
+      "per_seed_equal_domain": [
+        0.238072,
+        0.238072,
+        0.238072,
+        0.238072,
+        0.238072,
+        0.238072,
+        0.238072,
+        0.238072,
+        0.238072,
+        0.238072
+      ],
+      "mean_switches_music": 68.95,
+      "mean_switches_env": 89.15
+    },
+    "B_Evolved_Static": {
+      "music_mean": 0.31139,
+      "env_mean": 0.161342,
+      "equal_domain_mean": 0.236366,
+      "equal_domain_pop_std": 0.000426,
+      "equal_domain_median": 0.23625,
+      "per_seed_equal_domain": [
+        0.236055,
+        0.236012,
+        0.236583,
+        0.236304,
+        0.237485,
+        0.236196,
+        0.235968,
+        0.236561,
+        0.236379,
+        0.236115
+      ],
+      "mean_switches_music": 57.22,
+      "mean_switches_env": 65.85
+    },
+    "C_SamePrior_Frozen": {
+      "music_mean": 0.316224,
+      "env_mean": 0.165925,
+      "equal_domain_mean": 0.241074,
+      "equal_domain_pop_std": 0.002281,
+      "equal_domain_median": 0.240462,
+      "per_seed_equal_domain": [
+        0.240056,
+        0.242715,
+        0.23781,
+        0.24345,
+        0.244361,
+        0.244067,
+        0.240542,
+        0.240381,
+        0.238596,
+        0.238768
+      ],
+      "mean_switches_music": 57.49,
+      "mean_switches_env": 66.92
+    },
+    "D_RandomSearch_Online": {
+      "music_mean": 0.311519,
+      "env_mean": 0.162396,
+      "equal_domain_mean": 0.236958,
+      "equal_domain_pop_std": 0.000159,
+      "equal_domain_median": 0.236942,
+      "per_seed_equal_domain": [
+        0.236891,
+        0.236932,
+        0.236778,
+        0.236801,
+        0.237234,
+        0.236802,
+        0.236954,
+        0.236951,
+        0.237258,
+        0.236975
+      ],
+      "mean_switches_music": 70.89,
+      "mean_switches_env": 82.59
+    },
+    "C_Evolved_Prior_Online_10seed": {
+      "music_mean": 0.31137,
+      "env_mean": 0.162011,
+      "equal_domain_mean": 0.23669,
+      "equal_domain_pop_std": 0.000209,
+      "equal_domain_median": 0.236705,
+      "per_seed_equal_domain": [
+        0.236396,
+        0.236743,
+        0.236811,
+        0.236752,
+        0.236514,
+        0.236668,
+        0.23719,
+        0.236579,
+        0.236742,
+        0.236509
+      ],
+      "mean_switches_music": 60.3,
+      "mean_switches_env": 70.45
+    },
+    "C_Single_Deploy_File": {
+      "music_mean": 0.311224,
+      "env_mean": 0.162112,
+      "equal_domain_mean": 0.236668,
+      "equal_domain_pop_std": 0.0,
+      "equal_domain_median": 0.236668,
+      "per_seed_equal_domain": [
+        0.236668,
+        0.236668,
+        0.236668,
+        0.236668,
+        0.236668,
+        0.236668,
+        0.236668,
+        0.236668,
+        0.236668,
+        0.236668
+      ],
+      "mean_switches_music": 57.6,
+      "mean_switches_env": 68.85
+    }
+  },
+  "blind_paired_comparisons": {
+    "PRIMARY_A_minus_C_10seed": {
+      "overall_mean_diff": 0.001381,
+      "overall_lmo_reweighted_diff": 0.001164,
+      "dropped_max_combo": "env_C1 (+0.002930)",
+      "total_wins_of_10": 9,
+      "pos_seeds_of_10": 10,
+      "seed_overall_mean": 0.001381,
+      "seed_overall_pop_std": 0.000209,
+      "seed_overall_median": 0.001367,
+      "per_seed_overall_diffs": [
+        0.001676,
+        0.001329,
+        0.001261,
+        0.00132,
+        0.001558,
+        0.001404,
+        0.000882,
+        0.001493,
+        0.00133,
+        0.001562
+      ],
+      "s84_3_supported": true,
+      "domains": {
+        "music": {
+          "mean_diff": 0.001574,
+          "rel_pct": 0.503,
+          "median_diff": 0.00171,
+          "lmo_diff": 0.001406,
+          "worst_combo_diff": 0.000563,
+          "wtl": "5/0/0",
+          "wins": 5,
+          "per_combo_diffs": [
+            0.001918,
+            0.001431,
+            0.000563,
+            0.002247,
+            0.00171
+          ]
+        },
+        "env": {
+          "mean_diff": 0.001189,
+          "rel_pct": 0.728,
+          "median_diff": 0.000787,
+          "lmo_diff": 0.000753,
+          "worst_combo_diff": -2.2e-05,
+          "wtl": "4/0/1",
+          "wins": 4,
+          "per_combo_diffs": [
+            0.00293,
+            0.000787,
+            0.000241,
+            0.002008,
+            -2.2e-05
+          ]
+        }
+      }
+    },
+    "PRIMARY_A_minus_DeployC": {
+      "overall_mean_diff": 0.001404,
+      "overall_lmo_reweighted_diff": 0.001168,
+      "dropped_max_combo": "env_C1 (+0.002978)",
+      "total_wins_of_10": 8,
+      "pos_seeds_of_10": 10,
+      "seed_overall_mean": 0.001404,
+      "seed_overall_pop_std": 0.0,
+      "seed_overall_median": 0.001404,
+      "per_seed_overall_diffs": [
+        0.001404,
+        0.001404,
+        0.001404,
+        0.001404,
+        0.001404,
+        0.001404,
+        0.001404,
+        0.001404,
+        0.001404,
+        0.001404
+      ],
+      "s84_3_supported": true,
+      "domains": {
+        "music": {
+          "mean_diff": 0.00172,
+          "rel_pct": 0.55,
+          "median_diff": 0.001439,
+          "lmo_diff": 0.00147,
+          "worst_combo_diff": 0.001217,
+          "wtl": "5/0/0",
+          "wins": 5,
+          "per_combo_diffs": [
+            0.00181,
+            0.001439,
+            0.001217,
+            0.002721,
+            0.001415
+          ]
+        },
+        "env": {
+          "mean_diff": 0.001088,
+          "rel_pct": 0.666,
+          "median_diff": 0.001213,
+          "lmo_diff": 0.000615,
+          "worst_combo_diff": -0.000862,
+          "wtl": "3/0/2",
+          "wins": 3,
+          "per_combo_diffs": [
+            0.002978,
+            0.001213,
+            -0.000862,
+            0.002331,
+            -0.000223
+          ]
+        }
+      }
+    },
+    "Cfrozen_minus_C_10seed": {
+      "overall_mean_diff": 0.004384,
+      "overall_lmo_reweighted_diff": 0.003799,
+      "dropped_max_combo": "music_C4 (+0.009532)",
+      "total_wins_of_10": 10,
+      "pos_seeds_of_10": 10,
+      "seed_overall_mean": 0.004384,
+      "seed_overall_pop_std": 0.002308,
+      "seed_overall_median": 0.003731,
+      "per_seed_overall_diffs": [
+        0.00366,
+        0.005972,
+        0.000999,
+        0.006697,
+        0.007847,
+        0.007399,
+        0.003352,
+        0.003802,
+        0.001854,
+        0.002258
+      ],
+      "s84_3_supported": true,
+      "domains": {
+        "music": {
+          "mean_diff": 0.004854,
+          "rel_pct": 1.535,
+          "median_diff": 0.005162,
+          "lmo_diff": 0.003684,
+          "worst_combo_diff": 0.000225,
+          "wtl": "5/0/0",
+          "wins": 5,
+          "per_combo_diffs": [
+            0.007747,
+            0.001602,
+            0.000225,
+            0.009532,
+            0.005162
+          ]
+        },
+        "env": {
+          "mean_diff": 0.003915,
+          "rel_pct": 2.359,
+          "median_diff": 0.004156,
+          "lmo_diff": 0.00311,
+          "worst_combo_diff": 0.001307,
+          "wtl": "5/0/0",
+          "wins": 5,
+          "per_combo_diffs": [
+            0.004156,
+            0.001986,
+            0.007133,
+            0.001307,
+            0.004993
+          ]
+        }
+      }
+    },
+    "B_minus_C_10seed": {
+      "overall_mean_diff": -0.000324,
+      "overall_lmo_reweighted_diff": -0.000431,
+      "dropped_max_combo": "music_C1 (+0.000876)",
+      "total_wins_of_10": 3,
+      "pos_seeds_of_10": 1,
+      "seed_overall_mean": -0.000324,
+      "seed_overall_pop_std": 0.000529,
+      "seed_overall_median": -0.000379,
+      "per_seed_overall_diffs": [
+        -0.00034,
+        -0.000731,
+        -0.000228,
+        -0.000448,
+        0.000971,
+        -0.000471,
+        -0.001222,
+        -1.8e-05,
+        -0.000363,
+        -0.000394
+      ],
+      "s84_3_supported": false,
+      "domains": {
+        "music": {
+          "mean_diff": 2e-05,
+          "rel_pct": 0.006,
+          "median_diff": -2.7e-05,
+          "lmo_diff": -0.000194,
+          "worst_combo_diff": -0.000433,
+          "wtl": "2/0/3",
+          "wins": 2,
+          "per_combo_diffs": [
+            0.000876,
+            -2.7e-05,
+            -0.000433,
+            1.6e-05,
+            -0.000333
+          ]
+        },
+        "env": {
+          "mean_diff": -0.000669,
+          "rel_pct": -0.414,
+          "median_diff": -0.000809,
+          "lmo_diff": -0.00088,
+          "worst_combo_diff": -0.000993,
+          "wtl": "1/0/4",
+          "wins": 1,
+          "per_combo_diffs": [
+            -0.000957,
+            -0.000993,
+            -0.000809,
+            -0.000763,
+            0.000179
+          ]
+        }
+      }
+    },
+    "D_minus_C_10seed": {
+      "overall_mean_diff": 0.000267,
+      "overall_lmo_reweighted_diff": 0.00013,
+      "dropped_max_combo": "env_C1 (+0.001485)",
+      "total_wins_of_10": 7,
+      "pos_seeds_of_10": 8,
+      "seed_overall_mean": 0.000267,
+      "seed_overall_pop_std": 0.00028,
+      "seed_overall_median": 0.000281,
+      "per_seed_overall_diffs": [
+        0.000496,
+        0.000189,
+        -3.2e-05,
+        4.9e-05,
+        0.00072,
+        0.000134,
+        -0.000236,
+        0.000372,
+        0.000516,
+        0.000466
+      ],
+      "s84_3_supported": true,
+      "domains": {
+        "music": {
+          "mean_diff": 0.000149,
+          "rel_pct": 0.048,
+          "median_diff": 5.3e-05,
+          "lmo_diff": -0.00012,
+          "worst_combo_diff": -0.000645,
+          "wtl": "4/0/1",
+          "wins": 4,
+          "per_combo_diffs": [
+            1e-05,
+            5.3e-05,
+            -0.000645,
+            0.001224,
+            0.000102
+          ]
+        },
+        "env": {
+          "mean_diff": 0.000386,
+          "rel_pct": 0.238,
+          "median_diff": 0.000317,
+          "lmo_diff": 0.000111,
+          "worst_combo_diff": -0.000237,
+          "wtl": "3/0/2",
+          "wins": 3,
+          "per_combo_diffs": [
+            0.001485,
+            -5.1e-05,
+            -0.000237,
+            0.000416,
+            0.000317
+          ]
+        }
+      }
+    },
+    "W10plus_minus_C_10seed": {
+      "overall_mean_diff": 0.003275,
+      "overall_lmo_reweighted_diff": 0.002086,
+      "dropped_max_combo": "music_C4 (+0.013233)",
+      "total_wins_of_10": 9,
+      "pos_seeds_of_10": 10,
+      "seed_overall_mean": 0.003275,
+      "seed_overall_pop_std": 0.000209,
+      "seed_overall_median": 0.00326,
+      "per_seed_overall_diffs": [
+        0.003569,
+        0.003222,
+        0.003154,
+        0.003213,
+        0.003451,
+        0.003297,
+        0.002775,
+        0.003386,
+        0.003223,
+        0.003456
+      ],
+      "s84_3_supported": true,
+      "domains": {
+        "music": {
+          "mean_diff": 0.003726,
+          "rel_pct": 1.183,
+          "median_diff": 0.002438,
+          "lmo_diff": 0.001349,
+          "worst_combo_diff": 1.2e-05,
+          "wtl": "5/0/0",
+          "wins": 5,
+          "per_combo_diffs": [
+            0.002438,
+            0.00031,
+            0.002638,
+            0.013233,
+            1.2e-05
+          ]
+        },
+        "env": {
+          "mean_diff": 0.002823,
+          "rel_pct": 1.713,
+          "median_diff": 0.002578,
+          "lmo_diff": 0.00182,
+          "worst_combo_diff": -0.000156,
+          "wtl": "4/0/1",
+          "wins": 4,
+          "per_combo_diffs": [
+            0.004001,
+            0.006836,
+            0.002578,
+            0.000856,
+            -0.000156
+          ]
+        }
+      }
+    },
+    "Base_minus_C_10seed": {
+      "overall_mean_diff": 0.01375,
+      "overall_lmo_reweighted_diff": 0.010392,
+      "dropped_max_combo": "music_C4 (+0.038715)",
+      "total_wins_of_10": 10,
+      "pos_seeds_of_10": 10,
+      "seed_overall_mean": 0.01375,
+      "seed_overall_pop_std": 0.000209,
+      "seed_overall_median": 0.013736,
+      "per_seed_overall_diffs": [
+        0.014045,
+        0.013697,
+        0.01363,
+        0.013688,
+        0.013926,
+        0.013773,
+        0.013251,
+        0.013861,
+        0.013698,
+        0.013931
+      ],
+      "s84_3_supported": true,
+      "domains": {
+        "music": {
+          "mean_diff": 0.011849,
+          "rel_pct": 3.666,
+          "median_diff": 0.002549,
+          "lmo_diff": 0.005133,
+          "worst_combo_diff": 0.001624,
+          "wtl": "5/0/0",
+          "wins": 5,
+          "per_combo_diffs": [
+            0.002549,
+            0.002084,
+            0.014275,
+            0.038715,
+            0.001624
+          ]
+        },
+        "env": {
+          "mean_diff": 0.015651,
+          "rel_pct": 8.809,
+          "median_diff": 0.013632,
+          "lmo_diff": 0.011867,
+          "worst_combo_diff": 0.000447,
+          "wtl": "5/0/0",
+          "wins": 5,
+          "per_combo_diffs": [
+            0.013632,
+            0.030784,
+            0.019783,
+            0.013607,
+            0.000447
+          ]
+        }
+      }
+    },
+    "Base_minus_DeployC": {
+      "overall_mean_diff": 0.013773,
+      "overall_lmo_reweighted_diff": 0.010374,
+      "dropped_max_combo": "music_C4 (+0.039189)",
+      "total_wins_of_10": 10,
+      "pos_seeds_of_10": 10,
+      "seed_overall_mean": 0.013773,
+      "seed_overall_pop_std": 0.0,
+      "seed_overall_median": 0.013773,
+      "per_seed_overall_diffs": [
+        0.013773,
+        0.013773,
+        0.013773,
+        0.013773,
+        0.013773,
+        0.013773,
+        0.013773,
+        0.013773,
+        0.013773,
+        0.013773
+      ],
+      "s84_3_supported": true,
+      "domains": {
+        "music": {
+          "mean_diff": 0.011996,
+          "rel_pct": 3.711,
+          "median_diff": 0.00244,
+          "lmo_diff": 0.005198,
+          "worst_combo_diff": 0.001329,
+          "wtl": "5/0/0",
+          "wins": 5,
+          "per_combo_diffs": [
+            0.00244,
+            0.002092,
+            0.014929,
+            0.039189,
+            0.001329
+          ]
+        },
+        "env": {
+          "mean_diff": 0.01555,
+          "rel_pct": 8.752,
+          "median_diff": 0.013931,
+          "lmo_diff": 0.011635,
+          "worst_combo_diff": 0.000246,
+          "wtl": "5/0/0",
+          "wins": 5,
+          "per_combo_diffs": [
+            0.013681,
+            0.031211,
+            0.018681,
+            0.013931,
+            0.000246
+          ]
+        }
+      }
+    }
+  },
+  "blind_conditional_windows_A_vs_C": {
+    "music": {
+      "mse_first2s": {
+        "coverage": "19/20",
+        "mse_A": 0.333779,
+        "mse_C_10seed": 0.33595,
+        "A_minus_C_10seed": -0.002171,
+        "rel_red_pct_10seed": -0.65,
+        "mse_DeployC": 0.331917,
+        "A_minus_DeployC": 0.001862,
+        "rel_red_pct_DeployC": 0.558
+      },
+      "mse_after_first2s": {
+        "coverage": "19/20",
+        "mse_A": 0.250287,
+        "mse_C_10seed": 0.247703,
+        "A_minus_C_10seed": 0.002584,
+        "rel_red_pct_10seed": 1.032,
+        "mse_DeployC": 0.24775,
+        "A_minus_DeployC": 0.002537,
+        "rel_red_pct_DeployC": 1.014
+      },
+      "mse_p02": {
+        "coverage": "20/20",
+        "mse_A": 0.21072,
+        "mse_C_10seed": 0.210561,
+        "A_minus_C_10seed": 0.000159,
+        "rel_red_pct_10seed": 0.076,
+        "mse_DeployC": 0.210381,
+        "A_minus_DeployC": 0.000339,
+        "rel_red_pct_DeployC": 0.161
+      },
+      "mse_out_life": {
+        "coverage": "20/20",
+        "mse_A": 0.312944,
+        "mse_C_10seed": 0.31137,
+        "A_minus_C_10seed": 0.001574,
+        "rel_red_pct_10seed": 0.503,
+        "mse_DeployC": 0.311224,
+        "A_minus_DeployC": 0.00172,
+        "rel_red_pct_DeployC": 0.55
+      }
+    },
+    "env": {
+      "mse_first2s": {
+        "coverage": "20/20",
+        "mse_A": 0.135135,
+        "mse_C_10seed": 0.127942,
+        "A_minus_C_10seed": 0.007193,
+        "rel_red_pct_10seed": 5.323,
+        "mse_DeployC": 0.129827,
+        "A_minus_DeployC": 0.005308,
+        "rel_red_pct_DeployC": 3.928
+      },
+      "mse_after_first2s": {
+        "coverage": "20/20",
+        "mse_A": 0.149074,
+        "mse_C_10seed": 0.14772,
+        "A_minus_C_10seed": 0.001354,
+        "rel_red_pct_10seed": 0.908,
+        "mse_DeployC": 0.147734,
+        "A_minus_DeployC": 0.00134,
+        "rel_red_pct_DeployC": 0.899
+      },
+      "mse_p02": {
+        "coverage": "20/20",
+        "mse_A": 0.155711,
+        "mse_C_10seed": 0.161114,
+        "A_minus_C_10seed": -0.005403,
+        "rel_red_pct_10seed": -3.47,
+        "mse_DeployC": 0.161291,
+        "A_minus_DeployC": -0.005579,
+        "rel_red_pct_DeployC": -3.583
+      },
+      "mse_out_life": {
+        "coverage": "20/20",
+        "mse_A": 0.163199,
+        "mse_C_10seed": 0.162011,
+        "A_minus_C_10seed": 0.001189,
+        "rel_red_pct_10seed": 0.728,
+        "mse_DeployC": 0.162112,
+        "A_minus_DeployC": 0.001088,
+        "rel_red_pct_DeployC": 0.666
+      }
+    }
+  },
+  "blind_per_combo_table": {
+    "music": [
+      {
+        "combo_id": "s84_music_blind_C1",
+        "base": 0.478978,
+        "W10_plus_saved": 0.478867,
+        "A": 0.478348,
+        "B_10seed": 0.477306,
+        "C_frozen_10seed": 0.484176,
+        "D_10seed": 0.476439,
+        "C_10seed": 0.476429,
+        "deploy_C": 0.476538
+      },
+      {
+        "combo_id": "s84_music_blind_C2",
+        "base": 0.197135,
+        "W10_plus_saved": 0.195361,
+        "A": 0.196482,
+        "B_10seed": 0.195023,
+        "C_frozen_10seed": 0.196653,
+        "D_10seed": 0.195104,
+        "C_10seed": 0.195051,
+        "deploy_C": 0.195042
+      },
+      {
+        "combo_id": "s84_music_blind_C3",
+        "base": 0.351813,
+        "W10_plus_saved": 0.340177,
+        "A": 0.338102,
+        "B_10seed": 0.337106,
+        "C_frozen_10seed": 0.337764,
+        "D_10seed": 0.336894,
+        "C_10seed": 0.337539,
+        "deploy_C": 0.336885
+      },
+      {
+        "combo_id": "s84_music_blind_C4",
+        "base": 0.396694,
+        "W10_plus_saved": 0.371212,
+        "A": 0.360226,
+        "B_10seed": 0.357995,
+        "C_frozen_10seed": 0.367511,
+        "D_10seed": 0.359203,
+        "C_10seed": 0.357979,
+        "deploy_C": 0.357505
+      },
+      {
+        "combo_id": "s84_music_blind_C5",
+        "base": 0.191476,
+        "W10_plus_saved": 0.189864,
+        "A": 0.191563,
+        "B_10seed": 0.189519,
+        "C_frozen_10seed": 0.195015,
+        "D_10seed": 0.189954,
+        "C_10seed": 0.189852,
+        "deploy_C": 0.190147
+      }
+    ],
+    "env": [
+      {
+        "combo_id": "s84_env_blind_C1",
+        "base": 0.243055,
+        "W10_plus_saved": 0.233424,
+        "A": 0.232352,
+        "B_10seed": 0.228466,
+        "C_frozen_10seed": 0.233578,
+        "D_10seed": 0.230908,
+        "C_10seed": 0.229423,
+        "deploy_C": 0.229374
+      },
+      {
+        "combo_id": "s84_env_blind_C2",
+        "base": 0.204339,
+        "W10_plus_saved": 0.18039,
+        "A": 0.174342,
+        "B_10seed": 0.172561,
+        "C_frozen_10seed": 0.17554,
+        "D_10seed": 0.173504,
+        "C_10seed": 0.173555,
+        "deploy_C": 0.173128
+      },
+      {
+        "combo_id": "s84_env_blind_C3",
+        "base": 0.17246,
+        "W10_plus_saved": 0.155255,
+        "A": 0.152918,
+        "B_10seed": 0.151868,
+        "C_frozen_10seed": 0.15981,
+        "D_10seed": 0.15244,
+        "C_10seed": 0.152677,
+        "deploy_C": 0.15378
+      },
+      {
+        "combo_id": "s84_env_blind_C4",
+        "base": 0.141055,
+        "W10_plus_saved": 0.128304,
+        "A": 0.129456,
+        "B_10seed": 0.126685,
+        "C_frozen_10seed": 0.128754,
+        "D_10seed": 0.127864,
+        "C_10seed": 0.127448,
+        "deploy_C": 0.127125
+      },
+      {
+        "combo_id": "s84_env_blind_C5",
+        "base": 0.127397,
+        "W10_plus_saved": 0.126794,
+        "A": 0.126928,
+        "B_10seed": 0.127129,
+        "C_frozen_10seed": 0.131943,
+        "D_10seed": 0.127267,
+        "C_10seed": 0.12695,
+        "deploy_C": 0.127151
+      }
+    ]
+  }
+}

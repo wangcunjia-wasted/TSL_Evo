@@ -1,0 +1,2073 @@
+{
+  "rep": 0,
+  "panel_seed": 310001000,
+  "birth_frames": 1024000,
+  "rows": [
+    {
+      "g": 0,
+      "z": 0,
+      "price": 0.35,
+      "archive": {
+        "opens": 0.4109375,
+        "overlap": {
+          "early": [
+            71,
+            27,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "late": [
+            73,
+            18,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 0,
+        "claimed": 52,
+        "food": 196,
+        "lives": 4,
+        "80": {
+          "net": -0.959453125,
+          "over_silence": 0.04054687499999998,
+          "alive": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 4,
+          "alive_count": 0,
+          "beats_silence": 3
+        },
+        "36": {
+          "net": -0.959453125,
+          "over_silence": 0.04054687499999998,
+          "alive": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 4,
+          "alive_count": 0,
+          "beats_silence": 3
+        }
+      },
+      "panel": {
+        "opens": 0.4121875,
+        "overlap": {
+          "early": [
+            132,
+            70,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "late": [
+            177,
+            23,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 0,
+        "claimed": 105,
+        "food": 414,
+        "lives": 8,
+        "80": {
+          "net": -0.961453125,
+          "over_silence": 0.03854687499999998,
+          "alive": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "extinct": 7,
+          "alive_count": 1,
+          "beats_silence": 2
+        },
+        "36": {
+          "net": -0.961453125,
+          "over_silence": 0.03854687499999998,
+          "alive": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "extinct": 7,
+          "alive_count": 1,
+          "beats_silence": 2
+        }
+      },
+      "sha256": "d4e5c619a835daa1723703d43734d74533f8e2d155bcadbeb6d9861ccecf438c",
+      "train_seed": 41100000
+    },
+    {
+      "g": 0,
+      "z": 1,
+      "price": 0.55,
+      "archive": {
+        "opens": 0.344375,
+        "overlap": {
+          "early": [
+            92,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "late": [
+            91,
+            8,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 0,
+        "claimed": 14,
+        "food": 197,
+        "lives": 4,
+        "80": {
+          "net": -1.14253125,
+          "over_silence": -0.14253125,
+          "alive": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 4,
+          "alive_count": 0,
+          "beats_silence": 0
+        },
+        "36": {
+          "net": -1.14253125,
+          "over_silence": -0.14253125,
+          "alive": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 4,
+          "alive_count": 0,
+          "beats_silence": 0
+        }
+      },
+      "panel": {
+        "opens": 0.386875,
+        "overlap": {
+          "early": [
+            200,
+            11,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "late": [
+            192,
+            10,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 0,
+        "claimed": 22,
+        "food": 414,
+        "lives": 8,
+        "80": {
+          "net": -1.17528125,
+          "over_silence": -0.17528125000000006,
+          "alive": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 8,
+          "alive_count": 0,
+          "beats_silence": 0
+        },
+        "36": {
+          "net": -1.17528125,
+          "over_silence": -0.17528125000000006,
+          "alive": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 8,
+          "alive_count": 0,
+          "beats_silence": 0
+        }
+      },
+      "sha256": "d4e5c619a835daa1723703d43734d74533f8e2d155bcadbeb6d9861ccecf438c",
+      "train_seed": 41110000
+    },
+    {
+      "g": 0,
+      "z": 2,
+      "price": 1.1,
+      "archive": {
+        "opens": 0.344375,
+        "overlap": {
+          "early": [
+            84,
+            9,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "late": [
+            87,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 0,
+        "claimed": 16,
+        "food": 187,
+        "lives": 4,
+        "80": {
+          "net": -1.3225625,
+          "over_silence": -0.3225625000000001,
+          "alive": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 4,
+          "alive_count": 0,
+          "beats_silence": 0
+        },
+        "36": {
+          "net": -1.3225625,
+          "over_silence": -0.3225625000000001,
+          "alive": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 4,
+          "alive_count": 0,
+          "beats_silence": 0
+        }
+      },
+      "panel": {
+        "opens": 0.35953125,
+        "overlap": {
+          "early": [
+            188,
+            21,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "late": [
+            186,
+            16,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 0,
+        "claimed": 40,
+        "food": 414,
+        "lives": 8,
+        "80": {
+          "net": -1.326734375,
+          "over_silence": -0.326734375,
+          "alive": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 8,
+          "alive_count": 0,
+          "beats_silence": 0
+        },
+        "36": {
+          "net": -1.326734375,
+          "over_silence": -0.326734375,
+          "alive": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 8,
+          "alive_count": 0,
+          "beats_silence": 0
+        }
+      },
+      "sha256": "d4e5c619a835daa1723703d43734d74533f8e2d155bcadbeb6d9861ccecf438c",
+      "train_seed": 41120000
+    },
+    {
+      "g": 0,
+      "z": 3,
+      "price": 2.0,
+      "archive": {
+        "opens": 0.2903125,
+        "overlap": {
+          "early": [
+            88,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "late": [
+            89,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 0,
+        "claimed": 5,
+        "food": 182,
+        "lives": 4,
+        "80": {
+          "net": -1.565,
+          "over_silence": -0.565,
+          "alive": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 4,
+          "alive_count": 0,
+          "beats_silence": 0
+        },
+        "36": {
+          "net": -1.565,
+          "over_silence": -0.565,
+          "alive": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 4,
+          "alive_count": 0,
+          "beats_silence": 0
+        }
+      },
+      "panel": {
+        "opens": 0.2903125,
+        "overlap": {
+          "early": [
+            209,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "late": [
+            197,
+            5,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 0,
+        "claimed": 8,
+        "food": 414,
+        "lives": 8,
+        "80": {
+          "net": -1.565,
+          "over_silence": -0.565,
+          "alive": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 8,
+          "alive_count": 0,
+          "beats_silence": 0
+        },
+        "36": {
+          "net": -1.565,
+          "over_silence": -0.565,
+          "alive": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 8,
+          "alive_count": 0,
+          "beats_silence": 0
+        }
+      },
+      "sha256": "d4e5c619a835daa1723703d43734d74533f8e2d155bcadbeb6d9861ccecf438c",
+      "train_seed": 41130000
+    },
+    {
+      "g": 40,
+      "z": 0,
+      "price": 0.35,
+      "archive": {
+        "opens": 0.6075,
+        "overlap": {
+          "early": [
+            7,
+            2,
+            4,
+            1,
+            3,
+            3,
+            2,
+            7,
+            82
+          ],
+          "late": [
+            101,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 98,
+        "claimed": 106,
+        "food": 214,
+        "lives": 4,
+        "80": {
+          "net": 1.17175,
+          "over_silence": 2.1717500000000003,
+          "alive": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "extinct": 0,
+          "alive_count": 32,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -0.06325,
+          "over_silence": 0.93675,
+          "alive": [
+            1,
+            8,
+            7,
+            8
+          ],
+          "extinct": 0,
+          "alive_count": 24,
+          "beats_silence": 8
+        }
+      },
+      "panel": {
+        "opens": 0.59140625,
+        "overlap": {
+          "early": [
+            11,
+            5,
+            6,
+            1,
+            10,
+            8,
+            0,
+            10,
+            160
+          ],
+          "late": [
+            197,
+            0,
+            3,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "crowded": 190,
+        "claimed": 206,
+        "food": 414,
+        "lives": 8,
+        "80": {
+          "net": 1.0898828125,
+          "over_silence": 2.0898828125,
+          "alive": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "extinct": 0,
+          "alive_count": 64,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -0.0929296875,
+          "over_silence": 0.9070703125,
+          "alive": [
+            5,
+            7,
+            0,
+            7,
+            5,
+            5,
+            8,
+            4
+          ],
+          "extinct": 1,
+          "alive_count": 41,
+          "beats_silence": 8
+        }
+      },
+      "sha256": "a6d9fcc28985b52beae572a0652e2f1ba6b8cb4ecacad0ffcca2d3a378a9451d",
+      "train_seed": 41100040
+    },
+    {
+      "g": 40,
+      "z": 1,
+      "price": 0.55,
+      "archive": {
+        "opens": 0.5696875,
+        "overlap": {
+          "early": [
+            58,
+            16,
+            8,
+            3,
+            7,
+            4,
+            7,
+            3,
+            17
+          ],
+          "late": [
+            99,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "crowded": 40,
+        "claimed": 68,
+        "food": 225,
+        "lives": 4,
+        "80": {
+          "net": -0.369578125,
+          "over_silence": 0.630421875,
+          "alive": [
+            1,
+            0,
+            3,
+            0
+          ],
+          "extinct": 2,
+          "alive_count": 4,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -0.728953125,
+          "over_silence": 0.271046875,
+          "alive": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 4,
+          "alive_count": 0,
+          "beats_silence": 8
+        }
+      },
+      "panel": {
+        "opens": 0.5571875,
+        "overlap": {
+          "early": [
+            101,
+            19,
+            18,
+            6,
+            6,
+            8,
+            11,
+            20,
+            22
+          ],
+          "late": [
+            193,
+            5,
+            1,
+            0,
+            0,
+            1,
+            3,
+            0,
+            0
+          ]
+        },
+        "crowded": 71,
+        "claimed": 120,
+        "food": 414,
+        "lives": 8,
+        "80": {
+          "net": -0.448640625,
+          "over_silence": 0.551359375,
+          "alive": [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            7,
+            0
+          ],
+          "extinct": 6,
+          "alive_count": 11,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -0.782078125,
+          "over_silence": 0.21792187500000004,
+          "alive": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "extinct": 6,
+          "alive_count": 4,
+          "beats_silence": 8
+        }
+      },
+      "sha256": "a6d9fcc28985b52beae572a0652e2f1ba6b8cb4ecacad0ffcca2d3a378a9451d",
+      "train_seed": 41110040
+    },
+    {
+      "g": 40,
+      "z": 2,
+      "price": 1.1,
+      "archive": {
+        "opens": 0.328125,
+        "overlap": {
+          "early": [
+            57,
+            13,
+            5,
+            5,
+            11,
+            2,
+            1,
+            4,
+            10
+          ],
+          "late": [
+            83,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 29,
+        "claimed": 53,
+        "food": 193,
+        "lives": 4,
+        "80": {
+          "net": -0.7015625,
+          "over_silence": 0.2984375,
+          "alive": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 4,
+          "alive_count": 0,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -0.9128125,
+          "over_silence": 0.08718749999999997,
+          "alive": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 4,
+          "alive_count": 0,
+          "beats_silence": 8
+        }
+      },
+      "panel": {
+        "opens": 0.33609375,
+        "overlap": {
+          "early": [
+            115,
+            21,
+            6,
+            5,
+            22,
+            14,
+            4,
+            10,
+            14
+          ],
+          "late": [
+            199,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "crowded": 65,
+        "claimed": 100,
+        "food": 414,
+        "lives": 8,
+        "80": {
+          "net": -0.707203125,
+          "over_silence": 0.29279687499999996,
+          "alive": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "extinct": 7,
+          "alive_count": 1,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -0.919703125,
+          "over_silence": 0.08029687500000005,
+          "alive": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "extinct": 7,
+          "alive_count": 1,
+          "beats_silence": 6
+        }
+      },
+      "sha256": "a6d9fcc28985b52beae572a0652e2f1ba6b8cb4ecacad0ffcca2d3a378a9451d",
+      "train_seed": 41120040
+    },
+    {
+      "g": 40,
+      "z": 3,
+      "price": 2.0,
+      "archive": {
+        "opens": 0.115625,
+        "overlap": {
+          "early": [
+            58,
+            18,
+            12,
+            2,
+            4,
+            3,
+            1,
+            0,
+            1
+          ],
+          "late": [
+            101,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 9,
+        "claimed": 41,
+        "food": 200,
+        "lives": 4,
+        "80": {
+          "net": -0.940625,
+          "over_silence": 0.059374999999999956,
+          "alive": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 4,
+          "alive_count": 0,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -0.98,
+          "over_silence": 0.020000000000000018,
+          "alive": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 4,
+          "alive_count": 0,
+          "beats_silence": 5
+        }
+      },
+      "panel": {
+        "opens": 0.12703125,
+        "overlap": {
+          "early": [
+            136,
+            34,
+            15,
+            11,
+            5,
+            3,
+            4,
+            2,
+            1
+          ],
+          "late": [
+            201,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 15,
+        "claimed": 77,
+        "food": 414,
+        "lives": 8,
+        "80": {
+          "net": -0.9728125,
+          "over_silence": 0.02718750000000003,
+          "alive": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 8,
+          "alive_count": 0,
+          "beats_silence": 6
+        },
+        "36": {
+          "net": -1.015,
+          "over_silence": -0.014999999999999902,
+          "alive": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 8,
+          "alive_count": 0,
+          "beats_silence": 1
+        }
+      },
+      "sha256": "a6d9fcc28985b52beae572a0652e2f1ba6b8cb4ecacad0ffcca2d3a378a9451d",
+      "train_seed": 41130040
+    },
+    {
+      "g": 80,
+      "z": 0,
+      "price": 0.35,
+      "archive": {
+        "opens": 0.7296875,
+        "overlap": {
+          "early": [
+            7,
+            4,
+            1,
+            1,
+            1,
+            1,
+            4,
+            5,
+            61
+          ],
+          "late": [
+            104,
+            4,
+            1,
+            0,
+            0,
+            1,
+            0,
+            2,
+            2
+          ]
+        },
+        "crowded": 77,
+        "claimed": 88,
+        "food": 199,
+        "lives": 4,
+        "80": {
+          "net": 0.638359375,
+          "over_silence": 1.6383593749999998,
+          "alive": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "extinct": 0,
+          "alive_count": 32,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -0.342265625,
+          "over_silence": 0.657734375,
+          "alive": [
+            0,
+            6,
+            4,
+            0
+          ],
+          "extinct": 2,
+          "alive_count": 10,
+          "beats_silence": 8
+        }
+      },
+      "panel": {
+        "opens": 0.77453125,
+        "overlap": {
+          "early": [
+            9,
+            8,
+            1,
+            5,
+            3,
+            5,
+            2,
+            7,
+            171
+          ],
+          "late": [
+            195,
+            0,
+            3,
+            0,
+            1,
+            1,
+            0,
+            2,
+            1
+          ]
+        },
+        "crowded": 193,
+        "claimed": 210,
+        "food": 414,
+        "lives": 8,
+        "80": {
+          "net": 1.1164140625,
+          "over_silence": 2.1164140625,
+          "alive": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "extinct": 0,
+          "alive_count": 64,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -0.1370234375,
+          "over_silence": 0.8629765625,
+          "alive": [
+            4,
+            5,
+            1,
+            6,
+            5,
+            7,
+            8,
+            6
+          ],
+          "extinct": 0,
+          "alive_count": 42,
+          "beats_silence": 8
+        }
+      },
+      "sha256": "de20315733419933bdfc882ed3b6b51b331e37a31d9e3af307acfb263b83cb9b",
+      "train_seed": 41100080
+    },
+    {
+      "g": 80,
+      "z": 1,
+      "price": 0.55,
+      "archive": {
+        "opens": 0.42,
+        "overlap": {
+          "early": [
+            33,
+            7,
+            8,
+            5,
+            4,
+            3,
+            8,
+            5,
+            27
+          ],
+          "late": [
+            109,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 47,
+        "claimed": 68,
+        "food": 210,
+        "lives": 4,
+        "80": {
+          "net": -0.077875,
+          "over_silence": 0.922125,
+          "alive": [
+            0,
+            8,
+            3,
+            0
+          ],
+          "extinct": 2,
+          "alive_count": 11,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -0.580375,
+          "over_silence": 0.419625,
+          "alive": [
+            0,
+            2,
+            0,
+            0
+          ],
+          "extinct": 3,
+          "alive_count": 2,
+          "beats_silence": 8
+        }
+      },
+      "panel": {
+        "opens": 0.485625,
+        "overlap": {
+          "early": [
+            79,
+            16,
+            18,
+            15,
+            12,
+            1,
+            7,
+            19,
+            44
+          ],
+          "late": [
+            201,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 83,
+        "claimed": 134,
+        "food": 414,
+        "lives": 8,
+        "80": {
+          "net": -0.20459375,
+          "over_silence": 0.79540625,
+          "alive": [
+            2,
+            7,
+            0,
+            0,
+            0,
+            0,
+            8,
+            0
+          ],
+          "extinct": 5,
+          "alive_count": 17,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -0.64396875,
+          "over_silence": 0.35603125,
+          "alive": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "extinct": 6,
+          "alive_count": 5,
+          "beats_silence": 8
+        }
+      },
+      "sha256": "de20315733419933bdfc882ed3b6b51b331e37a31d9e3af307acfb263b83cb9b",
+      "train_seed": 41110080
+    },
+    {
+      "g": 80,
+      "z": 2,
+      "price": 1.1,
+      "archive": {
+        "opens": 0.3146875,
+        "overlap": {
+          "early": [
+            30,
+            10,
+            6,
+            4,
+            7,
+            5,
+            6,
+            6,
+            15
+          ],
+          "late": [
+            99,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 39,
+        "claimed": 61,
+        "food": 190,
+        "lives": 4,
+        "80": {
+          "net": -0.44615625,
+          "over_silence": 0.55384375,
+          "alive": [
+            0,
+            2,
+            0,
+            3
+          ],
+          "extinct": 2,
+          "alive_count": 5,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -0.79178125,
+          "over_silence": 0.20821875,
+          "alive": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "extinct": 3,
+          "alive_count": 1,
+          "beats_silence": 8
+        }
+      },
+      "panel": {
+        "opens": 0.31296875,
+        "overlap": {
+          "early": [
+            83,
+            27,
+            16,
+            14,
+            7,
+            12,
+            7,
+            16,
+            29
+          ],
+          "late": [
+            201,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 72,
+        "claimed": 130,
+        "food": 414,
+        "lives": 8,
+        "80": {
+          "net": -0.438015625,
+          "over_silence": 0.561984375,
+          "alive": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          "extinct": 5,
+          "alive_count": 4,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -0.779890625,
+          "over_silence": 0.22010937500000005,
+          "alive": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          "extinct": 6,
+          "alive_count": 3,
+          "beats_silence": 8
+        }
+      },
+      "sha256": "de20315733419933bdfc882ed3b6b51b331e37a31d9e3af307acfb263b83cb9b",
+      "train_seed": 41120080
+    },
+    {
+      "g": 80,
+      "z": 3,
+      "price": 2.0,
+      "archive": {
+        "opens": 0.2809375,
+        "overlap": {
+          "early": [
+            47,
+            4,
+            3,
+            2,
+            1,
+            2,
+            3,
+            11,
+            28
+          ],
+          "late": [
+            97,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 45,
+        "claimed": 54,
+        "food": 198,
+        "lives": 4,
+        "80": {
+          "net": -0.47125,
+          "over_silence": 0.52875,
+          "alive": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 4,
+          "alive_count": 0,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -1.005625,
+          "over_silence": -0.005624999999999991,
+          "alive": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 4,
+          "alive_count": 0,
+          "beats_silence": 3
+        }
+      },
+      "panel": {
+        "opens": 0.26734375,
+        "overlap": {
+          "early": [
+            109,
+            7,
+            13,
+            11,
+            1,
+            3,
+            8,
+            17,
+            42
+          ],
+          "late": [
+            203,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 71,
+        "claimed": 102,
+        "food": 414,
+        "lives": 8,
+        "80": {
+          "net": -0.6159375,
+          "over_silence": 0.3840625,
+          "alive": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "extinct": 7,
+          "alive_count": 3,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -1.0321875,
+          "over_silence": -0.032187500000000036,
+          "alive": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "extinct": 7,
+          "alive_count": 1,
+          "beats_silence": 2
+        }
+      },
+      "sha256": "de20315733419933bdfc882ed3b6b51b331e37a31d9e3af307acfb263b83cb9b",
+      "train_seed": 41130080
+    },
+    {
+      "g": 240,
+      "z": 0,
+      "price": 0.35,
+      "archive": {
+        "opens": 0.328125,
+        "overlap": {
+          "early": [
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            5,
+            99
+          ],
+          "late": [
+            99,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 105,
+        "claimed": 108,
+        "food": 207,
+        "lives": 4,
+        "80": {
+          "net": 1.49765625,
+          "over_silence": 2.49765625,
+          "alive": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "extinct": 0,
+          "alive_count": 32,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": 0.07890625,
+          "over_silence": 1.07890625,
+          "alive": [
+            6,
+            8,
+            8,
+            8
+          ],
+          "extinct": 0,
+          "alive_count": 30,
+          "beats_silence": 8
+        }
+      },
+      "panel": {
+        "opens": 0.33046875,
+        "overlap": {
+          "early": [
+            0,
+            3,
+            2,
+            2,
+            2,
+            0,
+            0,
+            7,
+            195
+          ],
+          "late": [
+            203,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 204,
+        "claimed": 211,
+        "food": 414,
+        "lives": 8,
+        "80": {
+          "net": 1.4312109375,
+          "over_silence": 2.4312109375,
+          "alive": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "extinct": 0,
+          "alive_count": 64,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": 0.0521484375,
+          "over_silence": 1.0521484375,
+          "alive": [
+            8,
+            8,
+            0,
+            8,
+            5,
+            8,
+            8,
+            8
+          ],
+          "extinct": 1,
+          "alive_count": 53,
+          "beats_silence": 8
+        }
+      },
+      "sha256": "5af2399b2b1597739754ecf1b47df8211cda897ae9967141e2e9cba293fbfb2b",
+      "train_seed": 41100240
+    },
+    {
+      "g": 240,
+      "z": 1,
+      "price": 0.55,
+      "archive": {
+        "opens": 0.5134375,
+        "overlap": {
+          "early": [
+            8,
+            6,
+            3,
+            3,
+            2,
+            0,
+            2,
+            5,
+            64
+          ],
+          "late": [
+            102,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 73,
+        "claimed": 85,
+        "food": 195,
+        "lives": 4,
+        "80": {
+          "net": 0.555109375,
+          "over_silence": 1.555109375,
+          "alive": [
+            1,
+            8,
+            8,
+            8
+          ],
+          "extinct": 0,
+          "alive_count": 25,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -0.395515625,
+          "over_silence": 0.604484375,
+          "alive": [
+            1,
+            0,
+            3,
+            4
+          ],
+          "extinct": 1,
+          "alive_count": 8,
+          "beats_silence": 8
+        }
+      },
+      "panel": {
+        "opens": 0.56546875,
+        "overlap": {
+          "early": [
+            32,
+            11,
+            7,
+            7,
+            6,
+            10,
+            6,
+            10,
+            122
+          ],
+          "late": [
+            202,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 154,
+        "claimed": 180,
+        "food": 414,
+        "lives": 8,
+        "80": {
+          "net": 0.5686796875,
+          "over_silence": 1.5686796875,
+          "alive": [
+            8,
+            8,
+            3,
+            8,
+            8,
+            8,
+            8,
+            7
+          ],
+          "extinct": 0,
+          "alive_count": 58,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -0.3713203125,
+          "over_silence": 0.6286796875,
+          "alive": [
+            5,
+            0,
+            3,
+            2,
+            1,
+            3,
+            8,
+            3
+          ],
+          "extinct": 1,
+          "alive_count": 25,
+          "beats_silence": 8
+        }
+      },
+      "sha256": "5af2399b2b1597739754ecf1b47df8211cda897ae9967141e2e9cba293fbfb2b",
+      "train_seed": 41110240
+    },
+    {
+      "g": 240,
+      "z": 2,
+      "price": 1.1,
+      "archive": {
+        "opens": 0.3734375,
+        "overlap": {
+          "early": [
+            14,
+            8,
+            7,
+            1,
+            0,
+            3,
+            0,
+            2,
+            47
+          ],
+          "late": [
+            106,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 52,
+        "claimed": 68,
+        "food": 188,
+        "lives": 4,
+        "80": {
+          "net": -0.06703125,
+          "over_silence": 0.93296875,
+          "alive": [
+            0,
+            7,
+            0,
+            0
+          ],
+          "extinct": 3,
+          "alive_count": 7,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -0.74765625,
+          "over_silence": 0.25234375,
+          "alive": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "extinct": 4,
+          "alive_count": 0,
+          "beats_silence": 8
+        }
+      },
+      "panel": {
+        "opens": 0.4271875,
+        "overlap": {
+          "early": [
+            32,
+            15,
+            11,
+            5,
+            3,
+            8,
+            6,
+            11,
+            120
+          ],
+          "late": [
+            202,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 148,
+        "claimed": 180,
+        "food": 414,
+        "lives": 8,
+        "80": {
+          "net": 0.37071875,
+          "over_silence": 1.37071875,
+          "alive": [
+            8,
+            7,
+            0,
+            7,
+            8,
+            7,
+            8,
+            5
+          ],
+          "extinct": 1,
+          "alive_count": 50,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -0.55459375,
+          "over_silence": 0.44540625,
+          "alive": [
+            5,
+            0,
+            0,
+            1,
+            0,
+            1,
+            5,
+            0
+          ],
+          "extinct": 4,
+          "alive_count": 12,
+          "beats_silence": 8
+        }
+      },
+      "sha256": "5af2399b2b1597739754ecf1b47df8211cda897ae9967141e2e9cba293fbfb2b",
+      "train_seed": 41120240
+    },
+    {
+      "g": 240,
+      "z": 3,
+      "price": 2.0,
+      "archive": {
+        "opens": 0.2975,
+        "overlap": {
+          "early": [
+            8,
+            5,
+            3,
+            0,
+            1,
+            3,
+            2,
+            10,
+            72
+          ],
+          "late": [
+            94,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 88,
+        "claimed": 96,
+        "food": 198,
+        "lives": 4,
+        "80": {
+          "net": 0.555,
+          "over_silence": 1.5550000000000002,
+          "alive": [
+            8,
+            8,
+            6,
+            7
+          ],
+          "extinct": 0,
+          "alive_count": 29,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -0.570625,
+          "over_silence": 0.42937499999999995,
+          "alive": [
+            0,
+            4,
+            0,
+            3
+          ],
+          "extinct": 2,
+          "alive_count": 7,
+          "beats_silence": 8
+        }
+      },
+      "panel": {
+        "opens": 0.31265625,
+        "overlap": {
+          "early": [
+            20,
+            4,
+            1,
+            5,
+            3,
+            5,
+            2,
+            9,
+            162
+          ],
+          "late": [
+            203,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "crowded": 181,
+        "claimed": 191,
+        "food": 414,
+        "lives": 8,
+        "80": {
+          "net": 0.6075,
+          "over_silence": 1.6075,
+          "alive": [
+            8,
+            8,
+            0,
+            8,
+            8,
+            8,
+            8,
+            7
+          ],
+          "extinct": 1,
+          "alive_count": 55,
+          "beats_silence": 8
+        },
+        "36": {
+          "net": -0.574375,
+          "over_silence": 0.42562500000000003,
+          "alive": [
+            0,
+            1,
+            0,
+            3,
+            0,
+            2,
+            4,
+            0
+          ],
+          "extinct": 4,
+          "alive_count": 10,
+          "beats_silence": 8
+        }
+      },
+      "sha256": "5af2399b2b1597739754ecf1b47df8211cda897ae9967141e2e9cba293fbfb2b",
+      "train_seed": 41130240
+    }
+  ],
+  "physics": "bb3088733da8c542e8dd1f88726b4299aab06d35800c994622c15ad928e2b137",
+  "code": "9940c9a75d1b5697ec301a394c196b4d8b97424299f2fdde448d05f9fb96499d"
+}

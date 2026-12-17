@@ -1,0 +1,84 @@
+{
+  "all_passed": true,
+  "tests": {
+    "1_zero_settlement_invariance": {
+      "pass": true,
+      "n_batches_final": 0,
+      "alpha_final": 1.0
+    },
+    "2_multicand_delay_and_parity": {
+      "pass": true,
+      "multi_cand_frame_verified": true,
+      "streams": {
+        "music_dev_01": {
+          "max_cands_in_frame": 1,
+          "first_avail_frame": 525,
+          "modes": {
+            "const_1": {
+              "mse_diff": 0.0,
+              "dec_diffs": 0,
+              "n_batches_final": 367
+            },
+            "const_0": {
+              "mse_diff": 0.0,
+              "dec_diffs": 0,
+              "n_batches_final": 367
+            },
+            "decay_0999": {
+              "mse_diff": 0.0,
+              "dec_diffs": 0,
+              "n_batches_final": 367
+            }
+          }
+        },
+        "demand_01_241s": {
+          "max_cands_in_frame": 1,
+          "first_avail_frame": 58,
+          "modes": {
+            "const_1": {
+              "mse_diff": 0.0,
+              "dec_diffs": 0,
+              "n_batches_final": 2588
+            },
+            "const_0": {
+              "mse_diff": 0.0,
+              "dec_diffs": 0,
+              "n_batches_final": 2588
+            },
+            "decay_0999": {
+              "mse_diff": 0.0,
+              "dec_diffs": 0,
+              "n_batches_final": 2588
+            }
+          }
+        },
+        "s88_music_T1_ST_multicand": {
+          "max_cands_in_frame": 9,
+          "first_avail_frame": 223,
+          "modes": {
+            "const_1": {
+              "mse_diff": 0.0,
+              "dec_diffs": 0,
+              "n_batches_final": 5719
+            },
+            "const_0": {
+              "mse_diff": 0.0,
+              "dec_diffs": 0,
+              "n_batches_final": 5719
+            },
+            "decay_0999": {
+              "mse_diff": 0.0,
+              "dec_diffs": 0,
+              "n_batches_final": 5719
+            }
+          }
+        }
+      }
+    },
+    "3_causal_horizon5_perturbation": {
+      "pass": true,
+      "t_cut": 1000,
+      "causal_diffs": 0
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+ "identifier": "noaa-pmel-acoustics-a53jd33calving-3x",
+ "creator": "NOAA PMEL Acoustics Program",
+ "date": null,
+ "title": "Glacier calving recorded on hydrophone, station A53 (3x playback)",
+ "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "description": "Glacier calving recorded on hydrophone, station A53 (3x playback).\n\nABOUT\nRecording from the NOAA Pacific Marine Environmental Laboratory (PMEL)\nAcoustics Program sound library. Linked from PMEL's own pages:\nPMEL Acoustics Program sound library\n\nSOURCE (original)\nhttps://www.pmel.noaa.gov/acoustics/sounds/A53JD33Calving_3x.wav\n\nPROVENANCE (this copy)\nMirrored from the live NOAA PMEL Acoustics Program website (https://www.pmel.noaa.gov/acoustics/sounds/A53JD33Calving_3x.wav, fetched 2026-09-29). Bit-exact copy; no processing applied. Note: No story page links this file; title derived from filename (calving event, station A53, 3x playback speed).\n\nCREDIT\nNOAA PMEL Acoustics Program\n\nRIGHTS\nPublic domain (U.S. Government work, 17 U.S.C. sec. 105). Per the PMEL\nAcoustics Program (policy verified 2026-09-27/29): information presented\non the PMEL Acoustics Program webpage is considered public information\nand may be distributed freely. Please cite NOAA PMEL Acoustics Program\nas the source and include the appropriate URL.\n\nMirrored to archive.org by the Hessel Digital Library (HDL) for\npreservation access.",
+ "subject": [
+  "PMEL",
+  "NOAA",
+  "acoustics",
+  "ocean acoustics",
+  "hydrophone",
+  "ambient ocean sound",
+  "digital preservation",
+  "glacier",
+  "calving",
+  "Alaska"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "A53JD33Calving_3x.flac",
+   "length": "282.24",
+   "size": "1229562",
+   "source": "derivative",
+   "md5": "a0d574105e6c3c9d040af6346a35e394",
+   "sha1": "5b09449fede33a50ebe7cbc60ec973b1e9fe450a",
+   "format": "Flac"
+  },
+  {
+   "name": "A53JD33Calving_3x.mp3",
+   "length": "04:42",
+   "size": "1339942",
+   "source": "derivative",
+   "md5": "aa3fbff88b8831fbdb5761b370ac6a3f",
+   "sha1": "2e0f677e2e4c26a337b14c181b14816975bd6646",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "A53JD33Calving_3x.wav",
+   "length": "282.24",
+   "size": "4515910",
+   "source": "original",
+   "md5": "f22c770ea6ccba8dafe53daac32eb63b",
+   "sha1": "f41fbb6bb8ddfea676baf43749e204cc096b6fc8",
+   "format": "WAVE"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "identifier": "sebenina_dawn_chorus",
+ "creator": "Jonáš Gruska",
+ "date": "2020-05-28",
+ "title": "Sebenina dawn chorus",
+ "licenseurl": "http://creativecommons.org/publicdomain/zero/1.0/",
+ "description": "Woke up at 4:20am to record this. Recorded with Sony PCM-D100.",
+ "subject": [
+  "field recording",
+  "dawn chorus"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "200528_001.WAV",
+   "length": "1920",
+   "size": "1105926856",
+   "source": "original",
+   "md5": "b2ae0ca0d2f4cfad0f44e00457b4d52f",
+   "sha1": "b1d9427c3028ab92f19770dfbf05b05a17d03662",
+   "format": "WAVE"
+  },
+  {
+   "name": "200528_001.flac",
+   "length": "1920",
+   "size": "781334892",
+   "source": "derivative",
+   "md5": "c04068a31da3bb8812649d0b045e475b",
+   "sha1": "6e01aea35ddd944650cbfb9047af80769be0a0ca",
+   "format": "Flac"
+  },
+  {
+   "name": "200528_001.mp3",
+   "length": "1920.02",
+   "size": "45459314",
+   "source": "derivative",
+   "md5": "e4b39f60bae1a3e4add896ebe238ece1",
+   "sha1": "2f4445313065e0e7cded2ff95e9e5bbf18d1760f",
+   "format": "VBR MP3"
+  }
+ ]
+}

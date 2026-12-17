@@ -1,0 +1,225 @@
+{
+  "checked_lives": 27264,
+  "main_migration": {
+    "P0_R1_on": {
+      "sent": 4,
+      "selected": 0,
+      "strict": 0,
+      "tied": 0,
+      "active": 4,
+      "beating_silence": 0,
+      "live": 0,
+      "best_net": -15.333333333333334,
+      "median_net": -17.166666666666668
+    },
+    "P1_R1_on": {
+      "sent": 4,
+      "selected": 0,
+      "strict": 0,
+      "tied": 0,
+      "active": 4,
+      "beating_silence": 0,
+      "live": 0,
+      "best_net": -16.666666666666668,
+      "median_net": -18.666666666666664
+    },
+    "P2_R1_on": {
+      "sent": 4,
+      "selected": 0,
+      "strict": 0,
+      "tied": 0,
+      "active": 4,
+      "beating_silence": 0,
+      "live": 0,
+      "best_net": -11.666666666666666,
+      "median_net": -15.666666666666668
+    },
+    "P0_R2_on": {
+      "sent": 4,
+      "selected": 1,
+      "strict": 0,
+      "tied": 1,
+      "active": 1,
+      "beating_silence": 0,
+      "live": 8,
+      "best_net": -1.0,
+      "median_net": -1.0
+    },
+    "P1_R2_on": {
+      "sent": 4,
+      "selected": 1,
+      "strict": 0,
+      "tied": 1,
+      "active": 1,
+      "beating_silence": 0,
+      "live": 6,
+      "best_net": -1.0,
+      "median_net": -1.0
+    },
+    "P2_R2_on": {
+      "sent": 4,
+      "selected": 1,
+      "strict": 0,
+      "tied": 1,
+      "active": 0,
+      "beating_silence": 0,
+      "live": 8,
+      "best_net": -1.0,
+      "median_net": -1.0
+    },
+    "P0_R3_on": {
+      "sent": 4,
+      "selected": 0,
+      "strict": 0,
+      "tied": 0,
+      "active": 0,
+      "beating_silence": 0,
+      "live": 8,
+      "best_net": -1.0,
+      "median_net": -1.0
+    },
+    "P1_R3_on": {
+      "sent": 4,
+      "selected": 0,
+      "strict": 0,
+      "tied": 0,
+      "active": 0,
+      "beating_silence": 0,
+      "live": 8,
+      "best_net": -1.0,
+      "median_net": -1.0
+    },
+    "P2_R3_on": {
+      "sent": 4,
+      "selected": 0,
+      "strict": 0,
+      "tied": 0,
+      "active": 0,
+      "beating_silence": 0,
+      "live": 8,
+      "best_net": -1.0,
+      "median_net": -1.0
+    }
+  },
+  "settlement": {
+    "P0_R1_stop": {
+      "local_descendants": 0,
+      "settled": false
+    },
+    "P1_R1_stop": {
+      "local_descendants": 0,
+      "settled": false
+    },
+    "P2_R1_stop": {
+      "local_descendants": 0,
+      "settled": false
+    },
+    "P0_R2_stop": {
+      "local_descendants": 0,
+      "settled": false
+    },
+    "P1_R2_stop": {
+      "local_descendants": 0,
+      "settled": false
+    },
+    "P2_R2_stop": {
+      "local_descendants": 0,
+      "settled": false
+    },
+    "P0_R3_stop": {
+      "local_descendants": 0,
+      "settled": false
+    },
+    "P1_R3_stop": {
+      "local_descendants": 0,
+      "settled": false
+    },
+    "P2_R3_stop": {
+      "local_descendants": 0,
+      "settled": false
+    }
+  },
+  "exploratory_coast_repricing": {
+    "P0": [
+      {
+        "cost": 0.35,
+        "above_silence": 1,
+        "profitable": 1
+      },
+      {
+        "cost": 0.5,
+        "above_silence": 0,
+        "profitable": 0
+      },
+      {
+        "cost": 0.75,
+        "above_silence": 0,
+        "profitable": 0
+      },
+      {
+        "cost": 1.0,
+        "above_silence": 0,
+        "profitable": 0
+      },
+      {
+        "cost": 2.0,
+        "above_silence": 0,
+        "profitable": 0
+      }
+    ],
+    "P1": [
+      {
+        "cost": 0.35,
+        "above_silence": 1,
+        "profitable": 1
+      },
+      {
+        "cost": 0.5,
+        "above_silence": 0,
+        "profitable": 0
+      },
+      {
+        "cost": 0.75,
+        "above_silence": 0,
+        "profitable": 0
+      },
+      {
+        "cost": 1.0,
+        "above_silence": 0,
+        "profitable": 0
+      },
+      {
+        "cost": 2.0,
+        "above_silence": 0,
+        "profitable": 0
+      }
+    ],
+    "P2": [
+      {
+        "cost": 0.35,
+        "above_silence": 2,
+        "profitable": 1
+      },
+      {
+        "cost": 0.5,
+        "above_silence": 1,
+        "profitable": 1
+      },
+      {
+        "cost": 0.75,
+        "above_silence": 0,
+        "profitable": 0
+      },
+      {
+        "cost": 1.0,
+        "above_silence": 0,
+        "profitable": 0
+      },
+      {
+        "cost": 2.0,
+        "above_silence": 0,
+        "profitable": 0
+      }
+    ]
+  }
+}

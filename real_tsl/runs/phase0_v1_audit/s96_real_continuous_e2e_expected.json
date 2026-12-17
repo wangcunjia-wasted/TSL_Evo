@@ -1,0 +1,294 @@
+{
+  "Deploy_C0999": {
+    "s96_music_01": {
+      "mse_out_life_unrounded": 0.42775183766926356,
+      "mse_base_life_unrounded": 0.45322842470291064,
+      "chosen_cid_sha256": "6ea23e172d062530a01e54bcff7bec5eae9aeb7cecda9123a1ac29e198a16005",
+      "n_life_frames": 6006
+    },
+    "s96_music_02": {
+      "mse_out_life_unrounded": 0.21618259374725815,
+      "mse_base_life_unrounded": 0.21618259374725815,
+      "chosen_cid_sha256": "0124fb8b74a98bcc60b1aabbff238aeda6118abfedf35131a7f1aaa97dea8fa9",
+      "n_life_frames": 6006
+    },
+    "s96_music_03": {
+      "mse_out_life_unrounded": 0.14421735706181568,
+      "mse_base_life_unrounded": 0.1502932476345265,
+      "chosen_cid_sha256": "61a7c4d17c25cf8c78052d501e1c6e5c5334110fa376019a7d5689fdeacce553",
+      "n_life_frames": 6006
+    },
+    "s96_music_04": {
+      "mse_out_life_unrounded": 0.7817944416482294,
+      "mse_base_life_unrounded": 0.7700323016273263,
+      "chosen_cid_sha256": "483ac927d6020a71cc5b951a91aa29b1a14d4d0c82930171faee4dc56a4b2110",
+      "n_life_frames": 6006
+    },
+    "s96_music_05": {
+      "mse_out_life_unrounded": 0.23675463188192156,
+      "mse_base_life_unrounded": 0.2357732200035179,
+      "chosen_cid_sha256": "893697681f09105105a0a544ed14b50ec74e96ac9bb762d603120da2f451ba08",
+      "n_life_frames": 6006
+    },
+    "s96_music_06": {
+      "mse_out_life_unrounded": 0.2265853747325591,
+      "mse_base_life_unrounded": 0.21484856602899968,
+      "chosen_cid_sha256": "58413f81bab1f3ceaef86a9a5f76c15832cc441882e6a4a923355579f54c67e1",
+      "n_life_frames": 6006
+    },
+    "s96_music_07": {
+      "mse_out_life_unrounded": 0.16239459209574325,
+      "mse_base_life_unrounded": 0.16695074056393172,
+      "chosen_cid_sha256": "e4b667d2a5b81ac94eaee3e52b0b19317fe67c78235704980bc7688fc0348d99",
+      "n_life_frames": 6006
+    },
+    "s96_music_08": {
+      "mse_out_life_unrounded": 0.15405789137185236,
+      "mse_base_life_unrounded": 0.15806168809031398,
+      "chosen_cid_sha256": "e322dff3e4650de37193c61efd948c895b0a51a00ae269994abebfa320af0ef9",
+      "n_life_frames": 6006
+    },
+    "s96_music_09": {
+      "mse_out_life_unrounded": 0.17485206062407904,
+      "mse_base_life_unrounded": 0.17800303608489337,
+      "chosen_cid_sha256": "df19c49ae3fcf2d29b883a534e915598f55bd5d0bc2b2e515ce08b42976c4507",
+      "n_life_frames": 6006
+    },
+    "s96_music_10": {
+      "mse_out_life_unrounded": 0.11414301536660287,
+      "mse_base_life_unrounded": 0.12006826972280694,
+      "chosen_cid_sha256": "d780c1dfd2ab5ed7b9590534e18905169af5b5e03b5a2087e6c229c646407762",
+      "n_life_frames": 6006
+    },
+    "s96_music_11": {
+      "mse_out_life_unrounded": 0.32395536481762016,
+      "mse_base_life_unrounded": 0.32162703918033286,
+      "chosen_cid_sha256": "66f6787e2384225d5a0c0ce7fdee27af190412a33bb69d79314cffc7b026d829",
+      "n_life_frames": 6006
+    },
+    "s96_music_12": {
+      "mse_out_life_unrounded": 0.1652053890571646,
+      "mse_base_life_unrounded": 0.1668575507818688,
+      "chosen_cid_sha256": "9ef6fd68c99f809b24bb56f7176dde651baa808708dc211cd59ca48232dbfa40",
+      "n_life_frames": 6006
+    },
+    "s96_env_01": {
+      "mse_out_life_unrounded": 0.06669984214017634,
+      "mse_base_life_unrounded": 0.07382305587412262,
+      "chosen_cid_sha256": "9ac068504135497e1edb52fe4857665b6a452fa94f7a80f5632a7a752af377ed",
+      "n_life_frames": 6006
+    },
+    "s96_env_02": {
+      "mse_out_life_unrounded": 0.11332461258472741,
+      "mse_base_life_unrounded": 0.12104166234870146,
+      "chosen_cid_sha256": "ed355c7e44f447f442fb2d536fffc73939d1957863a41864b0faa255be041182",
+      "n_life_frames": 6006
+    },
+    "s96_env_03": {
+      "mse_out_life_unrounded": 0.04547750675316005,
+      "mse_base_life_unrounded": 0.06218725361366969,
+      "chosen_cid_sha256": "0920cc7b1b80763a1e74a71cfc14c6e8565d7b8f0f59e31ff96b0c13333aefa9",
+      "n_life_frames": 6006
+    },
+    "s96_env_04": {
+      "mse_out_life_unrounded": 0.025061252787587692,
+      "mse_base_life_unrounded": 0.029124729153160844,
+      "chosen_cid_sha256": "05bbc8a53e8f273996e7870b232aa978dff28148e977488b73f736a42436b370",
+      "n_life_frames": 6006
+    },
+    "s96_env_05": {
+      "mse_out_life_unrounded": 0.07331206459616989,
+      "mse_base_life_unrounded": 0.08507236499190418,
+      "chosen_cid_sha256": "e3b43e0cdc2164e76dd5c9942b0a526785b04517996d09b9a04af498f9320cc3",
+      "n_life_frames": 6006
+    },
+    "s96_env_06": {
+      "mse_out_life_unrounded": 0.09162834804892282,
+      "mse_base_life_unrounded": 0.1134081220352126,
+      "chosen_cid_sha256": "3ddfda38abb2ffedf67411a8a01220d387844e6e2acda5088ec444bf824c8078",
+      "n_life_frames": 6006
+    },
+    "s96_env_07": {
+      "mse_out_life_unrounded": 0.031326920344002314,
+      "mse_base_life_unrounded": 0.03589578163631942,
+      "chosen_cid_sha256": "c426f007b4b6feb5366519e37679b0b86433ea8ec9da1c83101bf15573a72f50",
+      "n_life_frames": 6006
+    },
+    "s96_env_08": {
+      "mse_out_life_unrounded": 0.07319938626856722,
+      "mse_base_life_unrounded": 0.0860550141595014,
+      "chosen_cid_sha256": "ee60672f3fbd7b9eb132f18e05dbe59b332460b72d8ecf88ec41de1fe7112218",
+      "n_life_frames": 6006
+    },
+    "s96_env_09": {
+      "mse_out_life_unrounded": 0.051572554044710464,
+      "mse_base_life_unrounded": 0.06411595019908783,
+      "chosen_cid_sha256": "99f932032a5e65053ccc4c9e09c52dd7e497e32e4cc64fa1077b326c3b29c4e3",
+      "n_life_frames": 6006
+    },
+    "s96_env_10": {
+      "mse_out_life_unrounded": 0.10992243674885686,
+      "mse_base_life_unrounded": 0.11721153958758185,
+      "chosen_cid_sha256": "06bb7ca952cedd6b34241b442364b5f984266fca8357193367858bdd0a010380",
+      "n_life_frames": 6006
+    },
+    "s96_env_11": {
+      "mse_out_life_unrounded": 0.061784391773112075,
+      "mse_base_life_unrounded": 0.06541169508142278,
+      "chosen_cid_sha256": "d37386d8c3d1e088645e321f21e0577ce10e96000a9d73ec9e161ba7b831e14a",
+      "n_life_frames": 6006
+    },
+    "s96_env_12": {
+      "mse_out_life_unrounded": 0.19579184112821915,
+      "mse_base_life_unrounded": 0.19875829457587957,
+      "chosen_cid_sha256": "60153dbde0b2ecb7b168590e218dd3841e35bc4811601ab6fc1974a93bbe40f4",
+      "n_life_frames": 6006
+    }
+  },
+  "Deploy_B_ref": {
+    "s96_music_01": {
+      "mse_out_life_unrounded": 0.43941898089166476,
+      "mse_base_life_unrounded": 0.45322842470291064,
+      "chosen_cid_sha256": "f670e33e977afc5b2b5e3589d57d19b4ebd00d98472e72d1b5f4e4a1984b6036",
+      "n_life_frames": 6006
+    },
+    "s96_music_02": {
+      "mse_out_life_unrounded": 0.21611636760683706,
+      "mse_base_life_unrounded": 0.21618259374725815,
+      "chosen_cid_sha256": "70df9294929fc44007a80c9c1c015db852a80de1d59eb72fd83992b10505442f",
+      "n_life_frames": 6006
+    },
+    "s96_music_03": {
+      "mse_out_life_unrounded": 0.1429602958424766,
+      "mse_base_life_unrounded": 0.1502932476345265,
+      "chosen_cid_sha256": "25cd105b7ece13ca17ae27d124cb9a5060a8829364b9d6d9942e431bb53f79fc",
+      "n_life_frames": 6006
+    },
+    "s96_music_04": {
+      "mse_out_life_unrounded": 0.7928152911774233,
+      "mse_base_life_unrounded": 0.7700323016273263,
+      "chosen_cid_sha256": "281f102e4c9928f50b3cb37145bd4831caf1af13bb879af1363f119efd810823",
+      "n_life_frames": 6006
+    },
+    "s96_music_05": {
+      "mse_out_life_unrounded": 0.23923783552144373,
+      "mse_base_life_unrounded": 0.2357732200035179,
+      "chosen_cid_sha256": "fcc0d6dede9f5028a474654bbe8b5aa1f5f39a2bc84f757e89c057418ef73c08",
+      "n_life_frames": 6006
+    },
+    "s96_music_06": {
+      "mse_out_life_unrounded": 0.2258882276634914,
+      "mse_base_life_unrounded": 0.21484856602899968,
+      "chosen_cid_sha256": "abec4e7d0be6737d78e2da2de2c199ce0d06d59666a1ff9037869e85531788d6",
+      "n_life_frames": 6006
+    },
+    "s96_music_07": {
+      "mse_out_life_unrounded": 0.16134291997736844,
+      "mse_base_life_unrounded": 0.16695074056393172,
+      "chosen_cid_sha256": "4e452e68ffbe0fb861d903a5f5ecef2c7f4d24f402d4c358610f381633e3b72a",
+      "n_life_frames": 6006
+    },
+    "s96_music_08": {
+      "mse_out_life_unrounded": 0.15405313489370212,
+      "mse_base_life_unrounded": 0.15806168809031398,
+      "chosen_cid_sha256": "930781e563a40f72e35f9b099bf72087b442db768bb94c2488a76e996d685c04",
+      "n_life_frames": 6006
+    },
+    "s96_music_09": {
+      "mse_out_life_unrounded": 0.17652270885363924,
+      "mse_base_life_unrounded": 0.17800303608489337,
+      "chosen_cid_sha256": "4601126c1a256ad239eac61027563df62898bdf8a51bc889cce7da1af92e66bc",
+      "n_life_frames": 6006
+    },
+    "s96_music_10": {
+      "mse_out_life_unrounded": 0.11315548059992146,
+      "mse_base_life_unrounded": 0.12006826972280694,
+      "chosen_cid_sha256": "fbcf34d6fd05cc02bfe3c16e9e0685f34ec0fab84d256790fe5ebb35de179075",
+      "n_life_frames": 6006
+    },
+    "s96_music_11": {
+      "mse_out_life_unrounded": 0.3243845459921781,
+      "mse_base_life_unrounded": 0.32162703918033286,
+      "chosen_cid_sha256": "b832140d3dc130fd0acc0243ada860858e883818b10c08872a59d07d4a227140",
+      "n_life_frames": 6006
+    },
+    "s96_music_12": {
+      "mse_out_life_unrounded": 0.16394731366968443,
+      "mse_base_life_unrounded": 0.1668575507818688,
+      "chosen_cid_sha256": "91ababb1b2fe93a743337cf5d06f2fadbc5c4ce55a11b1c9016df0721df96b4c",
+      "n_life_frames": 6006
+    },
+    "s96_env_01": {
+      "mse_out_life_unrounded": 0.06624585024588758,
+      "mse_base_life_unrounded": 0.07382305587412262,
+      "chosen_cid_sha256": "6a0a0512983a66a62f7fb149dc02f59270f32a4eec08a0ff6642a5742b8286df",
+      "n_life_frames": 6006
+    },
+    "s96_env_02": {
+      "mse_out_life_unrounded": 0.11434725573531349,
+      "mse_base_life_unrounded": 0.12104166234870146,
+      "chosen_cid_sha256": "84057b98c29cdde19adb78a7828be8e5e0d46a94b985ec81db9f4dc309c63a2c",
+      "n_life_frames": 6006
+    },
+    "s96_env_03": {
+      "mse_out_life_unrounded": 0.04539841647793511,
+      "mse_base_life_unrounded": 0.06218725361366969,
+      "chosen_cid_sha256": "04402f64ba552d1e1fe8b5f8129f5b21607f20d53a7761c21e5187161d1a3f94",
+      "n_life_frames": 6006
+    },
+    "s96_env_04": {
+      "mse_out_life_unrounded": 0.02502291266868849,
+      "mse_base_life_unrounded": 0.029124729153160844,
+      "chosen_cid_sha256": "697bd2b8b7380699449f2ab771ea324280f72880b0511a8cd4ebfe765d26394d",
+      "n_life_frames": 6006
+    },
+    "s96_env_05": {
+      "mse_out_life_unrounded": 0.07301437145523992,
+      "mse_base_life_unrounded": 0.08507236499190418,
+      "chosen_cid_sha256": "6d576b1a59f2119d4b3eccc7c2a1729ee603ae49409364734c87181ebbe7ba6b",
+      "n_life_frames": 6006
+    },
+    "s96_env_06": {
+      "mse_out_life_unrounded": 0.09207276482307138,
+      "mse_base_life_unrounded": 0.1134081220352126,
+      "chosen_cid_sha256": "8722ebf418638c7d18a18f4aa07dbb394805b218e750b6e2ca2aef7683128b07",
+      "n_life_frames": 6006
+    },
+    "s96_env_07": {
+      "mse_out_life_unrounded": 0.03114232168308465,
+      "mse_base_life_unrounded": 0.03589578163631942,
+      "chosen_cid_sha256": "edf0188c551914cf91f89e953913aa0e70a0013c6b47beee8c55320fc8e26edc",
+      "n_life_frames": 6006
+    },
+    "s96_env_08": {
+      "mse_out_life_unrounded": 0.07254281747351635,
+      "mse_base_life_unrounded": 0.0860550141595014,
+      "chosen_cid_sha256": "c065b905ddc70a97a481296378f401a70b75a36add1eef805a02b74e5fb9093c",
+      "n_life_frames": 6006
+    },
+    "s96_env_09": {
+      "mse_out_life_unrounded": 0.051421421803184535,
+      "mse_base_life_unrounded": 0.06411595019908783,
+      "chosen_cid_sha256": "6efcd1ef4e46a3281fa735134e25403d60621ebd278f455d216312fb624b0948",
+      "n_life_frames": 6006
+    },
+    "s96_env_10": {
+      "mse_out_life_unrounded": 0.10827221625825054,
+      "mse_base_life_unrounded": 0.11721153958758185,
+      "chosen_cid_sha256": "c2dc2e89de5c3a55547892a8e22aa5dcfb875a308c74d1955a4e12da3c4e5344",
+      "n_life_frames": 6006
+    },
+    "s96_env_11": {
+      "mse_out_life_unrounded": 0.06144211032240728,
+      "mse_base_life_unrounded": 0.06541169508142278,
+      "chosen_cid_sha256": "3b761f8ee0c754387ddcba3d90385c4ae7df00931e270802014706e94009ca46",
+      "n_life_frames": 6006
+    },
+    "s96_env_12": {
+      "mse_out_life_unrounded": 0.19490757766923647,
+      "mse_base_life_unrounded": 0.19875829457587957,
+      "chosen_cid_sha256": "0a7d63fcbfdb8a73eefde389399cc633768611bb18c0474f42156447a2d5734e",
+      "n_life_frames": 6006
+    }
+  }
+}

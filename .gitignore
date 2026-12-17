@@ -1,0 +1,32 @@
+# Local audio and pages embedding recordings
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.m4a
+*.aac
+/ocean_v1/sound_bank/originals/
+/ocean_v1/sound_bank/pcm16/
+/ocean_v1/sound_bank/SOUND_BANK.html
+/step1a/LISTEN.html
+
+# Generated trajectories, checkpoints and caches
+*.pt
+*.pth
+*.chk
+*.ckpt
+*.npy
+*.npz
+*.pkl
+*.log
+*.tmp
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

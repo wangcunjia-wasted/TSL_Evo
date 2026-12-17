@@ -1,0 +1,54 @@
+{
+  "rep": 0,
+  "g": 256,
+  "parent": "61537dd5b1b89863af74d820d0711893c861a698e082b645f858ca0f59f7e2d5",
+  "source": "d818bacab2a44d7db93bd064143684a014428c8a6408594708d7ee8c443ab91b",
+  "delta": "0e70d2f3cd7af5d2a7fe3ee15c8e3030762a6a09ca2a71a0ae75771d7e6aa7ee",
+  "data": "6deaaf1e28b565ffeca45cac4a4e14e6de2dd873d70ebc7cf15cbaf2fd69f4a2",
+  "candidates": {
+    "M0": 0,
+    "M0_half": 0,
+    "M1a": 0,
+    "M1b": 0,
+    "M1c": 0,
+    "M2": 0
+  },
+  "passes": {
+    "M0": [
+      0,
+      0,
+      0
+    ],
+    "M0_half": [
+      0,
+      0,
+      0
+    ],
+    "M1a": [
+      0,
+      0,
+      0
+    ],
+    "M1b": [
+      0,
+      0,
+      0
+    ],
+    "M1c": [
+      0,
+      0,
+      0
+    ],
+    "M2": [
+      0,
+      0,
+      0
+    ]
+  },
+  "screen_frames_per_group": 49152000,
+  "screen_unique_mutant_frames": 245760000,
+  "confirm_mutant_frames": 0,
+  "confirm_parent_frames": 0,
+  "screen_seed": 310002000,
+  "confirm_seed": 310003000
+}

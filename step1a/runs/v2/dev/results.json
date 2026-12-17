@@ -1,0 +1,895 @@
+{
+  "lives": 4,
+  "trials": 100,
+  "neutral_triplets": 16400,
+  "conditional": {
+    "clued": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "swap": [
+      [
+        0.55,
+        0.45,
+        0.0
+      ],
+      [
+        0.4691358024691358,
+        0.5308641975308642,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "indep": [
+      [
+        0.20224719101123595,
+        0.1797752808988764,
+        0.6179775280898876
+      ],
+      [
+        0.22522522522522523,
+        0.25225225225225223,
+        0.5225225225225225
+      ],
+      [
+        0.25,
+        0.22,
+        0.53
+      ]
+    ]
+  },
+  "delayed": {
+    "intact": {
+      "three": 1.0,
+      "binary": 1.0
+    },
+    "memory_only_reset": {
+      "three": 1.0,
+      "binary": 1.0
+    },
+    "memory_and_frontend_reset": {
+      "three": 0.3333333333333333,
+      "binary": 0.5
+    },
+    "reset_after_120ms": {
+      "three": 0.3333333333333333,
+      "binary": 0.5
+    }
+  },
+  "table": {
+    "never": {
+      "clued": {
+        "mean": -1.0,
+        "q95": [
+          -1.0,
+          -1.0
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 0.0,
+        "blocked": 0.0,
+        "hits": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0
+      },
+      "swap": {
+        "mean": -1.0,
+        "q95": [
+          -1.0,
+          -1.0
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 0.0,
+        "blocked": 0.0,
+        "hits": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0
+      },
+      "indep": {
+        "mean": -1.0,
+        "q95": [
+          -1.0,
+          -1.0
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 0.0,
+        "blocked": 0.0,
+        "hits": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0
+      },
+      "timing": {
+        "delta": 0.0,
+        "life_pairs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "food": {
+        "delta": 0.0,
+        "life_pairs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "both": {
+      "clued": {
+        "mean": -5.475,
+        "q95": [
+          -6.3475,
+          -4.645
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 2.0,
+        "blocked": 0.0,
+        "hits": 181,
+        "early": 1.0,
+        "late": 1.0,
+        "false_open": 1.0
+      },
+      "swap": {
+        "mean": -5.475,
+        "q95": [
+          -6.3475,
+          -4.645
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 2.0,
+        "blocked": 0.0,
+        "hits": 181,
+        "early": 1.0,
+        "late": 1.0,
+        "false_open": 1.0
+      },
+      "indep": {
+        "mean": -5.475,
+        "q95": [
+          -6.3475,
+          -4.645
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 2.0,
+        "blocked": 0.0,
+        "hits": 181,
+        "early": 1.0,
+        "late": 1.0,
+        "false_open": 1.0
+      },
+      "timing": {
+        "delta": 0.0,
+        "life_pairs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "food": {
+        "delta": 0.0,
+        "life_pairs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "blind_early": {
+      "clued": {
+        "mean": -3.1750000000000003,
+        "q95": [
+          -3.6,
+          -2.6225
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 1.0,
+        "blocked": 0.0,
+        "hits": 93,
+        "early": 1.0,
+        "late": 0.0,
+        "false_open": 1.0
+      },
+      "swap": {
+        "mean": -3.1750000000000003,
+        "q95": [
+          -3.6,
+          -2.6225
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 1.0,
+        "blocked": 0.0,
+        "hits": 93,
+        "early": 1.0,
+        "late": 0.0,
+        "false_open": 1.0
+      },
+      "indep": {
+        "mean": -3.1750000000000003,
+        "q95": [
+          -3.6,
+          -2.6225
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 1.0,
+        "blocked": 0.0,
+        "hits": 93,
+        "early": 1.0,
+        "late": 0.0,
+        "false_open": 1.0
+      },
+      "timing": {
+        "delta": 0.0,
+        "life_pairs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "food": {
+        "delta": 0.0,
+        "life_pairs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "blind_late": {
+      "clued": {
+        "mean": -3.3,
+        "q95": [
+          -3.7624999999999997,
+          -3.0075
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 1.0,
+        "blocked": 0.0,
+        "hits": 88,
+        "early": 0.0,
+        "late": 1.0,
+        "false_open": 1.0
+      },
+      "swap": {
+        "mean": -3.3,
+        "q95": [
+          -3.7624999999999997,
+          -3.0075
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 1.0,
+        "blocked": 0.0,
+        "hits": 88,
+        "early": 0.0,
+        "late": 1.0,
+        "false_open": 1.0
+      },
+      "indep": {
+        "mean": -3.3,
+        "q95": [
+          -3.7624999999999997,
+          -3.0075
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 1.0,
+        "blocked": 0.0,
+        "hits": 88,
+        "early": 0.0,
+        "late": 1.0,
+        "false_open": 1.0
+      },
+      "timing": {
+        "delta": 0.0,
+        "life_pairs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "food": {
+        "delta": 0.0,
+        "life_pairs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "absence": {
+      "clued": {
+        "mean": -2.25375,
+        "q95": [
+          -2.8925,
+          -1.7276250000000002
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 0.7675,
+        "blocked": 0.0,
+        "hits": 88,
+        "early": 0.0,
+        "late": 1.0,
+        "false_open": 1.0
+      },
+      "swap": {
+        "mean": -2.25375,
+        "q95": [
+          -2.8925,
+          -1.7276250000000002
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 0.7675,
+        "blocked": 0.0,
+        "hits": 88,
+        "early": 0.0,
+        "late": 1.0,
+        "false_open": 1.0
+      },
+      "indep": {
+        "mean": -2.25375,
+        "q95": [
+          -2.8925,
+          -1.7276250000000002
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 0.7675,
+        "blocked": 0.0,
+        "hits": 88,
+        "early": 0.0,
+        "late": 1.0,
+        "false_open": 1.0
+      },
+      "timing": {
+        "delta": 0.0,
+        "life_pairs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "food": {
+        "delta": 0.0,
+        "life_pairs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "reflex": {
+      "clued": {
+        "mean": -3.0362500000000003,
+        "q95": [
+          -3.4097500000000003,
+          -2.643625
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 0.4525,
+        "blocked": 0.0,
+        "hits": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0
+      },
+      "swap": {
+        "mean": -3.0362500000000003,
+        "q95": [
+          -3.4097500000000003,
+          -2.643625
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 0.4525,
+        "blocked": 0.0,
+        "hits": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0
+      },
+      "indep": {
+        "mean": -3.0362500000000003,
+        "q95": [
+          -3.4097500000000003,
+          -2.643625
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 0.4525,
+        "blocked": 0.0,
+        "hits": 0,
+        "early": 0.0,
+        "late": 0.0,
+        "false_open": 0.0
+      },
+      "timing": {
+        "delta": 0.0,
+        "life_pairs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "food": {
+        "delta": 0.0,
+        "life_pairs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "specialist": {
+      "clued": {
+        "mean": 0.27875,
+        "q95": [
+          0.045,
+          0.582625
+        ],
+        "positive": 1.0,
+        "survival": 1.0,
+        "opens": 0.2325,
+        "blocked": 0.0,
+        "hits": 93,
+        "early": 1.0,
+        "late": 0.0,
+        "false_open": 0.0
+      },
+      "swap": {
+        "mean": -0.75,
+        "q95": [
+          -1.143,
+          -0.42075000000000007
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 0.25,
+        "blocked": 0.0,
+        "hits": 55,
+        "early": 0.5913978494623656,
+        "late": 0.0,
+        "false_open": 0.0
+      },
+      "indep": {
+        "mean": -1.55125,
+        "q95": [
+          -1.8817499999999998,
+          -1.0401250000000002
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 0.2225,
+        "blocked": 0.0,
+        "hits": 18,
+        "early": 0.1935483870967742,
+        "late": 0.0,
+        "false_open": 0.2511415525114155
+      },
+      "timing": {
+        "delta": 1.02875,
+        "life_pairs": [
+          0.8550000000000001,
+          1.21,
+          1.2149999999999999,
+          0.835
+        ]
+      },
+      "food": {
+        "delta": 0.80125,
+        "life_pairs": [
+          0.97,
+          0.385,
+          0.72,
+          1.13
+        ]
+      }
+    },
+    "one_bit": {
+      "clued": {
+        "mean": 0.49875,
+        "q95": [
+          0.22025,
+          0.830375
+        ],
+        "positive": 1.0,
+        "survival": 1.0,
+        "opens": 0.6725,
+        "blocked": 0.0,
+        "hits": 181,
+        "early": 1.0,
+        "late": 1.0,
+        "false_open": 0.0
+      },
+      "swap": {
+        "mean": 0.49875,
+        "q95": [
+          0.22025,
+          0.830375
+        ],
+        "positive": 1.0,
+        "survival": 1.0,
+        "opens": 0.6725,
+        "blocked": 0.0,
+        "hits": 181,
+        "early": 1.0,
+        "late": 1.0,
+        "false_open": 0.0
+      },
+      "indep": {
+        "mean": -2.84125,
+        "q95": [
+          -3.37925,
+          -1.9483750000000002
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 0.8925,
+        "blocked": 0.0,
+        "hits": 87,
+        "early": 0.46236559139784944,
+        "late": 0.5,
+        "false_open": 0.5159817351598174
+      },
+      "timing": {
+        "delta": 0.0,
+        "life_pairs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "food": {
+        "delta": 3.34,
+        "life_pairs": [
+          3.585,
+          2.73,
+          3.665,
+          3.38
+        ]
+      }
+    },
+    "noisy": {
+      "clued": {
+        "mean": 0.24125,
+        "q95": [
+          -0.461125,
+          0.8564999999999999
+        ],
+        "positive": 0.5,
+        "survival": 0.5,
+        "opens": 0.5075,
+        "blocked": 0.0,
+        "hits": 141,
+        "early": 0.7956989247311828,
+        "late": 0.7613636363636364,
+        "false_open": 0.2009132420091324
+      },
+      "swap": {
+        "mean": -1.15625,
+        "q95": [
+          -1.673125,
+          -0.6967500000000001
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 0.5125,
+        "blocked": 0.0,
+        "hits": 86,
+        "early": 0.5053763440860215,
+        "late": 0.4431818181818182,
+        "false_open": 0.2009132420091324
+      },
+      "indep": {
+        "mean": -2.245,
+        "q95": [
+          -2.8657500000000002,
+          -1.5562500000000001
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 0.56,
+        "blocked": 0.0,
+        "hits": 51,
+        "early": 0.27956989247311825,
+        "late": 0.2840909090909091,
+        "false_open": 0.589041095890411
+      },
+      "timing": {
+        "delta": 1.3975,
+        "life_pairs": [
+          0.79,
+          1.6549999999999998,
+          1.6,
+          1.545
+        ]
+      },
+      "food": {
+        "delta": 1.0887499999999999,
+        "life_pairs": [
+          1.6300000000000001,
+          0.535,
+          0.6149999999999998,
+          1.575
+        ]
+      }
+    },
+    "full": {
+      "clued": {
+        "mean": 1.48875,
+        "q95": [
+          1.008875,
+          1.94525
+        ],
+        "positive": 1.0,
+        "survival": 1.0,
+        "opens": 0.4525,
+        "blocked": 0.0,
+        "hits": 181,
+        "early": 1.0,
+        "late": 1.0,
+        "false_open": 0.0
+      },
+      "swap": {
+        "mean": -0.58625,
+        "q95": [
+          -1.103875,
+          -0.08775000000000006
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 0.4525,
+        "blocked": 0.0,
+        "hits": 98,
+        "early": 0.5913978494623656,
+        "late": 0.48863636363636365,
+        "false_open": 0.0
+      },
+      "indep": {
+        "mean": -2.1,
+        "q95": [
+          -2.557,
+          -1.41775
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 0.5,
+        "blocked": 0.0,
+        "hits": 46,
+        "early": 0.1935483870967742,
+        "late": 0.3181818181818182,
+        "false_open": 0.5159817351598174
+      },
+      "timing": {
+        "delta": 2.0749999999999997,
+        "life_pairs": [
+          1.7,
+          2.4,
+          2.5,
+          1.7
+        ]
+      },
+      "food": {
+        "delta": 1.51375,
+        "life_pairs": [
+          1.84,
+          0.9450000000000001,
+          1.385,
+          1.885
+        ]
+      }
+    },
+    "periodic": {
+      "clued": {
+        "mean": -29.025,
+        "q95": [
+          -29.1925,
+          -28.9
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 6.4,
+        "blocked": 0.0,
+        "hits": 31,
+        "early": 0.1827956989247312,
+        "late": 0.1590909090909091,
+        "false_open": 1.0
+      },
+      "swap": {
+        "mean": -29.025,
+        "q95": [
+          -29.1925,
+          -28.9
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 6.4,
+        "blocked": 0.0,
+        "hits": 31,
+        "early": 0.1827956989247312,
+        "late": 0.1590909090909091,
+        "false_open": 1.0
+      },
+      "indep": {
+        "mean": -29.025,
+        "q95": [
+          -29.1925,
+          -28.9
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 6.4,
+        "blocked": 0.0,
+        "hits": 31,
+        "early": 0.1827956989247312,
+        "late": 0.1590909090909091,
+        "false_open": 1.0
+      },
+      "timing": {
+        "delta": 0.0,
+        "life_pairs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "food": {
+        "delta": 0.0,
+        "life_pairs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "spam": {
+      "clued": {
+        "mean": -47.41499999999999,
+        "q95": [
+          -47.7925,
+          -46.8675
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 10.67,
+        "blocked": 149.33,
+        "hits": 64,
+        "early": 0.3978494623655914,
+        "late": 0.3068181818181818,
+        "false_open": 1.0
+      },
+      "swap": {
+        "mean": -47.41499999999999,
+        "q95": [
+          -47.7925,
+          -46.8675
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 10.67,
+        "blocked": 149.33,
+        "hits": 64,
+        "early": 0.3978494623655914,
+        "late": 0.3068181818181818,
+        "false_open": 1.0
+      },
+      "indep": {
+        "mean": -47.41499999999999,
+        "q95": [
+          -47.7925,
+          -46.8675
+        ],
+        "positive": 0.0,
+        "survival": 0.0,
+        "opens": 10.67,
+        "blocked": 149.33,
+        "hits": 64,
+        "early": 0.3978494623655914,
+        "late": 0.3068181818181818,
+        "false_open": 1.0
+      },
+      "timing": {
+        "delta": 0.0,
+        "life_pairs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "food": {
+        "delta": 0.0,
+        "life_pairs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "symbolic": {
+    "lives": 2000,
+    "trials": 100,
+    "verified_groups": 24
+  },
+  "seed": 731071,
+  "signature": {
+    "PROTOCOL.md": "57f0d3fcfe51a1815049510a42f5dc48ab72d4980f8c89dbb29419791bfd4937",
+    "world.py": "b5b5e8275e63c1cc697766569a9edb70d869fad553a3573d2b74c19d16a6b25f",
+    "policies.py": "420924d256eab7a3982422066538c289c7d37362bf6d2ae927804677269dfad5",
+    "audit.py": "83d84c739fbddec82e24695f71d9a2f0c309592d99745bc073a0f7416eb4d196",
+    "test_world.py": "5cf1458b0decf0d9478752437fc5050e08fbce99c196af6ba7007fc12daf7598",
+    "balanced_frontend.py": "f01764fe05e04f5daac71f3c3780b3171169676781aeb865ec428008d3dbe96c",
+    "payoff_audit.py": "e5a42ce25197c331d4d4887a20fd71a263d307ecb172df4d8ddd68bc91a935e1",
+    "payoff_audit_v2.json": "1d98a1703cd827cacc1edd6497dd8dfee90766026909227eda7e68986ff93db0"
+  },
+  "gates": {
+    "never": true,
+    "both": true,
+    "blind_early": true,
+    "blind_late": true,
+    "absence": true,
+    "reflex": true,
+    "specialist": true,
+    "one_bit": true,
+    "noisy": true,
+    "full": true,
+    "periodic": true,
+    "spam": true,
+    "no_reflex_catch": true,
+    "one_bit_invariance": true,
+    "both_windows": true,
+    "remember": true,
+    "erase": true,
+    "late_erase": true
+  },
+  "pass": true
+}

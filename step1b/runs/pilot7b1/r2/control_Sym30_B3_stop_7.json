@@ -1,0 +1,222 @@
+{
+  "group": "Sym30_B3_stop",
+  "slot": 7,
+  "line": {
+    "id": "Sym30_B3/220/44",
+    "parent": "Sym30_B2/216/9",
+    "arrival": "Sym30_B3/220/44",
+    "local_birth": -1,
+    "founder": "Sym30_B0/0/6"
+  },
+  "reasons": [
+    "coast_early"
+  ],
+  "paired": {
+    "normal": {
+      "no_cue_any_request": 0,
+      "no_cue_frames": 0,
+      "max_score_gap": 0.1569502353668213,
+      "mean_score_gap": 0.019140144810080528,
+      "action_disagreements": 0
+    },
+    "sham": {
+      "no_cue_any_request": 0,
+      "no_cue_frames": 0,
+      "max_score_gap": 0.1569502353668213,
+      "mean_score_gap": 0.019140144810080528,
+      "action_disagreements": 0
+    },
+    "gated": {
+      "no_cue_any_request": 0,
+      "no_cue_frames": 0,
+      "max_score_gap": 0.030425310134887695,
+      "mean_score_gap": 0.004124213941395283,
+      "action_disagreements": 0
+    },
+    "all": {
+      "no_cue_any_request": 48,
+      "no_cue_frames": 389,
+      "max_score_gap": 0.0,
+      "mean_score_gap": 0.0,
+      "action_disagreements": 0
+    }
+  },
+  "local": {
+    "normal": {
+      "net": -0.2675,
+      "lives": 8,
+      "survival": 2,
+      "positive": 1,
+      "viable": 1,
+      "early": 0.9298245614035088,
+      "late": 0.0,
+      "false_open": 0.019572953736654804,
+      "requests": 306.875,
+      "opens": 29.625,
+      "rejected": 2218,
+      "live_opens": 139,
+      "live_hits": 60,
+      "hit_rate": 0.4472573839662447,
+      "changed_actions": 0
+    },
+    "sham": {
+      "net": -0.2675,
+      "lives": 8,
+      "survival": 2,
+      "positive": 1,
+      "viable": 1,
+      "early": 0.9298245614035088,
+      "late": 0.0,
+      "false_open": 0.019572953736654804,
+      "requests": 306.875,
+      "opens": 29.625,
+      "rejected": 2218,
+      "live_opens": 139,
+      "live_hits": 60,
+      "hit_rate": 0.4472573839662447,
+      "changed_actions": 0
+    },
+    "gated": {
+      "net": -1.31,
+      "lives": 8,
+      "survival": 0,
+      "positive": 0,
+      "viable": 0,
+      "early": 0.0,
+      "late": 0.0,
+      "false_open": 0.014234875444839857,
+      "requests": 109.5,
+      "opens": 15.5,
+      "rejected": 752,
+      "live_opens": 23,
+      "live_hits": 0,
+      "hit_rate": 0.0,
+      "changed_actions": 1595
+    },
+    "all": {
+      "net": -2.91,
+      "lives": 8,
+      "survival": 0,
+      "positive": 0,
+      "viable": 0,
+      "early": 0.09649122807017543,
+      "late": 0.0,
+      "false_open": 1.0,
+      "requests": 908.875,
+      "opens": 102.375,
+      "rejected": 6452,
+      "live_opens": 56,
+      "live_hits": 0,
+      "hit_rate": 0.013431013431013432,
+      "changed_actions": 6316
+    },
+    "gap": {
+      "net": -0.2525,
+      "lives": 8,
+      "survival": 2,
+      "positive": 1,
+      "viable": 1,
+      "early": 0.9385964912280702,
+      "late": 0.0,
+      "false_open": 0.019572953736654804,
+      "requests": 306.625,
+      "opens": 29.5,
+      "rejected": 2217,
+      "live_opens": 138,
+      "live_hits": 60,
+      "hit_rate": 0.4533898305084746,
+      "changed_actions": 0
+    }
+  },
+  "coast": {
+    "normal": {
+      "net": 0.385,
+      "lives": 8,
+      "survival": 8,
+      "positive": 8,
+      "viable": 8,
+      "early": 0.9326923076923077,
+      "late": 0.0,
+      "false_open": 0.01240694789081886,
+      "requests": 534.875,
+      "opens": 52.0,
+      "rejected": 3863,
+      "live_opens": 416,
+      "live_hits": 194,
+      "hit_rate": 0.46634615384615385,
+      "changed_actions": 0
+    },
+    "sham": {
+      "net": 0.385,
+      "lives": 8,
+      "survival": 8,
+      "positive": 8,
+      "viable": 8,
+      "early": 0.9326923076923077,
+      "late": 0.0,
+      "false_open": 0.01240694789081886,
+      "requests": 534.875,
+      "opens": 52.0,
+      "rejected": 3863,
+      "live_opens": 416,
+      "live_hits": 194,
+      "hit_rate": 0.46634615384615385,
+      "changed_actions": 0
+    },
+    "gated": {
+      "net": -1.5325,
+      "lives": 8,
+      "survival": 0,
+      "positive": 0,
+      "viable": 0,
+      "early": 0.0,
+      "late": 0.0,
+      "false_open": 0.007444168734491315,
+      "requests": 189.125,
+      "opens": 26.625,
+      "rejected": 1300,
+      "live_opens": 32,
+      "live_hits": 0,
+      "hit_rate": 0.0,
+      "changed_actions": 2780
+    },
+    "all": {
+      "net": -2.75,
+      "lives": 8,
+      "survival": 0,
+      "positive": 0,
+      "viable": 0,
+      "early": 0.12980769230769232,
+      "late": 0.0,
+      "false_open": 1.0,
+      "requests": 981.25,
+      "opens": 104.375,
+      "rejected": 7015,
+      "live_opens": 56,
+      "live_hits": 0,
+      "hit_rate": 0.032335329341317366,
+      "changed_actions": 6069
+    },
+    "gap": {
+      "net": 0.385,
+      "lives": 8,
+      "survival": 8,
+      "positive": 7,
+      "viable": 7,
+      "early": 0.9326923076923077,
+      "late": 0.0,
+      "false_open": 0.01240694789081886,
+      "requests": 534.5,
+      "opens": 52.0,
+      "rejected": 3860,
+      "live_opens": 416,
+      "live_hits": 194,
+      "hit_rate": 0.46634615384615385,
+      "changed_actions": 0
+    }
+  },
+  "checks": {
+    "early": false,
+    "late": false
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "rep": 0,
+  "smoke": false,
+  "fork": 32,
+  "finish": 40,
+  "rounds": 100,
+  "lives": 4,
+  "zones": [
+    {
+      "name": "R0",
+      "early_s": 1.04,
+      "late_s": 1.84,
+      "warm_ms": 200,
+      "end_ms": 680,
+      "cost": 0.35,
+      "reward": 10.0,
+      "bmr": 1.0
+    },
+    {
+      "name": "R1",
+      "early_s": 1.04,
+      "late_s": 1.84,
+      "warm_ms": 240,
+      "end_ms": 540,
+      "cost": 2.0,
+      "reward": 10.0,
+      "bmr": 1.0
+    },
+    {
+      "name": "R2",
+      "early_s": 1.52,
+      "late_s": 2.92,
+      "warm_ms": 275,
+      "end_ms": 525,
+      "cost": 3.25,
+      "reward": 10.0,
+      "bmr": 1.0
+    },
+    {
+      "name": "D0_harsh",
+      "early_s": 2.0,
+      "late_s": 4.0,
+      "warm_ms": 300,
+      "end_ms": 500,
+      "cost": 4.5,
+      "reward": 10.0,
+      "bmr": 1.0
+    }
+  ],
+  "frozen_sha256": "7c9a7dea90be001cf19a1ebfd0b9fea2649d06fd545592f789e15c50502bbdc1",
+  "torch": "2.6.0+cu124",
+  "device": "cuda",
+  "files": {
+    "pilot3.py": "f8b641ed2f4cb3d395db9f134ff6b87e8a5d36b77d8baf9b30ae182daa4add64",
+    "p3_core.py": "3de9eab577985b69e7bf229f121d87bb93ca78550910ab6a9cd3b2233d8617a7",
+    "pilot2.py": "89692ee0136bba519c88eb8ace0657ceb0d2fc6f902218233a87e6e99af37a3d",
+    "probe.py": "0fd130194ab71258dcf6723581314685ac2d98a0a25bacaa0bf2ad46fd7114c9",
+    "world.py": "b5b5e8275e63c1cc697766569a9edb70d869fad553a3573d2b74c19d16a6b25f"
+  }
+}

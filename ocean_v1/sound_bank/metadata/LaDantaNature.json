@@ -1,0 +1,96 @@
+{
+ "identifier": "LaDantaNature",
+ "creator": "Anon6116",
+ "date": "2016-03-30",
+ "title": "La Danta Nature",
+ "licenseurl": "http://creativecommons.org/publicdomain/zero/1.0/",
+ "description": "Guatemala, Petén, El Mirador, nature soundscape in the rainforest from the top of the pyramid La Danta at sunrise, 03/30/2016, Zoom H4N, build-in microphones, 24 bits, 96 kHz",
+ "subject": [
+  "nature soundscape",
+  "rainforest"
+ ],
+ "source": null,
+ "files": [
+  {
+   "name": "160330-001_Mirador_Nature.flac",
+   "length": "249.82",
+   "size": "55101524",
+   "source": "original",
+   "md5": "3974d44b5ad877ea1d0ecbf70ae22f16",
+   "sha1": "4b112dca00207204494e0323cebf382c9a5e32b8",
+   "format": "24bit Flac"
+  },
+  {
+   "name": "160330-001_Mirador_Nature.mp3",
+   "length": "04:09",
+   "size": "3378176",
+   "source": "derivative",
+   "md5": "0ba38be394a865269273127d701891a1",
+   "sha1": "e0c57a9ad7b29a47ce6c2fcebac86e59e1fcdd87",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "160330-001_Mirador_Nature.ogg",
+   "length": "249.82",
+   "size": "2649945",
+   "source": "derivative",
+   "md5": "3da040e2380b75909c02c08ca34344c5",
+   "sha1": "25e2fba7b0c86341eeb65502e381143a5efc8371",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "160330-002_Mirador_Nature.flac",
+   "length": "108.79",
+   "size": "24460599",
+   "source": "original",
+   "md5": "84af3379804c8b3e3b97f13c340c120d",
+   "sha1": "98fce3399b1c27514cf397d3929d805cffd2fefd",
+   "format": "24bit Flac"
+  },
+  {
+   "name": "160330-002_Mirador_Nature.mp3",
+   "length": "01:48",
+   "size": "1477120",
+   "source": "derivative",
+   "md5": "484d08f96a542f05201088e1b033cdf5",
+   "sha1": "b615f41b871a92c8be576c63e04bbed64b37bab6",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "160330-002_Mirador_Nature.ogg",
+   "length": "108.79",
+   "size": "1168427",
+   "source": "derivative",
+   "md5": "3505e39f7d92fcaf5cdcdabc8a9a5708",
+   "sha1": "d2ce9e18cb5b52378b6246775e05383712f7938e",
+   "format": "Ogg Vorbis"
+  },
+  {
+   "name": "160330-004_Mirador_Nature.flac",
+   "length": "70.95",
+   "size": "14423880",
+   "source": "original",
+   "md5": "28215a4a0c9719288925db209d5b68d5",
+   "sha1": "f3efd3c0b59f539c24934f51334e5eab8d39077a",
+   "format": "24bit Flac"
+  },
+  {
+   "name": "160330-004_Mirador_Nature.mp3",
+   "length": "01:10",
+   "size": "971776",
+   "source": "derivative",
+   "md5": "5d4da570fddfbf2ec9c687706f10b1c1",
+   "sha1": "8d7105f5ed170a2b7a37d8fa8e9e9280d7db4b03",
+   "format": "VBR MP3"
+  },
+  {
+   "name": "160330-004_Mirador_Nature.ogg",
+   "length": "70.95",
+   "size": "727993",
+   "source": "derivative",
+   "md5": "1b8ee87ad477f6a048f0740b502a9d29",
+   "sha1": "b71e525044450d337fab6f4abb19577e80205eb3",
+   "format": "Ogg Vorbis"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+  "checks": {
+    "pure": {
+      "collapsed": [
+        true,
+        true
+      ],
+      "stable_nonzero": [
+        false,
+        true
+      ],
+      "beats_silence": [
+        false,
+        false
+      ],
+      "recall_gap": {
+        "early": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "late": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "separated": false,
+      "advance": false
+    },
+    "reserve": {
+      "collapsed": [
+        true,
+        true
+      ],
+      "stable_nonzero": [
+        true,
+        true
+      ],
+      "beats_silence": [
+        false,
+        false
+      ],
+      "recall_gap": {
+        "early": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "late": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "separated": false,
+      "advance": false
+    }
+  },
+  "advance": false,
+  "prep_s": 3.604785699979402,
+  "total_s": 47.90239030000521,
+  "probe_fps": 5141121.318949573,
+  "shared_encoder_frames": 1306240
+}

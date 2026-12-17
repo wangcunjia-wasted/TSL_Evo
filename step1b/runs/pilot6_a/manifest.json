@@ -1,0 +1,650 @@
+[
+  {
+    "rep": 0,
+    "g": 256,
+    "parent": "61537dd5b1b89863af74d820d0711893c861a698e082b645f858ca0f59f7e2d5",
+    "source": "d818bacab2a44d7db93bd064143684a014428c8a6408594708d7ee8c443ab91b",
+    "delta": "0e70d2f3cd7af5d2a7fe3ee15c8e3030762a6a09ca2a71a0ae75771d7e6aa7ee",
+    "data": "6deaaf1e28b565ffeca45cac4a4e14e6de2dd873d70ebc7cf15cbaf2fd69f4a2",
+    "candidates": {
+      "M0": 0,
+      "M0_half": 0,
+      "M1a": 0,
+      "M1b": 0,
+      "M1c": 0,
+      "M2": 0
+    },
+    "passes": {
+      "M0": [
+        0,
+        0,
+        0
+      ],
+      "M0_half": [
+        0,
+        0,
+        0
+      ],
+      "M1a": [
+        0,
+        0,
+        0
+      ],
+      "M1b": [
+        0,
+        0,
+        0
+      ],
+      "M1c": [
+        0,
+        0,
+        0
+      ],
+      "M2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "screen_frames_per_group": 49152000,
+    "screen_unique_mutant_frames": 245760000,
+    "confirm_mutant_frames": 0,
+    "confirm_parent_frames": 0,
+    "screen_seed": 310002000,
+    "confirm_seed": 310003000
+  },
+  {
+    "rep": 1,
+    "g": 256,
+    "parent": "78af679e6cb7e28432221e961b41291f260d26a5ad2a40eaf1be247b66b9a792",
+    "source": "e3cd730fb0f2f1c38d94e899694256640ff04d826a6eba4c89a5457df1a21556",
+    "delta": "2485daf364cce87c16d8f9c5d4220d5cdb30f75f02e58f8ff64502a80d0e4a99",
+    "data": "6fed387b68f1287ed1c8392086dc6b7a3d45174102df44d8d487aeb46d1bfbe4",
+    "candidates": {
+      "M0": 0,
+      "M0_half": 0,
+      "M1a": 0,
+      "M1b": 0,
+      "M1c": 0,
+      "M2": 0
+    },
+    "passes": {
+      "M0": [
+        0,
+        0,
+        0
+      ],
+      "M0_half": [
+        0,
+        0,
+        0
+      ],
+      "M1a": [
+        0,
+        0,
+        0
+      ],
+      "M1b": [
+        0,
+        0,
+        0
+      ],
+      "M1c": [
+        0,
+        0,
+        0
+      ],
+      "M2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "screen_frames_per_group": 49152000,
+    "screen_unique_mutant_frames": 245760000,
+    "confirm_mutant_frames": 0,
+    "confirm_parent_frames": 0,
+    "screen_seed": 310002001,
+    "confirm_seed": 310003001
+  },
+  {
+    "rep": 2,
+    "g": 256,
+    "parent": "1bf796ef5d0cfea2c077a6c3ec7f9b770acc6549bde87fcc6703f6090eb1ef67",
+    "source": "310ba7884afb35260ded5100da06c81b47f7ef8f76524ea267bddf86b642f5f1",
+    "delta": "6ebd45ccb3ff194e9921c622f404b2462ca85edc38c9616831c55825ce3704fd",
+    "data": "44e36531a27ec23ca5604c3e78607b588bd32a32b0f186926460d2e97e59eaba",
+    "candidates": {
+      "M0": 0,
+      "M0_half": 0,
+      "M1a": 0,
+      "M1b": 0,
+      "M1c": 0,
+      "M2": 0
+    },
+    "passes": {
+      "M0": [
+        0,
+        0,
+        0
+      ],
+      "M0_half": [
+        0,
+        0,
+        0
+      ],
+      "M1a": [
+        0,
+        0,
+        0
+      ],
+      "M1b": [
+        0,
+        0,
+        0
+      ],
+      "M1c": [
+        0,
+        0,
+        0
+      ],
+      "M2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "screen_frames_per_group": 49152000,
+    "screen_unique_mutant_frames": 245760000,
+    "confirm_mutant_frames": 0,
+    "confirm_parent_frames": 0,
+    "screen_seed": 310002002,
+    "confirm_seed": 310003002
+  },
+  {
+    "rep": 0,
+    "g": 40,
+    "parent": "fc00c24653eb8150f82286ca684791285c77ed3f9c548a52461beac157f7949a",
+    "source": "a6d9fcc28985b52beae572a0652e2f1ba6b8cb4ecacad0ffcca2d3a378a9451d",
+    "delta": "0e70d2f3cd7af5d2a7fe3ee15c8e3030762a6a09ca2a71a0ae75771d7e6aa7ee",
+    "data": "28670b11bb1a5e7a8910a32303bde78f9ea118cacecce1b1a919a355d4eeaa5c",
+    "candidates": {
+      "M0": 0,
+      "M0_half": 0,
+      "M1a": 0,
+      "M1b": 0,
+      "M1c": 0,
+      "M2": 0
+    },
+    "passes": {
+      "M0": [
+        0,
+        0,
+        0
+      ],
+      "M0_half": [
+        0,
+        0,
+        0
+      ],
+      "M1a": [
+        0,
+        0,
+        0
+      ],
+      "M1b": [
+        0,
+        0,
+        0
+      ],
+      "M1c": [
+        0,
+        0,
+        0
+      ],
+      "M2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "screen_frames_per_group": 49152000,
+    "screen_unique_mutant_frames": 245760000,
+    "confirm_mutant_frames": 0,
+    "confirm_parent_frames": 0,
+    "screen_seed": 310002000,
+    "confirm_seed": 310003000
+  },
+  {
+    "rep": 0,
+    "g": 80,
+    "parent": "3755e7691b43e011712ada2e9bb040f1cece77a2a62593f1c925931431835857",
+    "source": "de20315733419933bdfc882ed3b6b51b331e37a31d9e3af307acfb263b83cb9b",
+    "delta": "0e70d2f3cd7af5d2a7fe3ee15c8e3030762a6a09ca2a71a0ae75771d7e6aa7ee",
+    "data": "516cd40ca1dee42227b6fc5afb15b3f1c689ebb2a49aafbf27098489ca78b930",
+    "candidates": {
+      "M0": 0,
+      "M0_half": 0,
+      "M1a": 0,
+      "M1b": 0,
+      "M1c": 0,
+      "M2": 0
+    },
+    "passes": {
+      "M0": [
+        0,
+        0,
+        0
+      ],
+      "M0_half": [
+        0,
+        0,
+        0
+      ],
+      "M1a": [
+        0,
+        0,
+        0
+      ],
+      "M1b": [
+        0,
+        0,
+        0
+      ],
+      "M1c": [
+        0,
+        0,
+        0
+      ],
+      "M2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "screen_frames_per_group": 49152000,
+    "screen_unique_mutant_frames": 245760000,
+    "confirm_mutant_frames": 0,
+    "confirm_parent_frames": 0,
+    "screen_seed": 310002000,
+    "confirm_seed": 310003000
+  },
+  {
+    "rep": 0,
+    "g": 160,
+    "parent": "2f2ed0239c1904a84e72deeeec5e317e3d40678ee04ad189e5ee4e1453f8621c",
+    "source": "4bad7ac0d54a28cb6ba3535b754a0fac6bf0d9311e7dfd77ff469e39bd321253",
+    "delta": "0e70d2f3cd7af5d2a7fe3ee15c8e3030762a6a09ca2a71a0ae75771d7e6aa7ee",
+    "data": "f262b07e5bc32f807bd56c6b06e585f99f9fd027566e9dd92f623fc325c64e00",
+    "candidates": {
+      "M0": 0,
+      "M0_half": 0,
+      "M1a": 0,
+      "M1b": 0,
+      "M1c": 0,
+      "M2": 0
+    },
+    "passes": {
+      "M0": [
+        0,
+        0,
+        0
+      ],
+      "M0_half": [
+        0,
+        0,
+        0
+      ],
+      "M1a": [
+        0,
+        0,
+        0
+      ],
+      "M1b": [
+        0,
+        0,
+        0
+      ],
+      "M1c": [
+        0,
+        0,
+        0
+      ],
+      "M2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "screen_frames_per_group": 49152000,
+    "screen_unique_mutant_frames": 245760000,
+    "confirm_mutant_frames": 0,
+    "confirm_parent_frames": 0,
+    "screen_seed": 310002000,
+    "confirm_seed": 310003000
+  },
+  {
+    "rep": 1,
+    "g": 40,
+    "parent": "4c244d4b6ae711f42a55e03159de301c7f2d46e1a12c1ba6635a7f88870bf1b4",
+    "source": "94711141e84895519940239439fd46ee882a4136ac5179b5c121dfc8905e517f",
+    "delta": "2485daf364cce87c16d8f9c5d4220d5cdb30f75f02e58f8ff64502a80d0e4a99",
+    "data": "01ec9d09a592d6f9a737bd36457c860e7ba056aba02fa9e63083b1ba923ede1c",
+    "candidates": {
+      "M0": 0,
+      "M0_half": 0,
+      "M1a": 0,
+      "M1b": 0,
+      "M1c": 0,
+      "M2": 0
+    },
+    "passes": {
+      "M0": [
+        0,
+        0,
+        0
+      ],
+      "M0_half": [
+        0,
+        0,
+        0
+      ],
+      "M1a": [
+        0,
+        0,
+        0
+      ],
+      "M1b": [
+        0,
+        0,
+        0
+      ],
+      "M1c": [
+        0,
+        0,
+        0
+      ],
+      "M2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "screen_frames_per_group": 49152000,
+    "screen_unique_mutant_frames": 245760000,
+    "confirm_mutant_frames": 0,
+    "confirm_parent_frames": 0,
+    "screen_seed": 310002001,
+    "confirm_seed": 310003001
+  },
+  {
+    "rep": 1,
+    "g": 80,
+    "parent": "c210402cb671e82b4b88bb87c05e149bd21c63992958703b883c84ff9060265c",
+    "source": "0f91494fdcdc037c1407395d83bd391f0648ac7e0c37a7332d2f8fccadfe8492",
+    "delta": "2485daf364cce87c16d8f9c5d4220d5cdb30f75f02e58f8ff64502a80d0e4a99",
+    "data": "b5936f8d83b5819475070ac81f1ff1d44d8bdd2b263fa365d54887c355288fd0",
+    "candidates": {
+      "M0": 0,
+      "M0_half": 0,
+      "M1a": 0,
+      "M1b": 0,
+      "M1c": 0,
+      "M2": 0
+    },
+    "passes": {
+      "M0": [
+        0,
+        0,
+        0
+      ],
+      "M0_half": [
+        0,
+        0,
+        0
+      ],
+      "M1a": [
+        0,
+        0,
+        0
+      ],
+      "M1b": [
+        0,
+        0,
+        0
+      ],
+      "M1c": [
+        0,
+        0,
+        0
+      ],
+      "M2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "screen_frames_per_group": 49152000,
+    "screen_unique_mutant_frames": 245760000,
+    "confirm_mutant_frames": 0,
+    "confirm_parent_frames": 0,
+    "screen_seed": 310002001,
+    "confirm_seed": 310003001
+  },
+  {
+    "rep": 1,
+    "g": 160,
+    "parent": "f388adcc5181e8d0d87b45f8e3fa58f10a943a8618f402f43ce069b5d3922f24",
+    "source": "11e51f428d18161cc520a3fa16c7f454cafb3b634b13c990f6ffd98f28af6049",
+    "delta": "2485daf364cce87c16d8f9c5d4220d5cdb30f75f02e58f8ff64502a80d0e4a99",
+    "data": "aecb43a4115ba4a01295f77e06d2b473e81164a104a2e76390520445f71f40ae",
+    "candidates": {
+      "M0": 0,
+      "M0_half": 0,
+      "M1a": 0,
+      "M1b": 0,
+      "M1c": 0,
+      "M2": 0
+    },
+    "passes": {
+      "M0": [
+        0,
+        0,
+        0
+      ],
+      "M0_half": [
+        0,
+        0,
+        0
+      ],
+      "M1a": [
+        0,
+        0,
+        0
+      ],
+      "M1b": [
+        0,
+        0,
+        0
+      ],
+      "M1c": [
+        0,
+        0,
+        0
+      ],
+      "M2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "screen_frames_per_group": 49152000,
+    "screen_unique_mutant_frames": 245760000,
+    "confirm_mutant_frames": 0,
+    "confirm_parent_frames": 0,
+    "screen_seed": 310002001,
+    "confirm_seed": 310003001
+  },
+  {
+    "rep": 2,
+    "g": 40,
+    "parent": "f4a4fdc9546e9f143de72c333d94285c3fff62b86d81d29678d75e9768b1bc70",
+    "source": "967f9326f5411e07f000bb667f2e610edb01063f9f9e7471c4f0422ea08f9916",
+    "delta": "6ebd45ccb3ff194e9921c622f404b2462ca85edc38c9616831c55825ce3704fd",
+    "data": "8bbcc98da584c1cd80aa9c8d26f6d5f4e5a41f9ebeb5cb72d33bd90e8c0d0a5c",
+    "candidates": {
+      "M0": 0,
+      "M0_half": 0,
+      "M1a": 0,
+      "M1b": 0,
+      "M1c": 0,
+      "M2": 0
+    },
+    "passes": {
+      "M0": [
+        0,
+        0,
+        0
+      ],
+      "M0_half": [
+        0,
+        0,
+        0
+      ],
+      "M1a": [
+        0,
+        0,
+        0
+      ],
+      "M1b": [
+        0,
+        0,
+        0
+      ],
+      "M1c": [
+        0,
+        0,
+        0
+      ],
+      "M2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "screen_frames_per_group": 49152000,
+    "screen_unique_mutant_frames": 245760000,
+    "confirm_mutant_frames": 0,
+    "confirm_parent_frames": 0,
+    "screen_seed": 310002002,
+    "confirm_seed": 310003002
+  },
+  {
+    "rep": 2,
+    "g": 80,
+    "parent": "a655f8b3fccfe6b8b0ce172d5f3ad640f3c38d57e075c81ff4a4267398c08b38",
+    "source": "fc4fd9dc35c4207134ec3f9fe7ec31a59e0828375280e70f2c70bc34028e70fe",
+    "delta": "6ebd45ccb3ff194e9921c622f404b2462ca85edc38c9616831c55825ce3704fd",
+    "data": "ff00cd3941d10ac8f90a132bc622cdb4c8cf0413e5b4cf772ff69ca9e7895e77",
+    "candidates": {
+      "M0": 0,
+      "M0_half": 0,
+      "M1a": 0,
+      "M1b": 0,
+      "M1c": 0,
+      "M2": 0
+    },
+    "passes": {
+      "M0": [
+        0,
+        0,
+        0
+      ],
+      "M0_half": [
+        0,
+        0,
+        0
+      ],
+      "M1a": [
+        0,
+        0,
+        0
+      ],
+      "M1b": [
+        0,
+        0,
+        0
+      ],
+      "M1c": [
+        0,
+        0,
+        0
+      ],
+      "M2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "screen_frames_per_group": 49152000,
+    "screen_unique_mutant_frames": 245760000,
+    "confirm_mutant_frames": 0,
+    "confirm_parent_frames": 0,
+    "screen_seed": 310002002,
+    "confirm_seed": 310003002
+  },
+  {
+    "rep": 2,
+    "g": 160,
+    "parent": "04ad2c053b1c3ee48df470146e2b9ba2eefcbaf839d26ea108afd3a71fd6ecf3",
+    "source": "b49172cba8660ab19b9c25eda8c70f0f81179035f9d9e63a16e4a11ca0fb0eaf",
+    "delta": "6ebd45ccb3ff194e9921c622f404b2462ca85edc38c9616831c55825ce3704fd",
+    "data": "ae35e73218e47032f5b2f0da63ae8daaa6840fd4bfde803d60d113951aecc953",
+    "candidates": {
+      "M0": 0,
+      "M0_half": 0,
+      "M1a": 0,
+      "M1b": 0,
+      "M1c": 0,
+      "M2": 0
+    },
+    "passes": {
+      "M0": [
+        0,
+        0,
+        0
+      ],
+      "M0_half": [
+        0,
+        0,
+        0
+      ],
+      "M1a": [
+        0,
+        0,
+        0
+      ],
+      "M1b": [
+        0,
+        0,
+        0
+      ],
+      "M1c": [
+        0,
+        0,
+        0
+      ],
+      "M2": [
+        0,
+        0,
+        0
+      ]
+    },
+    "screen_frames_per_group": 49152000,
+    "screen_unique_mutant_frames": 245760000,
+    "confirm_mutant_frames": 0,
+    "confirm_parent_frames": 0,
+    "screen_seed": 310002002,
+    "confirm_seed": 310003002
+  }
+]
